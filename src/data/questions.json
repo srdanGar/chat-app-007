@@ -1,0 +1,6002 @@
+[
+  {
+    "id": "animals-1",
+    "category": "animals",
+    "question": "What type of dog did Richard Nixon receive from a Texan while he was a candidate for Vice President?",
+    "answer": "Cocker Spaniel"
+  },
+  {
+    "id": "general-1",
+    "category": "general",
+    "question": "Sean Connery, George Lazenby, Roger Moore, Timothy Dalton and Pierce Brosnan have all played the role of a fictional British spy. Who was that character?",
+    "answer": "James Bond"
+  },
+  {
+    "id": "geography-1",
+    "category": "geography",
+    "question": "What is the capital of Afghanistan?",
+    "answer": "Kabul"
+  },
+  {
+    "id": "history-1",
+    "category": "history",
+    "question": "In which US state is the active Mount Rainier volcano located?",
+    "answer": "Washington"
+  },
+  {
+    "id": "literature-1",
+    "category": "literature",
+    "question": "What does the word cretin refer to?",
+    "answer": "An idiot"
+  },
+  {
+    "id": "music-1",
+    "category": "music",
+    "question": "What country sensation made her acting debut in Tremors?",
+    "answer": "Reba McEntire"
+  },
+  {
+    "id": "science-technology-1",
+    "category": "science technology",
+    "question": "Why do travelers to La Paz, Bolivia, often become ill as soon as they arrive?",
+    "answer": "Because of the altitude"
+  },
+  {
+    "id": "sports-1",
+    "category": "sports",
+    "question": "What science did Aristotle define as ‘the knowledge of immaterial being’?",
+    "answer": "Metaphysics"
+  },
+  {
+    "id": "world-1",
+    "category": "world",
+    "question": "What is the state capital of Washington?",
+    "answer": "Olympia"
+  },
+  {
+    "id": "video-games-1",
+    "category": "video games",
+    "question": "In what fictional city is the TV show Futurama set?",
+    "answer": "New New York"
+  },
+  {
+    "id": "animals-2",
+    "category": "animals",
+    "question": "What was the name of Socks companion at the White House during the Clinton Administration?",
+    "answer": "Buddy"
+  },
+  {
+    "id": "general-2",
+    "category": "general",
+    "question": "There is something specific about Anne Boleyns ghost. What is it?",
+    "answer": "Her ghost is without a head."
+  },
+  {
+    "id": "geography-2",
+    "category": "geography",
+    "question": "What is the capital of Australia?",
+    "answer": "Canberra"
+  },
+  {
+    "id": "history-2",
+    "category": "history",
+    "question": "How many landing beaches were there in the 1944 Normandy Invasion, known as Operation Overlord?",
+    "answer": "Five"
+  },
+  {
+    "id": "literature-2",
+    "category": "literature",
+    "question": "What language can Harry Potter speak?",
+    "answer": "Parseltounge"
+  },
+  {
+    "id": "music-2",
+    "category": "music",
+    "question": "What county singer starred in the move,The Gambler?",
+    "answer": "Kenny Rogers"
+  },
+  {
+    "id": "science-technology-2",
+    "category": "science technology",
+    "question": "In the US, why do we change our clocks on the daylight saving time dates in April and October?",
+    "answer": "To conserve energy"
+  },
+  {
+    "id": "sports-2",
+    "category": "sports",
+    "question": "Which WWF group does this theme music belong to?",
+    "answer": "D-Generation X"
+  },
+  {
+    "id": "world-2",
+    "category": "world",
+    "question": "What is the state capital of Oregon?",
+    "answer": "Salem"
+  },
+  {
+    "id": "video-games-2",
+    "category": "video games",
+    "question": "What is the lowest ranking species in the Covenant hierarchy in the Halo series?",
+    "answer": "Grunt"
+  },
+  {
+    "id": "animals-3",
+    "category": "animals",
+    "question": "What breed is known as the favourite breed of Queen Elizabeth II?",
+    "answer": "Welsh Corgi"
+  },
+  {
+    "id": "general-3",
+    "category": "general",
+    "question": "What movie stars George Peppard as a WWI ace pilot?",
+    "answer": "The Blue Max"
+  },
+  {
+    "id": "geography-3",
+    "category": "geography",
+    "question": "What is the capital of Belgium?",
+    "answer": "Brussels"
+  },
+  {
+    "id": "history-3",
+    "category": "history",
+    "question": "What was the name of the first jet-powered fighter used in World War II?",
+    "answer": "Me-262"
+  },
+  {
+    "id": "literature-3",
+    "category": "literature",
+    "question": "What was Hagrid buying in Knockturn Alley?",
+    "answer": "Flesh-Eating Slug Repellent"
+  },
+  {
+    "id": "music-3",
+    "category": "music",
+    "question": "What country music singer and songwriter made an Oscar winning performance in Alice Doesnt Live Here Anymore?",
+    "answer": "Kris Kristofferson"
+  },
+  {
+    "id": "science-technology-3",
+    "category": "science technology",
+    "question": "What is the most common method of child birth?",
+    "answer": "Vaginal"
+  },
+  {
+    "id": "sports-3",
+    "category": "sports",
+    "question": "What position is former Major League Baseball player, Rollie Fingers famous for playing?",
+    "answer": "Pitcher"
+  },
+  {
+    "id": "world-3",
+    "category": "world",
+    "question": "What is the state capital of California?",
+    "answer": "Sacramento"
+  },
+  {
+    "id": "video-games-3",
+    "category": "video games",
+    "question": "Who controls the Flood in the Halo series?",
+    "answer": "Gravemind"
+  },
+  {
+    "id": "animals-4",
+    "category": "animals",
+    "question": "What was the name of Fraisers fathers dog on the hit TV show set in Seattle?",
+    "answer": "Eddie"
+  },
+  {
+    "id": "general-4",
+    "category": "general",
+    "question": "Which 1985 comedy film starred Tom Hanks, Jim Belushi and Lori Singer?",
+    "answer": "The Man With One Red Shoe"
+  },
+  {
+    "id": "geography-4",
+    "category": "geography",
+    "question": "What is the capital of Greece?",
+    "answer": "Athens"
+  },
+  {
+    "id": "history-4",
+    "category": "history",
+    "question": "Which member of the Nazi Party was known as Adolph Hitlers first architect of the Third Reich?",
+    "answer": "Albert Speer"
+  },
+  {
+    "id": "literature-4",
+    "category": "literature",
+    "question": "Who is the Shakespearean villain who had his own brother executed and innocent children killed because they were hindrances to his kingly ambition?",
+    "answer": "Richard III"
+  },
+  {
+    "id": "music-4",
+    "category": "music",
+    "question": "What country singer plays Dr. Clint Cassidy on TV show, Doc?",
+    "answer": "Billy Ray Cyrus"
+  },
+  {
+    "id": "science-technology-4",
+    "category": "science technology",
+    "question": "How far along are you approximately, when you feel the baby move for the first time?",
+    "answer": "20 weeks"
+  },
+  {
+    "id": "sports-4",
+    "category": "sports",
+    "question": "What position is former baseball player for the Cincinnati Reds, Johnny Bench famous for playing?",
+    "answer": "Catcher"
+  },
+  {
+    "id": "world-4",
+    "category": "world",
+    "question": "What is the state capital of Idaho?",
+    "answer": "Boise"
+  },
+  {
+    "id": "video-games-4",
+    "category": "video games",
+    "question": "What species is the Didact in the Halo series?",
+    "answer": "Forerunner"
+  },
+  {
+    "id": "animals-5",
+    "category": "animals",
+    "question": "What is the natural habitat of the snows leopard, that was hunted down for its beautiful fur, as a result of which its population went down to 1,000 animals in the 1960s?",
+    "answer": "Central Asia"
+  },
+  {
+    "id": "general-5",
+    "category": "general",
+    "question": "What did electrical engineering professor, Dr. Brent Townshend, invent in 1996?",
+    "answer": "The 56K modem"
+  },
+  {
+    "id": "geography-5",
+    "category": "geography",
+    "question": "What is the capital of Italy?",
+    "answer": "Rome"
+  },
+  {
+    "id": "history-5",
+    "category": "history",
+    "question": "The British evacuation from which French port was codenamed Operation Dynamo, in 1940?",
+    "answer": "Dunkirk"
+  },
+  {
+    "id": "literature-5",
+    "category": "literature",
+    "question": "Who wrote about the early whodunit archetype, inspector Auguste Dupin?",
+    "answer": "Edgar Allan Poe"
+  },
+  {
+    "id": "music-5",
+    "category": "music",
+    "question": "What country singer made his acting debut in Black Cloud?",
+    "answer": "Tim McGraw"
+  },
+  {
+    "id": "science-technology-5",
+    "category": "science technology",
+    "question": "What is also delivered along with the baby or immediately after its birth?",
+    "answer": "Placenta"
+  },
+  {
+    "id": "sports-5",
+    "category": "sports",
+    "question": "Baltimore Orioles, Cal Ripken Jr. is most known for playing what position?",
+    "answer": "Shortstop"
+  },
+  {
+    "id": "world-5",
+    "category": "world",
+    "question": "What is the state capital of Nevada?",
+    "answer": "Carson City"
+  },
+  {
+    "id": "video-games-5",
+    "category": "video games",
+    "question": "What does UNSC stand for in the Halo series?",
+    "answer": "United Nations Space Command"
+  },
+  {
+    "id": "animals-6",
+    "category": "animals",
+    "question": "Jack jumper ants, yellowish-orange carnivorous ants named after their characteristic jumpy motions, can be found only on which continent?",
+    "answer": "Australia"
+  },
+  {
+    "id": "general-6",
+    "category": "general",
+    "question": "What did George Crum invent at the Moon Lake Lodge resort in Saratoga Springs, New York?",
+    "answer": "The potato chips"
+  },
+  {
+    "id": "geography-6",
+    "category": "geography",
+    "question": "What is the capital of Israel?",
+    "answer": "Jerusalem"
+  },
+  {
+    "id": "history-6",
+    "category": "history",
+    "question": "How many Medal of Honor citations have been issued during the Vietnam War?",
+    "answer": "245"
+  },
+  {
+    "id": "literature-6",
+    "category": "literature",
+    "question": "What is the name of Colin Creevys brother, who appears in the book Harry Potter and the Order of the Phoenix?",
+    "answer": "Dennis Creevy"
+  },
+  {
+    "id": "music-6",
+    "category": "music",
+    "question": "Who played country singer, Hank Williams Jr. in Living Proof: The Hank Williams Jr. Story (1983) (TV)?",
+    "answer": "Richard Thomas"
+  },
+  {
+    "id": "science-technology-6",
+    "category": "science technology",
+    "question": "Which Solar System celestial bodys revolution around the Sun takes 248 years?",
+    "answer": "Pluto"
+  },
+  {
+    "id": "sports-6",
+    "category": "sports",
+    "question": "Steve Garvey is a famous former baseball player, who is known for playing what position?",
+    "answer": "First Base"
+  },
+  {
+    "id": "world-6",
+    "category": "world",
+    "question": "What is the state capital of Utah?",
+    "answer": "Salt Lake city"
+  },
+  {
+    "id": "video-games-6",
+    "category": "video games",
+    "question": "What is the largest UNSC ship in the Halo series?",
+    "answer": "UNSC Infinity"
+  },
+  {
+    "id": "animals-7",
+    "category": "animals",
+    "question": "Which word refers to the sound peacocks make?",
+    "answer": "Scream"
+  },
+  {
+    "id": "general-7",
+    "category": "general",
+    "question": "What is the name of the informal association of people who can trace their ancestry to the original Virginian colonists from England?",
+    "answer": "First Families of Virginia"
+  },
+  {
+    "id": "geography-7",
+    "category": "geography",
+    "question": "What is the capital of Germany?",
+    "answer": "Berlin"
+  },
+  {
+    "id": "history-7",
+    "category": "history",
+    "question": "What was the nickname of Tom Cruises character in Top Gun?",
+    "answer": "Maverick"
+  },
+  {
+    "id": "literature-7",
+    "category": "literature",
+    "question": "Why was Hagrid missing in the beginning of Harry Potter and the Order of the Phoenix?",
+    "answer": "He went hunting giants."
+  },
+  {
+    "id": "music-7",
+    "category": "music",
+    "question": "Who played country music legend, Hank Williams Sr. in Your Cheatin Heart (1964)?",
+    "answer": "George Hamilton"
+  },
+  {
+    "id": "science-technology-7",
+    "category": "science technology",
+    "question": "The medical term cardio, deriving from a Greek word, refers to which organ of the human body?",
+    "answer": "Heart"
+  },
+  {
+    "id": "sports-7",
+    "category": "sports",
+    "question": "What position is former Major League Baseball player, Joe Morgan most known to have played?",
+    "answer": "Second Base"
+  },
+  {
+    "id": "world-7",
+    "category": "world",
+    "question": "What is the state capital of Arizona?",
+    "answer": "Phoenix"
+  },
+  {
+    "id": "video-games-7",
+    "category": "video games",
+    "question": "What city does Halo 3 ODST take place in?",
+    "answer": "New Mombasa"
+  },
+  {
+    "id": "animals-8",
+    "category": "animals",
+    "question": "How many types of bats are there?",
+    "answer": "900"
+  },
+  {
+    "id": "general-8",
+    "category": "general",
+    "question": "Which collective noun denotes a group of owls?",
+    "answer": "parliament"
+  },
+  {
+    "id": "geography-8",
+    "category": "geography",
+    "question": "What is the capital of Norway?",
+    "answer": "Oslo"
+  },
+  {
+    "id": "history-8",
+    "category": "history",
+    "question": "What NBA team won their 16th NBA Championship title on June 8,1986?",
+    "answer": "Boston Celtics"
+  },
+  {
+    "id": "literature-8",
+    "category": "literature",
+    "question": "In Harry Potter and the Philosophers Stone, before Harry went to fight Professor Quirrel and He-Who-Must-Not-Be-Named, Hermione helped him with a task that involved what?",
+    "answer": "A set of potions sent from Professor Snape"
+  },
+  {
+    "id": "music-8",
+    "category": "music",
+    "question": "Who played with John Wayne in the 1969 motion picture, True Grit?",
+    "answer": "Glen Campbell"
+  },
+  {
+    "id": "science-technology-8",
+    "category": "science technology",
+    "question": "The term arthro is of Greek origin. It refers to which part of the body?",
+    "answer": "Joint"
+  },
+  {
+    "id": "sports-8",
+    "category": "sports",
+    "question": "What position is former professional baseball player, Mike Schmidt famous for playing?",
+    "answer": "Third Base"
+  },
+  {
+    "id": "world-8",
+    "category": "world",
+    "question": "What is the state capital of Alaska?",
+    "answer": "Juneau"
+  },
+  {
+    "id": "video-games-8",
+    "category": "video games",
+    "question": "What is the largest species of the Covenant in the Halo series?",
+    "answer": "Hunter"
+  },
+  {
+    "id": "animals-9",
+    "category": "animals",
+    "question": "What is the fastest animal on 6 legs?",
+    "answer": "Cockroach"
+  },
+  {
+    "id": "general-9",
+    "category": "general",
+    "question": "Which battleship of the Imperial Japanese Navy was sent on a suicide mission in 1945, during the invasion of Okinawa?",
+    "answer": "Yamato"
+  },
+  {
+    "id": "geography-9",
+    "category": "geography",
+    "question": "What is the capital and largest city of Hawaii, the 50th US state?",
+    "answer": "Honolulu"
+  },
+  {
+    "id": "history-9",
+    "category": "history",
+    "question": "What Celtic chieftain fought Julius Caesar in Gaul, in the first century B.C.?",
+    "answer": "Vercingetorix"
+  },
+  {
+    "id": "literature-9",
+    "category": "literature",
+    "question": "What was the name of the handsome, selfish teacher in Harry Potter and the Chamber of Secrets?",
+    "answer": "Professor Gilderoy Lockhart"
+  },
+  {
+    "id": "music-9",
+    "category": "music",
+    "question": "Which movie is this soundtrack from?",
+    "answer": "Blues Brothers"
+  },
+  {
+    "id": "science-technology-9",
+    "category": "science technology",
+    "question": "Gastro is a common medical prefix, derived from the Greek word gastros which means what?",
+    "answer": "Stomach"
+  },
+  {
+    "id": "sports-9",
+    "category": "sports",
+    "question": "Successful Major League Baseball player and coach, Donald Edward Don Gullett, was famous for playing what position?",
+    "answer": "Pitcher"
+  },
+  {
+    "id": "world-9",
+    "category": "world",
+    "question": "This country is home to the northernmost capital in mainland Europe?",
+    "answer": "Finland"
+  },
+  {
+    "id": "video-games-9",
+    "category": "video games",
+    "question": "Who made the fictional Mother Brain and for what purpose?",
+    "answer": "The Chozo built her to be a organic Supercomputer."
+  },
+  {
+    "id": "animals-10",
+    "category": "animals",
+    "question": "What is a female sheep called or known as?",
+    "answer": "ewe"
+  },
+  {
+    "id": "general-10",
+    "category": "general",
+    "question": "Which word was coined by philosopher and theologian, William Whewell in 1833?",
+    "answer": "scientist"
+  },
+  {
+    "id": "geography-10",
+    "category": "geography",
+    "question": "What term refers to the horizontal line, 23.5 degrees S, which passes through South America, Africa, and Australia?",
+    "answer": "Tropic of Capricorn"
+  },
+  {
+    "id": "history-10",
+    "category": "history",
+    "question": "What Merovingian became king in the fifth century A.D.?",
+    "answer": "Clovis"
+  },
+  {
+    "id": "literature-10",
+    "category": "literature",
+    "question": "In Harry Potter and the Philosophers Stone, what was the password to the Gryffindor tower during Halloween?",
+    "answer": "Pig snout"
+  },
+  {
+    "id": "music-10",
+    "category": "music",
+    "question": "On a dark desert highway, cool wind in my hair is the opening line of which 1976 song, recorded by The Eagles?",
+    "answer": "Hotel California"
+  },
+  {
+    "id": "science-technology-10",
+    "category": "science technology",
+    "question": "Erythrocytes are a type of blood cells, consisting mainly of hemoglobin. What does the word erythro mean?",
+    "answer": "Red"
+  },
+  {
+    "id": "sports-10",
+    "category": "sports",
+    "question": "Whitey Ford was a successful Major League Baseball player, who played in what position?",
+    "answer": "Pitcher"
+  },
+  {
+    "id": "world-10",
+    "category": "world",
+    "question": "The town of San Ysidro is located in what state, near what border?",
+    "answer": "California, near the border with Mexico."
+  },
+  {
+    "id": "video-games-10",
+    "category": "video games",
+    "question": "What creature passes on the X Parasite to Samus in the Metroid series?",
+    "answer": "Hornoad"
+  },
+  {
+    "id": "animals-11",
+    "category": "animals",
+    "question": "What is the white tigers scientific name?",
+    "answer": "Panthera tigris"
+  },
+  {
+    "id": "general-11",
+    "category": "general",
+    "question": "What was the first word addressed to Mission Control by Neil Armstrong, when his craft landed on the Moon on July 20, 1969?",
+    "answer": "Houston"
+  },
+  {
+    "id": "geography-11",
+    "category": "geography",
+    "question": "Which continents are entirely in the Southern Hemisphere?",
+    "answer": "Australia and Antarctica"
+  },
+  {
+    "id": "history-11",
+    "category": "history",
+    "question": "What statesman became the first President, under the Fifth Republic of France, in 1959?",
+    "answer": "Charles De Gaulle"
+  },
+  {
+    "id": "literature-11",
+    "category": "literature",
+    "question": "In Harry Potter and the Philosophers Stone, who gave Nearly-Headless Nick the rejection letter from the Headless Hunt?",
+    "answer": "Sir Patrick Delaney-Podmore"
+  },
+  {
+    "id": "music-11",
+    "category": "music",
+    "question": "What British one-hit wonder group struck gold in 1991 with their #1 hit the U.S, Im Too Sexy?",
+    "answer": "Right Said Fred"
+  },
+  {
+    "id": "science-technology-11",
+    "category": "science technology",
+    "question": "The word adeno, deriving from Greek, refers to which to what body part?",
+    "answer": "Gland"
+  },
+  {
+    "id": "sports-11",
+    "category": "sports",
+    "question": "Carlton Fisk was a successful Major League Baseball player, who played for 24 years with the Boston Red Sox and Chicago White Sox, in what position?",
+    "answer": "Catcher"
+  },
+  {
+    "id": "world-11",
+    "category": "world",
+    "question": "Mount Everest was formed some 50 million years ago. It rises a few meters each year because of geological forces. On the border between which two countries is this mount situated?",
+    "answer": "China and Nepal"
+  },
+  {
+    "id": "video-games-11",
+    "category": "video games",
+    "question": "Who is the Deleter in the Metroid series?",
+    "answer": "James Pierce"
+  },
+  {
+    "id": "animals-12",
+    "category": "animals",
+    "question": "What is a group of lions called?",
+    "answer": "Pride"
+  },
+  {
+    "id": "general-12",
+    "category": "general",
+    "question": "The Cretaceous-Tertiary event, also known as KT boundary, refers to what?",
+    "answer": "a period of massive extinction of species"
+  },
+  {
+    "id": "geography-12",
+    "category": "geography",
+    "question": "Which continents (landmasses, not peripheral islands) are entirely in the Northern Hemisphere?",
+    "answer": "North America, Europe, and Asia"
+  },
+  {
+    "id": "history-12",
+    "category": "history",
+    "question": "What French monarch was known as the Sun King?",
+    "answer": "Louis XIV"
+  },
+  {
+    "id": "literature-12",
+    "category": "literature",
+    "question": "In the Harry Potter series, who created the Ravenclaw House when Hogwarts was built?",
+    "answer": "Rowena Ravenclaw"
+  },
+  {
+    "id": "music-12",
+    "category": "music",
+    "question": "Which American-born  one-hit wonder singer/actress had a huge hit in 1982 with Mickey?",
+    "answer": "Toni Basil"
+  },
+  {
+    "id": "science-technology-12",
+    "category": "science technology",
+    "question": "Onco, coming from the Greek word onkos refers to what?",
+    "answer": "Tumor"
+  },
+  {
+    "id": "sports-12",
+    "category": "sports",
+    "question": "The Pittsburgh Steelers of the 50s had a third string quarterback from Louisville, who was not making it. They cut him and he landed with the Colts. Who was he?",
+    "answer": "Johnny Unitas"
+  },
+  {
+    "id": "world-12",
+    "category": "world",
+    "question": "The scientific name for the Northern Lights phenomenon is �Aurora Borealis. They are often mistaken for UFOs.  Where do they happen?",
+    "answer": "In the northern part of our planet"
+  },
+  {
+    "id": "video-games-12",
+    "category": "video games",
+    "question": "What do Steamlords keep as pets in the Metroid series of games?",
+    "answer": "Vaporwing"
+  },
+  {
+    "id": "animals-13",
+    "category": "animals",
+    "question": "What is the breed of animal created from the crossing of a male lion and a female tiger?",
+    "answer": "Liger"
+  },
+  {
+    "id": "general-13",
+    "category": "general",
+    "question": "Which was the first car model to sell one million cars in one year?",
+    "answer": "Chevy Impala"
+  },
+  {
+    "id": "geography-13",
+    "category": "geography",
+    "question": "Which continents are entirely in the Western Hemisphere?",
+    "answer": "North America and South America"
+  },
+  {
+    "id": "history-13",
+    "category": "history",
+    "question": "New Burlington, Ohio was once a community located in NW Clinton County, Ohio.  It was flooded when the U.S. Government  flooded Caesar Creek in order to construct a reservoir.  When did this take place?",
+    "answer": "1970s"
+  },
+  {
+    "id": "literature-13",
+    "category": "literature",
+    "question": "What was the name of the child who delivered Ron his parcels in Harry Potter and the Goblet of Fire?",
+    "answer": "Nigel"
+  },
+  {
+    "id": "music-13",
+    "category": "music",
+    "question": "Which Grammy Award-winning singer recorded the huge 1991hit Walking in Memphis?",
+    "answer": "Marc Cohn"
+  },
+  {
+    "id": "science-technology-13",
+    "category": "science technology",
+    "question": "The food colorants, cochineal and carmine, are made from what?",
+    "answer": "A kind of insect"
+  },
+  {
+    "id": "sports-13",
+    "category": "sports",
+    "question": "Which was the first football team to win back to back Super Bowls with different coaches?",
+    "answer": "San Francisco"
+  },
+  {
+    "id": "world-13",
+    "category": "world",
+    "question": "The Beehive State requested admission to the Union in 1849 under the name Deseret.  After polygamous marriage practices were discontinued, it was finally admitted in 1896, under what name?",
+    "answer": "Utah"
+  },
+  {
+    "id": "video-games-13",
+    "category": "video games",
+    "question": "What planet are Kihunters from in the Metroid games?",
+    "answer": "Unknown"
+  },
+  {
+    "id": "animals-14",
+    "category": "animals",
+    "question": "What is the breed of animal created from the crossing of a female lion and a male tiger?",
+    "answer": "Tigon"
+  },
+  {
+    "id": "general-14",
+    "category": "general",
+    "question": "Which company built the A6M, aka Zero -- the fighter aircraft  that was used in the attack on Pearl Harbor?",
+    "answer": "Mitsubishi"
+  },
+  {
+    "id": "geography-14",
+    "category": "geography",
+    "question": "Which feature on a map helps determine direction?",
+    "answer": "a compass rose"
+  },
+  {
+    "id": "history-14",
+    "category": "history",
+    "question": "Achilles, Kansas was a thriving town whose heyday ran from the 1870s to approximately 1915.   By the year 1930, it was all but defunct.  What was responsible for this towns demise?",
+    "answer": "It was bypassed by the railroad."
+  },
+  {
+    "id": "literature-14",
+    "category": "literature",
+    "question": "Who took over the Fat Ladys job after she was scared out of her portrait in Harry Potter and the Prisoner of Azkaban?",
+    "answer": "Sir Cadogan"
+  },
+  {
+    "id": "music-14",
+    "category": "music",
+    "question": "The song Pac Man Fever was created after the video game Pac Man, which was a craze that swept the USA in the 80s. Who recorded the song in 1982?",
+    "answer": "Buckner and Garcia"
+  },
+  {
+    "id": "science-technology-14",
+    "category": "science technology",
+    "question": "Jell-O, the popular gelatin dessert, is made in part, from what?",
+    "answer": "Bones and hides"
+  },
+  {
+    "id": "sports-14",
+    "category": "sports",
+    "question": "How many points did Wilt Chamberlain score in his best game versus New York?",
+    "answer": "100"
+  },
+  {
+    "id": "world-14",
+    "category": "world",
+    "question": "In what century was the original version of the Seven Wonders of the World list created by Antipater of Sidon?",
+    "answer": "2nd century BC"
+  },
+  {
+    "id": "video-games-14",
+    "category": "video games",
+    "question": "What planet is Samus from  in the Metorid games?",
+    "answer": "K-2L"
+  },
+  {
+    "id": "animals-15",
+    "category": "animals",
+    "question": "What do male lions have which females do not possess?",
+    "answer": "A mane"
+  },
+  {
+    "id": "general-15",
+    "category": "general",
+    "question": "Which U.S. President is famous for saying I choose not to run?",
+    "answer": "Calvin Coolidge"
+  },
+  {
+    "id": "geography-15",
+    "category": "geography",
+    "question": "Which two countries border the Dead Sea?",
+    "answer": "Jordan and Israel"
+  },
+  {
+    "id": "history-15",
+    "category": "history",
+    "question": "What term did hippies use to refer to the institutions and structures they rejected?",
+    "answer": "The Establishment"
+  },
+  {
+    "id": "literature-15",
+    "category": "literature",
+    "question": "Who lost the list of passwords for the Gryffindor tower in Harry Potter and the Prisoner of Azkaban?",
+    "answer": "Neville Longbottom"
+  },
+  {
+    "id": "music-15",
+    "category": "music",
+    "question": "This Guyana-born musician released the song Electric Avenue which, in 1983, became both U.S. and UK number 2?",
+    "answer": "Eddy Grant"
+  },
+  {
+    "id": "science-technology-15",
+    "category": "science technology",
+    "question": "Chop Suey, a pasta dish consisting of short noodles, was originally made and served in which country?",
+    "answer": "USA"
+  },
+  {
+    "id": "sports-15",
+    "category": "sports",
+    "question": "Karl Malone received the award Most Valuable Player in 1996-97. What team did he play for?",
+    "answer": "Utah Jazz"
+  },
+  {
+    "id": "world-15",
+    "category": "world",
+    "question": "The Great Pyramid of Giza, the oldest of the Seven Wonders of the Ancient World, was built approximately how long ago?",
+    "answer": "4500 years ago"
+  },
+  {
+    "id": "video-games-15",
+    "category": "video games",
+    "question": "What is the name of the enemy faction in the first N.O.V.A?",
+    "answer": "Xenos"
+  },
+  {
+    "id": "animals-16",
+    "category": "animals",
+    "question": "What is the average lifespan of a lion living in the wild?",
+    "answer": "10 -15 years"
+  },
+  {
+    "id": "general-16",
+    "category": "general",
+    "question": "What type of chocolate contains the most  flavonoids and may help lower your cholesterol?",
+    "answer": "Dark chocolate"
+  },
+  {
+    "id": "geography-16",
+    "category": "geography",
+    "question": "What are the three Benelux countries?",
+    "answer": "Belgium, Netherlands and Luxembourg"
+  },
+  {
+    "id": "history-16",
+    "category": "history",
+    "question": "Which American novelist, held Acid Tests in the 1960s, together with his circle of friends, known as the Merry Pranksters?",
+    "answer": "Ken Kesey"
+  },
+  {
+    "id": "literature-16",
+    "category": "literature",
+    "question": "In Harry Potter and the Half-Blood Prince, who was bitten by the werewolf Fenfir Greyback?",
+    "answer": "Bill"
+  },
+  {
+    "id": "music-16",
+    "category": "music",
+    "question": "Musician Donovan Philips Leitch, simply known as Donovan, was born on May 10, 1946 in what country?",
+    "answer": "Scotland"
+  },
+  {
+    "id": "science-technology-16",
+    "category": "science technology",
+    "question": "In 2003, the FDA issued a warning about a possible connection between green onions and which disease?",
+    "answer": "Hepatitis A"
+  },
+  {
+    "id": "sports-16",
+    "category": "sports",
+    "question": "Who is the first player to top 20,000 points in NBA?",
+    "answer": "Bob Pettit"
+  },
+  {
+    "id": "world-16",
+    "category": "world",
+    "question": "According to legends, what was the purpose of the most mysterious of the Seven Wonders of the Ancient World -- The Hanging Gardens of Babylon?",
+    "answer": "Comfort a rulers wife"
+  },
+  {
+    "id": "video-games-16",
+    "category": "video games",
+    "question": "On which planet does the first two missions in N.O.V.A 2 take place?",
+    "answer": "Aquarius"
+  },
+  {
+    "id": "animals-17",
+    "category": "animals",
+    "question": "Cats twitch the tips of their tails slightly when hunting or when angry, while stronger twitching indicates what?",
+    "answer": "Displeasure"
+  },
+  {
+    "id": "general-17",
+    "category": "general",
+    "question": "How much did the USA pay Russia for Alaska?",
+    "answer": "$7.2 million"
+  },
+  {
+    "id": "geography-17",
+    "category": "geography",
+    "question": "What are the Tropic of Cancer and the Tropic of Capricorn?",
+    "answer": "Lines of latitude"
+  },
+  {
+    "id": "history-17",
+    "category": "history",
+    "question": "The Free Speech Movement was a student protest that began in 1964 on the campus of which university?",
+    "answer": "University of California, Berkeley"
+  },
+  {
+    "id": "literature-17",
+    "category": "literature",
+    "question": "Who killed Dumbledore in Harry Potter and the Half-Blood Prince?",
+    "answer": "Professor Snape"
+  },
+  {
+    "id": "music-17",
+    "category": "music",
+    "question": "What is the name of the song which was a #1 hit for The Knack in 1979?",
+    "answer": "My Sharona"
+  },
+  {
+    "id": "science-technology-17",
+    "category": "science technology",
+    "question": "If you have hyperthyroidism, your body is overproducing what hormone?",
+    "answer": "Thyroxine"
+  },
+  {
+    "id": "sports-17",
+    "category": "sports",
+    "question": "George Muresan and Manute Bol are the tallest players in NBA history. How tall are they?",
+    "answer": "77 (2.31m)"
+  },
+  {
+    "id": "world-17",
+    "category": "world",
+    "question": "The Statue of Zeus, a Wonder of the Ancient World created in the ancient city of Olympia in 435 BC, was made primarily of what material?",
+    "answer": "Ivory"
+  },
+  {
+    "id": "video-games-17",
+    "category": "video games",
+    "question": "Who helps Kal Wardin find the Judger artifact aboard Therrius in N.O.V.A?",
+    "answer": "MazRah"
+  },
+  {
+    "id": "animals-18",
+    "category": "animals",
+    "question": "If a cat pushes its face against your head, this means what?",
+    "answer": "Acceptance"
+  },
+  {
+    "id": "general-18",
+    "category": "general",
+    "question": "At what temperature is the Fahrenheit temperature equal the Celsius temperature?",
+    "answer": "-40 degrees"
+  },
+  {
+    "id": "geography-18",
+    "category": "geography",
+    "question": "Which statement about the emu and the kangaroo is not true?",
+    "answer": "Both are indigenous only to Australia."
+  },
+  {
+    "id": "history-18",
+    "category": "history",
+    "question": "Which British band released the hit single Hippy Hippy Shake in 1963?",
+    "answer": "The Swinging Blue Jeans"
+  },
+  {
+    "id": "literature-18",
+    "category": "literature",
+    "question": "What is James Potter called by Lily Evans in Harry Potter and the Order of the Phoenix?",
+    "answer": "A selfish, bullying toerag"
+  },
+  {
+    "id": "music-18",
+    "category": "music",
+    "question": "Which song recorded by Simon  Garfunkel was a # 1 song in 1970?",
+    "answer": "Bridge Over Troubled Water"
+  },
+  {
+    "id": "science-technology-18",
+    "category": "science technology",
+    "question": "Your physician has ordered an electroencephalogram (EEG), the graphic recording of the electrical activity of what organ?",
+    "answer": "Brain"
+  },
+  {
+    "id": "sports-18",
+    "category": "sports",
+    "question": "Who is the shortest player in the history of NBA?",
+    "answer": "Tyronne Bogues"
+  },
+  {
+    "id": "world-18",
+    "category": "world",
+    "question": "Built in honor of the Greek goddess Artemis, the Temple of Artemis was an enormous architectural construction for its time. In Greek mythology, Artemis is the goddes of what?",
+    "answer": "Hunt and the moon"
+  },
+  {
+    "id": "video-games-18",
+    "category": "video games",
+    "question": "Who is the leader of the Volterites in N.O.V.A?",
+    "answer": "The Overseer"
+  },
+  {
+    "id": "animals-19",
+    "category": "animals",
+    "question": "Cats generally purr when they are happy, but they can also be heard purring in what other situation?",
+    "answer": "When they are distressed or in pain"
+  },
+  {
+    "id": "general-19",
+    "category": "general",
+    "question": "What musical instrument made jazz performer Lionel Hampton famous?",
+    "answer": "Vibes"
+  },
+  {
+    "id": "geography-19",
+    "category": "geography",
+    "question": "What was the former name of the city of Istanbul ?",
+    "answer": "Constantinople"
+  },
+  {
+    "id": "history-19",
+    "category": "history",
+    "question": "Which 1970 book includes advice on such topics as growing marijuana, starting a pirate radio station and stealing food?",
+    "answer": "Steal This Book"
+  },
+  {
+    "id": "literature-19",
+    "category": "literature",
+    "question": "What house was Cho Chang in, as explained in Harry Potter and the Prisoner of Azkaban, Order of the Pheonix, and Goblet of Fire?",
+    "answer": "Ravenclaw"
+  },
+  {
+    "id": "music-19",
+    "category": "music",
+    "question": "What hit performed by The Rolling Stones was a # 1 song in 1973?",
+    "answer": "Angie"
+  },
+  {
+    "id": "science-technology-19",
+    "category": "science technology",
+    "question": "In the US, what was the average street cost of a lid (3/4 ounce bag) of marijuana in the mid 1970s?",
+    "answer": "$15.00"
+  },
+  {
+    "id": "sports-19",
+    "category": "sports",
+    "question": "This college and pro great had a very strange nickname -Crazy Legs.   His last name was Hirsch.  What was his real first name ?",
+    "answer": "Elroy"
+  },
+  {
+    "id": "world-19",
+    "category": "world",
+    "question": "Like the Great Pyramid of Giza, the Mausoleum of Maussollos is the burial place of an ancient ruler - king Mausollos of Caria. Who conceived the idea of building this ancient wonder of the world?",
+    "answer": "Maussolloss sister"
+  },
+  {
+    "id": "video-games-19",
+    "category": "video games",
+    "question": "Which Xeno is capable of teleporting in N.O.V.A?",
+    "answer": "Heavy Demon"
+  },
+  {
+    "id": "animals-20",
+    "category": "animals",
+    "question": "How many different vocalization sounds does a cat make?",
+    "answer": "100"
+  },
+  {
+    "id": "general-20",
+    "category": "general",
+    "question": "What are the only two landlocked countries in South America ?",
+    "answer": "Bolivia and Paraguay"
+  },
+  {
+    "id": "geography-20",
+    "category": "geography",
+    "question": "Where would you find the shortest river in the world?",
+    "answer": "Montana"
+  },
+  {
+    "id": "history-20",
+    "category": "history",
+    "question": "In 1969, John Lennon and Yoko Ono held two, week-long Bed-Ins for Peace. In which city was their first Bed-In?",
+    "answer": "Amsterdam"
+  },
+  {
+    "id": "literature-20",
+    "category": "literature",
+    "question": "Who gave Dudley a pigs tail using a pink umbrella in the book Harry Potter and the Philosophers Stone?",
+    "answer": "Rubeus Hagrid"
+  },
+  {
+    "id": "music-20",
+    "category": "music",
+    "question": "What song by Andy Gibb topped the charts in 1977?",
+    "answer": "I Just Want to Be Your Everything"
+  },
+  {
+    "id": "science-technology-20",
+    "category": "science technology",
+    "question": "What is marijuanas primary active ingredient?",
+    "answer": "THC"
+  },
+  {
+    "id": "sports-20",
+    "category": "sports",
+    "question": "When did Miami Heat enter the NBA?",
+    "answer": "1988"
+  },
+  {
+    "id": "world-20",
+    "category": "world",
+    "question": "The Colossus of Rhodes was a giant statue, erected at the Greek island Rhodes harbor in 3rd century BC. Which ancient Greek god did the statue depict?",
+    "answer": "Helios"
+  },
+  {
+    "id": "video-games-20",
+    "category": "video games",
+    "question": "What is the name of the damsel you have to save in the classic arcade game Donkey Kong?",
+    "answer": "Pauline"
+  },
+  {
+    "id": "animals-21",
+    "category": "animals",
+    "question": "What was the largest  eagle ever found on Earth?",
+    "answer": "Haasts Eagle"
+  },
+  {
+    "id": "general-21",
+    "category": "general",
+    "question": "Which word means a practitioner of the martial art of Okinawan origin, karate?",
+    "answer": "Karateka"
+  },
+  {
+    "id": "geography-21",
+    "category": "geography",
+    "question": "What major geographical feature is located at 23.5 degrees North latitude?",
+    "answer": "The Tropic of Cancer"
+  },
+  {
+    "id": "history-21",
+    "category": "history",
+    "question": "What Union General in charge was defeated during the First Battle of Bull Run, the first major land battle of the American Civil War?",
+    "answer": "McDowell"
+  },
+  {
+    "id": "literature-21",
+    "category": "literature",
+    "question": "In Harry Potter and the Philosophers Stone, after getting off the Hogwarts Express, how did Harry and his fellow First Years get to the castle?",
+    "answer": "by boat across the lake"
+  },
+  {
+    "id": "music-21",
+    "category": "music",
+    "question": "Which song was a #1 hit for The Jackson 5 in 1970?",
+    "answer": "The Love You Save"
+  },
+  {
+    "id": "science-technology-21",
+    "category": "science technology",
+    "question": "How many different chemicals can be found in marijuana?",
+    "answer": "More than 400"
+  },
+  {
+    "id": "sports-21",
+    "category": "sports",
+    "question": "Which division do the Sacramento Kings play in?",
+    "answer": "Pacific Division of the Western Conference"
+  },
+  {
+    "id": "world-21",
+    "category": "world",
+    "question": "Which Southern state of the United States has a nickname The Magnolia State and a name that is the same as that of a big river?",
+    "answer": "Mississippi"
+  },
+  {
+    "id": "video-games-21",
+    "category": "video games",
+    "question": "Who or what turned Warios treasure into monsters in the game, Wario World?",
+    "answer": "The black jewel"
+  },
+  {
+    "id": "animals-22",
+    "category": "animals",
+    "question": "Which term refers to the group formed by frogs and amphibians?",
+    "answer": "Herps"
+  },
+  {
+    "id": "general-22",
+    "category": "general",
+    "question": "Which device was patented in 1970 by  Douglas Engelbart, an American inventor of Norwegian descent?",
+    "answer": "The computer mouse"
+  },
+  {
+    "id": "geography-22",
+    "category": "geography",
+    "question": "Which would be found at 39 degrees 43 minutes North latitude?",
+    "answer": "The majority of the Mason-Dixon Line."
+  },
+  {
+    "id": "history-22",
+    "category": "history",
+    "question": "During the American Civil War, in April 1862, Union Flag Officer David Farragut, who was in command of the West Gulf Blockading Squadron, took control of which vital port of the South?",
+    "answer": "New Orleans"
+  },
+  {
+    "id": "literature-22",
+    "category": "literature",
+    "question": "Who saved Harry from Voldemort in the Forbidden Forest in the first volume of the Harry Potter series?",
+    "answer": "Firenze"
+  },
+  {
+    "id": "music-22",
+    "category": "music",
+    "question": "Which song was a #1 hit for Olivia Newton-John in 1974?",
+    "answer": "I Honestly Love You"
+  },
+  {
+    "id": "science-technology-22",
+    "category": "science technology",
+    "question": "Which side effect is not related to the use of marijuana?",
+    "answer": "Violent behaviour"
+  },
+  {
+    "id": "sports-22",
+    "category": "sports",
+    "question": "In professional wrestling, the high side thrust kick, often used by Shawn Michaels as a finishing move, is also known by what name?",
+    "answer": "Sweet Chin Music"
+  },
+  {
+    "id": "world-22",
+    "category": "world",
+    "question": "Who is the little brother of Ralphie, the main character of A Christmas Story?",
+    "answer": "Randy"
+  },
+  {
+    "id": "video-games-22",
+    "category": "video games",
+    "question": "In the Mario games, what animal is a paratroopa?",
+    "answer": "A turtle"
+  },
+  {
+    "id": "animals-23",
+    "category": "animals",
+    "question": "Which statement about elephants is untrue?",
+    "answer": "Elephants do not have great memories"
+  },
+  {
+    "id": "general-23",
+    "category": "general",
+    "question": "When did the famous American crooner Nat King Cole and his daughter Natalie Cole record their hit song, Unforgettable”?",
+    "answer": "Never"
+  },
+  {
+    "id": "geography-23",
+    "category": "geography",
+    "question": "Which country held the record for the highest birth rate in the 2005 world statistics?",
+    "answer": "Niger"
+  },
+  {
+    "id": "history-23",
+    "category": "history",
+    "question": "What African American Regiment helped to assault Fort Wagner in South Carolina during the American Civil War?",
+    "answer": "54th Massachusetts"
+  },
+  {
+    "id": "literature-23",
+    "category": "literature",
+    "question": "Why were Harry and Hermione at the top of the tallest astronomy tower when they were caught by Filch in Harry Potter and the Philosophers Stone?",
+    "answer": "They were giving Norbert to Charlies friends."
+  },
+  {
+    "id": "music-23",
+    "category": "music",
+    "question": "What song by Don McLean became a #1 song in  the U.S in 1972?",
+    "answer": "American Pie"
+  },
+  {
+    "id": "science-technology-23",
+    "category": "science technology",
+    "question": "By amending its Opium Act in 1976, the government of which country decided to treat possession of up to 30 grams of marijuana as an activity not for prosecution, detection or arrest?",
+    "answer": "Holland"
+  },
+  {
+    "id": "sports-23",
+    "category": "sports",
+    "question": "How many home runs did Hank Aaron hit in his career?",
+    "answer": "755"
+  },
+  {
+    "id": "world-23",
+    "category": "world",
+    "question": "What does Ralphies dad win in A Christmas Story?",
+    "answer": "Womans Leg Lamp"
+  },
+  {
+    "id": "video-games-23",
+    "category": "video games",
+    "question": "When first created, Mario game character, Birdo, was what?",
+    "answer": "A boy"
+  },
+  {
+    "id": "animals-24",
+    "category": "animals",
+    "question": "How do scientists calculate the age of a fish?",
+    "answer": "They count the growth rings on the ear bone."
+  },
+  {
+    "id": "general-24",
+    "category": "general",
+    "question": "What does the Yiddish word Bupkis mean in English?",
+    "answer": "Nothing"
+  },
+  {
+    "id": "geography-24",
+    "category": "geography",
+    "question": "Measuring at the Equator, what is the closest approximation of the Earths circumference?",
+    "answer": "24,900 miles"
+  },
+  {
+    "id": "history-24",
+    "category": "history",
+    "question": "Which general commanded the Confederate forces at the Battle of Gettysburg, that started on July 1, 1863?",
+    "answer": "Robert E. Lee"
+  },
+  {
+    "id": "literature-24",
+    "category": "literature",
+    "question": "What was Harry Potters first Famous Witch and Wizards card according to the first volume of the series?",
+    "answer": "Albus Dumbledore"
+  },
+  {
+    "id": "music-24",
+    "category": "music",
+    "question": "Who sang How Long,  a single with significant chart success, achieving a place in the top 20 UK Singles Chart, and reaching number 3 USA charts?",
+    "answer": "Ace"
+  },
+  {
+    "id": "science-technology-24",
+    "category": "science technology",
+    "question": "What US state enacted Proposition 215, the Compassionate Use Act, which allowed sick and dying patients to legally use marijuana for medicinal purposes?",
+    "answer": "California"
+  },
+  {
+    "id": "sports-24",
+    "category": "sports",
+    "question": "How many games are in a Major League Baseball season per team?",
+    "answer": "162"
+  },
+  {
+    "id": "world-24",
+    "category": "world",
+    "question": "In A Christmas Story which famous piece of music always played in the background, when the bully and his minion entered a scene?",
+    "answer": "Peter and the Wolf"
+  },
+  {
+    "id": "video-games-24",
+    "category": "video games",
+    "question": "In the Mario video games, Bowser is the king of what?",
+    "answer": "Koopas"
+  },
+  {
+    "id": "animals-25",
+    "category": "animals",
+    "question": "Pound for pound, humans are not the strongest animals. What is considered the strongest species, pound for pound?",
+    "answer": "The Hercules beetle"
+  },
+  {
+    "id": "general-25",
+    "category": "general",
+    "question": "In ancient times, which stone was believed to protect from drunkenness?",
+    "answer": "amethyst"
+  },
+  {
+    "id": "geography-25",
+    "category": "geography",
+    "question": "The people of which country watched the most TV per week in 2005?",
+    "answer": "Thailand"
+  },
+  {
+    "id": "history-25",
+    "category": "history",
+    "question": "Ulysses S. Grant and Robert E. Lee served together in which military conflict, regarded as a prelude to the American Civil War?",
+    "answer": "Mexican War"
+  },
+  {
+    "id": "literature-25",
+    "category": "literature",
+    "question": "Who gave Harry his invisibility cloak in Harry Potter and the Philosophers Stone?",
+    "answer": "Dumbledore"
+  },
+  {
+    "id": "music-25",
+    "category": "music",
+    "question": "Who performed 70s hit, Undercover Angel?",
+    "answer": "Alan O Day"
+  },
+  {
+    "id": "science-technology-25",
+    "category": "science technology",
+    "question": "The sphygmomanometer is a device invented by Samuel Siegfried Karl Ritter von Basch, used to measure what?",
+    "answer": "Blood pressure"
+  },
+  {
+    "id": "sports-25",
+    "category": "sports",
+    "question": "For what team did Tony Dorsett play after he left the Cowboys?",
+    "answer": "Denver Broncos"
+  },
+  {
+    "id": "world-25",
+    "category": "world",
+    "question": "What present does Ralphie want more than anything in the film A Christmas Story?",
+    "answer": "Red Ryder BB Gun"
+  },
+  {
+    "id": "video-games-25",
+    "category": "video games",
+    "question": "Who is the last boss in video game Paper Mario 2?",
+    "answer": "Shadow Queen"
+  },
+  {
+    "id": "animals-26",
+    "category": "animals",
+    "question": "Human beings have 23 pairs of  chromosomes. Which animal has the most chromosomes?",
+    "answer": "hermit crabs"
+  },
+  {
+    "id": "general-26",
+    "category": "general",
+    "question": "Who invented the ball point pen?",
+    "answer": "Jozsef Laszlo Biro"
+  },
+  {
+    "id": "geography-26",
+    "category": "geography",
+    "question": "The highest mountain peak on our planet is Mount Everest. It was first climbed by Edmund Hillary and Tenzing Norgay on May 29, 1953. What is the home country of Sir Edmund Hillary?",
+    "answer": "New Zealand"
+  },
+  {
+    "id": "history-26",
+    "category": "history",
+    "question": "What play was President Lincoln watching at Fords Theatre, when he was assassinated by a Southern sympathizer from Maryland?",
+    "answer": "Our American Cousin"
+  },
+  {
+    "id": "literature-26",
+    "category": "literature",
+    "question": "In which Stephen King story do we meet the evil Randall Flagg?",
+    "answer": "The Stand"
+  },
+  {
+    "id": "music-26",
+    "category": "music",
+    "question": "Who performed Day after Day, a track from the 1971 album, Straight Up?",
+    "answer": "Badfinger"
+  },
+  {
+    "id": "science-technology-26",
+    "category": "science technology",
+    "question": "What medical term is synonym of jaundice, a condition characterized by yellowing of the skin, sclera and mucous membranes?",
+    "answer": "Icterus"
+  },
+  {
+    "id": "sports-26",
+    "category": "sports",
+    "question": "The Cowboys had the first selection in the 1974 draft. Who did they take?",
+    "answer": "Ed Too Tall  Jones"
+  },
+  {
+    "id": "world-26",
+    "category": "world",
+    "question": "Where do the Parkers end up having Christmas dinner in the film A Christmas Story?",
+    "answer": "Chinese Restaurant"
+  },
+  {
+    "id": "video-games-26",
+    "category": "video games",
+    "question": "Which movie is this Warcraft 3 quote from?",
+    "answer": "Cool Hand Luke"
+  },
+  {
+    "id": "animals-27",
+    "category": "animals",
+    "question": "What type of animal is a lamprey?",
+    "answer": "fish"
+  },
+  {
+    "id": "general-27",
+    "category": "general",
+    "question": "What was the first product to have a bar code?",
+    "answer": "Wrigleys gum"
+  },
+  {
+    "id": "geography-27",
+    "category": "geography",
+    "question": "Which saltwater lake, bordered on the west by Azerbaijan and Russia, is the largest inland body of water in the world?",
+    "answer": "Caspian Sea"
+  },
+  {
+    "id": "history-27",
+    "category": "history",
+    "question": "Which was the formal reason for the end of World War II, on September 2, 1945?",
+    "answer": "The formal surrender of Japan"
+  },
+  {
+    "id": "literature-27",
+    "category": "literature",
+    "question": "In which Stephen King story do we meet a banker from Maine named Andy Dufresne?",
+    "answer": "Shawshank Redemption"
+  },
+  {
+    "id": "music-27",
+    "category": "music",
+    "question": "What early to mid-1970s group, originally called Blåblus, made a successful cover of B. J. Thomas 1969 song, Hooked on a Feeling?",
+    "answer": "Blue Swede"
+  },
+  {
+    "id": "science-technology-27",
+    "category": "science technology",
+    "question": "The presence of gallstones in the gallbladder is defined by what medical term?",
+    "answer": "Cholelithiasis"
+  },
+  {
+    "id": "sports-27",
+    "category": "sports",
+    "question": "Troy Aikman graduated from UCLA, but where did he begin his college career?",
+    "answer": "Oklahoma"
+  },
+  {
+    "id": "world-27",
+    "category": "world",
+    "question": "What favorite television show did the film A Christmas Story inspire?",
+    "answer": "The Wonder Years"
+  },
+  {
+    "id": "video-games-27",
+    "category": "video games",
+    "question": "Where does the popular video game character Mario live?",
+    "answer": "The Mushroom Kingdom"
+  },
+  {
+    "id": "animals-28",
+    "category": "animals",
+    "question": "What is the name of the first book by Darwin that directly dealt with evolution?",
+    "answer": "On the Origins of the Species"
+  },
+  {
+    "id": "general-28",
+    "category": "general",
+    "question": "What do we call a storage place for bees?",
+    "answer": "Apiary"
+  },
+  {
+    "id": "geography-28",
+    "category": "geography",
+    "question": "Which body of water, situated in Southern Siberia, is the deepest and oldest freshwater lake on Earth?",
+    "answer": "Baikal"
+  },
+  {
+    "id": "history-28",
+    "category": "history",
+    "question": "What two countries were invaded by Germany on 9 April 1940?",
+    "answer": "Norway and Denmark"
+  },
+  {
+    "id": "literature-28",
+    "category": "literature",
+    "question": "Paul Edgecomb is a character in which Stephen King story?",
+    "answer": "The Green Mile"
+  },
+  {
+    "id": "music-28",
+    "category": "music",
+    "question": "Chevy Van, a 1974 song which tells a story about a driver, who picks up a girl, was performed by what singer?",
+    "answer": "Sammy Johns"
+  },
+  {
+    "id": "science-technology-28",
+    "category": "science technology",
+    "question": "The term encephalon, defined as the brain of a vertebrate, derives from a Greek word which means what?",
+    "answer": "In the head"
+  },
+  {
+    "id": "sports-28",
+    "category": "sports",
+    "question": "Where were the NBA Hawks located, before moving to Atlanta?",
+    "answer": "St. Louis,MO"
+  },
+  {
+    "id": "world-28",
+    "category": "world",
+    "question": "In the United Kingdom, what holiday is December 26th?",
+    "answer": "Boxing Day"
+  },
+  {
+    "id": "video-games-28",
+    "category": "video games",
+    "question": "What is Marios nationality according to Nintendo video games?",
+    "answer": "Italian"
+  },
+  {
+    "id": "animals-29",
+    "category": "animals",
+    "question": "What maximum height at the withers can Chihuahuas reach?",
+    "answer": "15 inches (38 cm)"
+  },
+  {
+    "id": "general-29",
+    "category": "general",
+    "question": "Former NBA coach Frank Layton once fined small forward Adrian Dantley thirty pieces of silver.  What did Layton say the fine was for?",
+    "answer": "Betrayal"
+  },
+  {
+    "id": "geography-29",
+    "category": "geography",
+    "question": "What Canadian lake is the largest in the world, located on an island?",
+    "answer": "Nettilling Lake"
+  },
+  {
+    "id": "history-29",
+    "category": "history",
+    "question": "In which month of 1940 did the Soviet Union occupy Latvia, Lithuania, and Estonia?",
+    "answer": "June"
+  },
+  {
+    "id": "literature-29",
+    "category": "literature",
+    "question": "Jud Crandall and Louis Creed are characters in which Stephen King story?",
+    "answer": "Pet Sematary"
+  },
+  {
+    "id": "music-29",
+    "category": "music",
+    "question": "Who sang the massive, international 1974 hit, Beach Baby?",
+    "answer": "First Class"
+  },
+  {
+    "id": "science-technology-29",
+    "category": "science technology",
+    "question": "The term blepharo derives from a Greek word and refers to which part of the body?",
+    "answer": "Eyelid"
+  },
+  {
+    "id": "sports-29",
+    "category": "sports",
+    "question": "Where did the Atlanta Braves team originate?",
+    "answer": "Boston"
+  },
+  {
+    "id": "world-29",
+    "category": "world",
+    "question": "The burning of the Yule Log is one of many Christmas traditions that come from the Yule festival. Do you know what this tradition symbolizes?",
+    "answer": "The returning light"
+  },
+  {
+    "id": "video-games-29",
+    "category": "video games",
+    "question": "What was the first video game in which Mario appeared?",
+    "answer": "Donkey Kong"
+  },
+  {
+    "id": "animals-30",
+    "category": "animals",
+    "question": "Chihuahuas are the only dogs to be born with what?",
+    "answer": "An incomplete skull"
+  },
+  {
+    "id": "general-30",
+    "category": "general",
+    "question": "King John Sobieski of Poland saved Vienna from Ottoman invaders. In his honor something new was invented.  What was it ?",
+    "answer": "The bagel"
+  },
+  {
+    "id": "geography-30",
+    "category": "geography",
+    "question": "Which tiny lake located in Tibet is the highest lake on Earth?",
+    "answer": "Lhagba Pool"
+  },
+  {
+    "id": "history-30",
+    "category": "history",
+    "question": "Nazi Germanys attempt at invading the Soviet Union, known as Operation Barbarossa, started on what date?",
+    "answer": "22 June, 1941"
+  },
+  {
+    "id": "literature-30",
+    "category": "literature",
+    "question": "In which Stephen King story do we meet a red-headed character named Malachai?",
+    "answer": "Children of the Corn"
+  },
+  {
+    "id": "music-30",
+    "category": "music",
+    "question": "What rock band, originally called Fat City, sang the 1976 hit, Afternoon Delight?",
+    "answer": "Starland Vocal Band"
+  },
+  {
+    "id": "science-technology-30",
+    "category": "science technology",
+    "question": "The medical prefix bucco refers to which part of the head?",
+    "answer": "Cheek"
+  },
+  {
+    "id": "sports-30",
+    "category": "sports",
+    "question": "Where were the Dodgers playing before they moved to L.A.?",
+    "answer": "Brooklyn, NY"
+  },
+  {
+    "id": "world-30",
+    "category": "world",
+    "question": "What is the capital of the biggest Muslim-majority country, which is officially not a city but a province?",
+    "answer": "Jakarta"
+  },
+  {
+    "id": "video-games-30",
+    "category": "video games",
+    "question": "What does the Fire Flower do to Mario in the Mario video games?",
+    "answer": "Allows him to throw fire balls."
+  },
+  {
+    "id": "animals-31",
+    "category": "animals",
+    "question": "What is the average lifespan of Chihuahuas?",
+    "answer": "8- 18 years"
+  },
+  {
+    "id": "general-31",
+    "category": "general",
+    "question": "It has an unemployment rate  of 15%. According to the 2000 Census it is the poorest of   the 100 largest US Cities.  Which city is it?",
+    "answer": "Detroit"
+  },
+  {
+    "id": "geography-31",
+    "category": "geography",
+    "question": "The word volcano comes from the name of the Roman god of fire, Vulcan. Who is the analogue of Vulcan in Greek mythology?",
+    "answer": "Hephaestus"
+  },
+  {
+    "id": "history-31",
+    "category": "history",
+    "question": "The date November 11, 1918 is famous with what event?",
+    "answer": "World War I ended"
+  },
+  {
+    "id": "literature-31",
+    "category": "literature",
+    "question": "In which Stephen King story are we introduced to a recovering alcoholic named Jack Torrance?",
+    "answer": "The Shining"
+  },
+  {
+    "id": "music-31",
+    "category": "music",
+    "question": "What British singer performed the 1972 hit, Beautiful Sunday?",
+    "answer": "Daniel Boone"
+  },
+  {
+    "id": "science-technology-31",
+    "category": "science technology",
+    "question": "The medical prefix oophoro, which derives from Greek, refers to which part of the body?",
+    "answer": "Ovary"
+  },
+  {
+    "id": "sports-31",
+    "category": "sports",
+    "question": "What was the original home to the NFL Rams?",
+    "answer": "Cleveland, OH"
+  },
+  {
+    "id": "world-31",
+    "category": "world",
+    "question": "Which big capital city is famous for being the site of the magnificent Saint Basils Cathedral?",
+    "answer": "Moscow"
+  },
+  {
+    "id": "video-games-31",
+    "category": "video games",
+    "question": "What effect does the Super Mushroom have on Mario in the popular series of video games?",
+    "answer": "It makes him bigger."
+  },
+  {
+    "id": "animals-32",
+    "category": "animals",
+    "question": "The Chihuahua Gidget is famous for what reason?",
+    "answer": "It was a mascot for Taco Bell."
+  },
+  {
+    "id": "general-32",
+    "category": "general",
+    "question": "This historical event occured in 1881 in the United States. It has been the  story line for at least 4 major motion pictures. What was this event?",
+    "answer": "The Gunfight at the O.K. Corral"
+  },
+  {
+    "id": "geography-32",
+    "category": "geography",
+    "question": "Which volcano, located on Ross Island, Antarctica, is the southernmost active volcano on Earth?",
+    "answer": "Mount Erebus"
+  },
+  {
+    "id": "history-32",
+    "category": "history",
+    "question": "What happened on July 4, 1826?",
+    "answer": "Both Thomas Jefferson and John Adams died"
+  },
+  {
+    "id": "literature-32",
+    "category": "literature",
+    "question": "Billy Halleck, a rather rotund lawyer, is a character from which Stephen King story?",
+    "answer": "Thinner"
+  },
+  {
+    "id": "music-32",
+    "category": "music",
+    "question": "What RB and soul singer, best known for her hits in the 1970s, performed the single, Right Back Where We Started From in 1975?",
+    "answer": "Maxine Nightingale"
+  },
+  {
+    "id": "science-technology-32",
+    "category": "science technology",
+    "question": "The prefix of Greek origin, oto is used in medical terminology to refer to what body part?",
+    "answer": "Ear"
+  },
+  {
+    "id": "sports-32",
+    "category": "sports",
+    "question": "Where did the Philadelphia Eagles use to play?",
+    "answer": "Pittsburgh and Philadelphia"
+  },
+  {
+    "id": "world-32",
+    "category": "world",
+    "question": "Which city, known as the City of Light, was originally called Lutetia in Latin?",
+    "answer": "Paris"
+  },
+  {
+    "id": "video-games-32",
+    "category": "video games",
+    "question": "What is Marios occupation in the Mario series of games?",
+    "answer": "plumber"
+  },
+  {
+    "id": "animals-33",
+    "category": "animals",
+    "question": "What does the word “hippopotamus” mean?",
+    "answer": "River horse"
+  },
+  {
+    "id": "general-33",
+    "category": "general",
+    "question": "Which President ended Reconstruction ?",
+    "answer": "Hayes"
+  },
+  {
+    "id": "geography-33",
+    "category": "geography",
+    "question": "Popocatépetl, a volcano whose name means Smoking Mountain, is 70 km away from the capital of which American country?",
+    "answer": "Mexico"
+  },
+  {
+    "id": "history-33",
+    "category": "history",
+    "question": "With what nations military did the US conduct desert exercises in 1981?",
+    "answer": "Egypt"
+  },
+  {
+    "id": "literature-33",
+    "category": "literature",
+    "question": "The paraplegic Marty Coslaw is a character in which Stephen King story?",
+    "answer": "Silver Bullet"
+  },
+  {
+    "id": "music-33",
+    "category": "music",
+    "question": "Who performed the hit song Having My Baby in 1976, in duet with Odia Coates?",
+    "answer": "Paul Anka"
+  },
+  {
+    "id": "science-technology-33",
+    "category": "science technology",
+    "question": "Scientists differentiate what three basic types of memory, based on the duration of memory retention?",
+    "answer": "Sensory memory, short-term memory, and long-term memory"
+  },
+  {
+    "id": "sports-33",
+    "category": "sports",
+    "question": "To which city do the Sacramento Kings trace their origins?",
+    "answer": "Rochester, NY"
+  },
+  {
+    "id": "world-33",
+    "category": "world",
+    "question": "Who was the first person to sign the the United States Declaration of Independence?",
+    "answer": "John Hancock"
+  },
+  {
+    "id": "video-games-33",
+    "category": "video games",
+    "question": "What is the name of the land where most of the Legend of Zelda games take place?",
+    "answer": "Hyrule"
+  },
+  {
+    "id": "animals-34",
+    "category": "animals",
+    "question": "How long in years is the life span of an average wild hippopotamus?",
+    "answer": "40-50"
+  },
+  {
+    "id": "general-34",
+    "category": "general",
+    "question": "What percentage of women do not wear the correct bra size?",
+    "answer": "50-75%"
+  },
+  {
+    "id": "geography-34",
+    "category": "geography",
+    "question": "Mount Vesuvius, that is notorious for the destruction of two Roman cities in the year 79, was linked most closely to which hero and demigod?",
+    "answer": "Hercules"
+  },
+  {
+    "id": "history-34",
+    "category": "history",
+    "question": "The US mining of what nations harbors created a congressional frenzy in April of 1984 and was  a case heard by the International Court of Justice?",
+    "answer": "Nicaragua"
+  },
+  {
+    "id": "literature-34",
+    "category": "literature",
+    "question": "In which Stephen King story to we meet the intriguing stranger Andre Linoge?",
+    "answer": "Storm of the Century"
+  },
+  {
+    "id": "music-34",
+    "category": "music",
+    "question": "Where did Elvis movie Jailhouse Rock premiere?",
+    "answer": "Memphis, Tennessee"
+  },
+  {
+    "id": "science-technology-34",
+    "category": "science technology",
+    "question": "Typically, how many random items can human short-term memory store?",
+    "answer": "6-8"
+  },
+  {
+    "id": "sports-34",
+    "category": "sports",
+    "question": "Where did the San Francisco Giants play before San Francisco?",
+    "answer": "New York, NY"
+  },
+  {
+    "id": "world-34",
+    "category": "world",
+    "question": "What was the last state to join America?",
+    "answer": "Hawaii"
+  },
+  {
+    "id": "video-games-34",
+    "category": "video games",
+    "question": "Which monster made its first appearance in the game The Legend of Zelda: Majoras Mask?",
+    "answer": "Chu-Chu"
+  },
+  {
+    "id": "animals-35",
+    "category": "animals",
+    "question": "The red kangaroo appears on the Coat of Arms of Australia together with what other endemic Australian animal?",
+    "answer": "Emu"
+  },
+  {
+    "id": "general-35",
+    "category": "general",
+    "question": "How often should a woman change her bra?",
+    "answer": "every 6 months"
+  },
+  {
+    "id": "geography-35",
+    "category": "geography",
+    "question": "What volcano located on the island of Tenerife represents the highest mountain on Spanish territories?",
+    "answer": "Teide"
+  },
+  {
+    "id": "history-35",
+    "category": "history",
+    "question": "In what state was Claus von Bulow prosecuted?",
+    "answer": "Rhode Island"
+  },
+  {
+    "id": "literature-35",
+    "category": "literature",
+    "question": "The former nurse Annie Wilkes is a character from which Stephen King story?",
+    "answer": "Misery"
+  },
+  {
+    "id": "music-35",
+    "category": "music",
+    "question": "What Elvis Presley song was written by Mac Davis and had the alternate title The Vicious Circle ?",
+    "answer": "In the Ghetto"
+  },
+  {
+    "id": "science-technology-35",
+    "category": "science technology",
+    "question": "In the study of memory, what does the term mnemonist refer to?",
+    "answer": "Individual with exceptional memory"
+  },
+  {
+    "id": "sports-35",
+    "category": "sports",
+    "question": "Which is the nickname of North Carolina and of the University of North Carolina at Chapel Hill?",
+    "answer": "Tar Heels"
+  },
+  {
+    "id": "world-35",
+    "category": "world",
+    "question": "In 1776 America declared independence from what country?",
+    "answer": "Great Britain"
+  },
+  {
+    "id": "video-games-35",
+    "category": "video games",
+    "question": "Which one of the Legend of Zelda games does not feature the same Link as the others?",
+    "answer": "Wind Waker"
+  },
+  {
+    "id": "animals-36",
+    "category": "animals",
+    "question": "The diet of the koala consists mainly of what plant species?",
+    "answer": "Eucalyptus"
+  },
+  {
+    "id": "general-36",
+    "category": "general",
+    "question": "What price did someone pay for Marilyn Monroes bra that she wore in the 1959 movie Some Like It Hot?",
+    "answer": "$14,000"
+  },
+  {
+    "id": "geography-36",
+    "category": "geography",
+    "question": "Which is the volcanically active region that is situated in a famous national US park and has a territory of 55 kilometers by 72 kilometers?",
+    "answer": "Yellowstone Caldera"
+  },
+  {
+    "id": "history-36",
+    "category": "history",
+    "question": "What major comic book character underwent a costume change in 1984, wearing a suit that was black and white instead of blue and red?",
+    "answer": "Spiderman"
+  },
+  {
+    "id": "literature-36",
+    "category": "literature",
+    "question": "Johnny Smith is a character that awakens from a coma in which Stephen King story?",
+    "answer": "The Dead Zone"
+  },
+  {
+    "id": "music-36",
+    "category": "music",
+    "question": "Who was in an Elvis movie as a child and then went on to play him as an adult?",
+    "answer": "Kurt Russell"
+  },
+  {
+    "id": "science-technology-36",
+    "category": "science technology",
+    "question": "What is the main cause for most pandemics in history?",
+    "answer": "The domestication of animals"
+  },
+  {
+    "id": "sports-36",
+    "category": "sports",
+    "question": "Which American university has chosen the spider as its official mascot?",
+    "answer": "University of Richmond"
+  },
+  {
+    "id": "world-36",
+    "category": "world",
+    "question": "Where did the first people on North America cross to get to America?",
+    "answer": "Beringa"
+  },
+  {
+    "id": "video-games-36",
+    "category": "video games",
+    "question": "In the Legend of Zelda series of games Link has not worn a tunic in what colour?",
+    "answer": "yellow"
+  },
+  {
+    "id": "animals-37",
+    "category": "animals",
+    "question": "Which Australian animal is the largest living carnivorous marsupial on Earth?",
+    "answer": "The Tasmanian devil"
+  },
+  {
+    "id": "general-37",
+    "category": "general",
+    "question": "There are cases of heterosexual men wearing bras to hide his enlarged chest.  What is the name of the disease that causes this hormonal defect?",
+    "answer": "Gynecomastia"
+  },
+  {
+    "id": "geography-37",
+    "category": "geography",
+    "question": "Where is the southernmost point in all 50 states?",
+    "answer": "Hawaii"
+  },
+  {
+    "id": "history-37",
+    "category": "history",
+    "question": "Robert E. Lee commanded the Confederate army at Gettysburg. Who led the Union forces?",
+    "answer": "George Meade"
+  },
+  {
+    "id": "literature-37",
+    "category": "literature",
+    "question": "Arnie Cunninghams character is a nerdy high school student from which Stephen King story?",
+    "answer": "Christine"
+  },
+  {
+    "id": "music-37",
+    "category": "music",
+    "question": "Which President did Elvis meet at the White House?",
+    "answer": "Richard Nixon"
+  },
+  {
+    "id": "science-technology-37",
+    "category": "science technology",
+    "question": "How many people are overweight around the world?",
+    "answer": "More than 1 billion"
+  },
+  {
+    "id": "sports-37",
+    "category": "sports",
+    "question": "The Eagles athletic teams represent which college/university?",
+    "answer": "Boston College"
+  },
+  {
+    "id": "world-37",
+    "category": "world",
+    "question": "What is the highest mountain peak in the United States?",
+    "answer": "Mount McKinley"
+  },
+  {
+    "id": "video-games-37",
+    "category": "video games",
+    "question": "Which Final Fantasy 3 character is known for blitzes such as Bum Rush, Pummel, and Suplex?",
+    "answer": "Sabin"
+  },
+  {
+    "id": "animals-38",
+    "category": "animals",
+    "question": "Qantas, Australias largest airline company, has what Australian animal on its red-and-white logo?",
+    "answer": "Kangaroo"
+  },
+  {
+    "id": "general-38",
+    "category": "general",
+    "question": "The Yellow River is the second largest river after the Yangtze in what country?",
+    "answer": "China"
+  },
+  {
+    "id": "geography-38",
+    "category": "geography",
+    "question": "The state with the largest area in the lower 48 is?",
+    "answer": "Texas"
+  },
+  {
+    "id": "history-38",
+    "category": "history",
+    "question": "General Lees three corps commanders at Gettysburg were Longstreet,  A.P. Hill and who else?",
+    "answer": "Richard Ewell"
+  },
+  {
+    "id": "literature-38",
+    "category": "literature",
+    "question": "What fantasy series tells us first about a sword, then about the elfstones and finally about a wishsong?",
+    "answer": "Shannara"
+  },
+  {
+    "id": "music-38",
+    "category": "music",
+    "question": "Welsh singer Bonnie Tyler had massive success with what #1 song in 1983?",
+    "answer": "Total Eclipse of the Heart"
+  },
+  {
+    "id": "science-technology-38",
+    "category": "science technology",
+    "question": "At what time in a womans life is she most likely to gain the most weight?",
+    "answer": "During pregnancy"
+  },
+  {
+    "id": "sports-38",
+    "category": "sports",
+    "question": "What is the nickname of the University of Tennessees teams?",
+    "answer": "Volunteers"
+  },
+  {
+    "id": "world-38",
+    "category": "world",
+    "question": "What country gave the Statue of Liberty to America?",
+    "answer": "France"
+  },
+  {
+    "id": "video-games-38",
+    "category": "video games",
+    "question": "What character from the Final Fantasy series used a weapon called the Buster Sword?",
+    "answer": "Cloud Strife"
+  },
+  {
+    "id": "animals-39",
+    "category": "animals",
+    "question": "What is the difference between the male and the female Galah, a cockatoo bird native to Australia?",
+    "answer": "Males and females have different eye colour."
+  },
+  {
+    "id": "general-39",
+    "category": "general",
+    "question": "What type of insects are yellowjackets which live in colonies and build globular paper nests?",
+    "answer": "wasps"
+  },
+  {
+    "id": "geography-39",
+    "category": "geography",
+    "question": "The gowni is a typical national costume in which African country?",
+    "answer": "Tanzania"
+  },
+  {
+    "id": "history-39",
+    "category": "history",
+    "question": "WW II started on September 1, 1939 when Germany invaded which country?",
+    "answer": "Poland"
+  },
+  {
+    "id": "literature-39",
+    "category": "literature",
+    "question": "Which author describes the worlds of the Belgariad and the Malloreon?",
+    "answer": "David Eddings"
+  },
+  {
+    "id": "music-39",
+    "category": "music",
+    "question": "Eddie Rabbitt  Crystal Gayle joined forces in 1983 and had a massive hit in the United States. What was the name of their song that reached #5 on the Billboard charts?",
+    "answer": "You and I"
+  },
+  {
+    "id": "science-technology-39",
+    "category": "science technology",
+    "question": "What does being obese in some countries with food shortages symbolizes?",
+    "answer": "Wealth"
+  },
+  {
+    "id": "sports-39",
+    "category": "sports",
+    "question": "The Boilermakers is the nickname of which American university?",
+    "answer": "Purdue University"
+  },
+  {
+    "id": "world-39",
+    "category": "world",
+    "question": "What was the first state to ratify the US Constitution and therefore the first state of the United States of America?",
+    "answer": "Delaware"
+  },
+  {
+    "id": "video-games-39",
+    "category": "video games",
+    "question": "What was the name of the summoned creatures that aided the characters in the Final Fantasy 8 game?",
+    "answer": "Guardian Forces"
+  },
+  {
+    "id": "animals-40",
+    "category": "animals",
+    "question": "What is the average weight of the Tasmanian Pygmy Possum?",
+    "answer": "About 7g"
+  },
+  {
+    "id": "general-40",
+    "category": "general",
+    "question": "What type of animal is Old Yeller featured in the 1957 classic film Old Yeller?",
+    "answer": "Dog"
+  },
+  {
+    "id": "geography-40",
+    "category": "geography",
+    "question": "Hijab, which is also a term meaning barrier, is worn as a traditional clothing in which countries?",
+    "answer": "Arabic"
+  },
+  {
+    "id": "history-40",
+    "category": "history",
+    "question": "The Tripartite Pact was signed on September 27, 1940 by Germany, Italy and Japan. Later, three more countries joined - Hungary, Romania and Bulgaria. When did Bulgaria join the pact?",
+    "answer": "March 1, 1941"
+  },
+  {
+    "id": "literature-40",
+    "category": "literature",
+    "question": "The fictional spice-drug Melange has a central role in which Sci-fi epic?",
+    "answer": "DUNE"
+  },
+  {
+    "id": "music-40",
+    "category": "music",
+    "question": "What 1984 hit song by Prince was declared the top-selling single of the year by the Billboard magazine?",
+    "answer": "When Doves Cry"
+  },
+  {
+    "id": "science-technology-40",
+    "category": "science technology",
+    "question": "Jason has 3 quarters, 8 nickels, 6 dimes and 3 pennies. How much money does he have?",
+    "answer": "$1.78"
+  },
+  {
+    "id": "sports-40",
+    "category": "sports",
+    "question": "Which team won the 1940 National Football League Championship Game with 73-0?",
+    "answer": "Chicago Bears"
+  },
+  {
+    "id": "world-40",
+    "category": "world",
+    "question": "Who was the first American on the moon?",
+    "answer": "Neil Armstrong"
+  },
+  {
+    "id": "video-games-40",
+    "category": "video games",
+    "question": "Which character was the main villain in the American Final Fantasy 3 game?",
+    "answer": "Kefka"
+  },
+  {
+    "id": "animals-41",
+    "category": "animals",
+    "question": "Which lizard can squirt blood from the corners of its eyes in order to confuse and drive back its enemies?",
+    "answer": "Horned lizard"
+  },
+  {
+    "id": "general-41",
+    "category": "general",
+    "question": "The Yellow Sea is connected to what ocean?",
+    "answer": "Pacific"
+  },
+  {
+    "id": "geography-41",
+    "category": "geography",
+    "question": "Barong is the embroidered formal garment of which country in South-East Asia?",
+    "answer": "The Philippines"
+  },
+  {
+    "id": "history-41",
+    "category": "history",
+    "question": "Even though mainland Britain was not actually invaded in World War II, it had prepared a resistance movement, known under what name?",
+    "answer": "Auxiliary Units"
+  },
+  {
+    "id": "literature-41",
+    "category": "literature",
+    "question": "Which Fantasy Series tells the story of  the War Wizard, Richard Rahl?",
+    "answer": "The Sword of Truth"
+  },
+  {
+    "id": "music-41",
+    "category": "music",
+    "question": "In 1980 US pop music duo Captain  Tennille reached #1 charts with what song?",
+    "answer": "Do That To Me One More Time"
+  },
+  {
+    "id": "science-technology-41",
+    "category": "science technology",
+    "question": "The eyes of a baby weigh about 1/400 of its entire body mass. How much do the eyes of an adult weigh?",
+    "answer": "1/4000 of the body mass"
+  },
+  {
+    "id": "sports-41",
+    "category": "sports",
+    "question": "Which championship game was called The Greatest Game Ever Played and was the first  championship game to go into overtime?",
+    "answer": "The 1958 Championship Game"
+  },
+  {
+    "id": "world-41",
+    "category": "world",
+    "question": "In the classic Christmas movie “It’s A Wonderful Life,” what is the name of the town that George Bailey lives in?",
+    "answer": "Bedford Falls"
+  },
+  {
+    "id": "video-games-41",
+    "category": "video games",
+    "question": "Which Final Fantasy game was released in North America on 7 September 1999?",
+    "answer": "Final Fantasy 8"
+  },
+  {
+    "id": "animals-42",
+    "category": "animals",
+    "question": "The venomous lizard Gila monster was named after what?",
+    "answer": "The Gila River basin"
+  },
+  {
+    "id": "general-42",
+    "category": "general",
+    "question": "What company produces and distributes the citrus flavored soft drink Mello Yello?",
+    "answer": "Coca-Cola"
+  },
+  {
+    "id": "geography-42",
+    "category": "geography",
+    "question": "Three of the enlisted national garments are African, while the fourth one is Norwegian. Which one?",
+    "answer": "Bunad"
+  },
+  {
+    "id": "history-42",
+    "category": "history",
+    "question": "Who accepted the surrender of the German military forces in Northwest Germany, Holland and Denmark on May 4, 1945?",
+    "answer": "General Montgomery"
+  },
+  {
+    "id": "literature-42",
+    "category": "literature",
+    "question": "Which sci-fi classic features the story of an alien invasion thwarted by earths microorganisms?",
+    "answer": "War of the Worlds"
+  },
+  {
+    "id": "music-42",
+    "category": "music",
+    "question": "Which song by Whitesnake was a # 1 song in 1987?",
+    "answer": "Here I Go Again"
+  },
+  {
+    "id": "science-technology-42",
+    "category": "science technology",
+    "question": "Kismet, a complicated technological achievement, is a very important step in the understanding of human facial expressions and their role in socialising. What is actually Kismet?",
+    "answer": "A sociable humanoid robot"
+  },
+  {
+    "id": "sports-42",
+    "category": "sports",
+    "question": "In the 1967 NFL Championship Game Green Bay beat Dallas 21-17. Which nickname is attached to this game?",
+    "answer": "The Ice Bowl"
+  },
+  {
+    "id": "world-42",
+    "category": "world",
+    "question": "In the movie “It’s A Wonderful Life,” what is the name of the guardian angel that looks after George in his time of need?",
+    "answer": "Clarence Oddbody"
+  },
+  {
+    "id": "video-games-42",
+    "category": "video games",
+    "question": "Final Fantasy X featured which mini-game?",
+    "answer": "Blitzball"
+  },
+  {
+    "id": "animals-43",
+    "category": "animals",
+    "question": "The Komodo dragon, the largest living lizard on Earth, lives in which part of the world?",
+    "answer": "Indonesia"
+  },
+  {
+    "id": "general-43",
+    "category": "general",
+    "question": "The term lachanophobia means a fear of what?",
+    "answer": "vegetables"
+  },
+  {
+    "id": "geography-43",
+    "category": "geography",
+    "question": "While driving or walking down Kings Cross Road and Farringdon Road in London few people are aware that unseen beneath them runs which river?",
+    "answer": "River Fleet"
+  },
+  {
+    "id": "history-43",
+    "category": "history",
+    "question": "Which plane was the first operational turbojet to take part in WW II?",
+    "answer": "Messerschmitt 262"
+  },
+  {
+    "id": "literature-43",
+    "category": "literature",
+    "question": "Which fantasy series by C.S. Lewis includes a book entitled The Voyage of the Dawn Treader?",
+    "answer": "The Chronicles of Narnia"
+  },
+  {
+    "id": "music-43",
+    "category": "music",
+    "question": "Which song by Queen from their album The Game reached #1 on the U.S. Billboard Hot 100 in 1980?",
+    "answer": "Another One Bites the Dust"
+  },
+  {
+    "id": "science-technology-43",
+    "category": "science technology",
+    "question": "What British naturalist published the first major scientific study on facial communication in 1872?",
+    "answer": "Charles Darwin"
+  },
+  {
+    "id": "sports-43",
+    "category": "sports",
+    "question": "Which NFL team won their 12th Championship in 1997?",
+    "answer": "Green Bay Packers"
+  },
+  {
+    "id": "world-43",
+    "category": "world",
+    "question": "In the classic movie “It’s A Wonderful Life,” George and Mary were at the gym dancing in a contest. What kind of contest was it?",
+    "answer": "Charleston"
+  },
+  {
+    "id": "video-games-43",
+    "category": "video games",
+    "question": "What is the cheat for getting 50 000 simoleans in the computer game The Sims 2?",
+    "answer": "motherlode"
+  },
+  {
+    "id": "animals-44",
+    "category": "animals",
+    "question": "Which term refers to the self-defense mechanism which allows lizards to break off their tails when captured?",
+    "answer": "Autotomy"
+  },
+  {
+    "id": "general-44",
+    "category": "general",
+    "question": "The oldest surviving violin, date-stamped on the inside, is the Charles IX, made in 1564 by which luthier?",
+    "answer": "Andrea Amati"
+  },
+  {
+    "id": "geography-44",
+    "category": "geography",
+    "question": "Who made the statue of King Richard I outside the Houses of Parliament in Old Palace Yard in London?",
+    "answer": "Baron Carlo Marochetti"
+  },
+  {
+    "id": "history-44",
+    "category": "history",
+    "question": "Even though Bertha was a formidable gun, this one was even bigger. Paris Gun was used to bombard Paris during World War I. What was its main purpose?",
+    "answer": "To attack the morale of enemy soldiers"
+  },
+  {
+    "id": "literature-44",
+    "category": "literature",
+    "question": "In the novel Gone with the Wind, what is Scarlett O Haras first name?",
+    "answer": "Katie"
+  },
+  {
+    "id": "music-44",
+    "category": "music",
+    "question": "What 1985 hit song by Starship was awarded in 2004 The #1 Most Awesomely Bad Song Ever by Blender magazine?",
+    "answer": "We Built This City"
+  },
+  {
+    "id": "science-technology-44",
+    "category": "science technology",
+    "question": "What emotional state does the gesture of narrowed eyes convey?",
+    "answer": "Threat, distrust"
+  },
+  {
+    "id": "sports-44",
+    "category": "sports",
+    "question": "Which team won Super Bowl VII and Super Bowl VIII?",
+    "answer": "Miami Dolphins"
+  },
+  {
+    "id": "world-44",
+    "category": "world",
+    "question": "What was the name of George Baileys fathers business in the movie “It’s A Wonderful Life”?",
+    "answer": "Bailey Building  Loan"
+  },
+  {
+    "id": "video-games-44",
+    "category": "video games",
+    "question": "What are the expansion packs available for The Sims 2 game?",
+    "answer": "University, Night Life, Family Fun, Open for Business"
+  },
+  {
+    "id": "animals-45",
+    "category": "animals",
+    "question": "Chameleons are lizards that can change their colour. What does Chameleon mean in Greek?",
+    "answer": "Earth lion"
+  },
+  {
+    "id": "general-45",
+    "category": "general",
+    "question": "Which is the only food that never spoils?",
+    "answer": "Honey"
+  },
+  {
+    "id": "geography-45",
+    "category": "geography",
+    "question": "The Great Pavement, a hidden, unknown to most tourists and seldom-displayed treasure, is located in which building in London?",
+    "answer": "Westminster Abbey"
+  },
+  {
+    "id": "history-45",
+    "category": "history",
+    "question": "The 1990s introduced us all to grunge music. Which popular grunge band are known for their 1994 song Black Hole Sun?",
+    "answer": "Soundgarden"
+  },
+  {
+    "id": "literature-45",
+    "category": "literature",
+    "question": "Which war is described in the novel Gone with the Wind?",
+    "answer": "The Civil War"
+  },
+  {
+    "id": "music-45",
+    "category": "music",
+    "question": "What Guns N Roses song that reached #7 on the charts in 1988 was used as a soundtrack of Clint Eastwoods 1988 film The Dead Pool?",
+    "answer": "Welcome To The Jungle"
+  },
+  {
+    "id": "science-technology-45",
+    "category": "science technology",
+    "question": "Laughter is one of the first expressions of emotions babies learn to convey.  At about what age do babies start to laugh?",
+    "answer": "4 months"
+  },
+  {
+    "id": "sports-45",
+    "category": "sports",
+    "question": "The Ultimate Warrior and Rick Rude competed for the Intercontinental Title in which SummerSlam?",
+    "answer": "1989"
+  },
+  {
+    "id": "world-45",
+    "category": "world",
+    "question": "In the classic movie Its A Wonderful Life, George Bailey is deaf in one ear. How did he become deaf?",
+    "answer": "He jumped into a pond saving his brother."
+  },
+  {
+    "id": "video-games-45",
+    "category": "video games",
+    "question": "On the cover of the Sims 2 University expansion pack there is a picture of two Sims, one male and one female. What is the male Sim wearing?",
+    "answer": "toga"
+  },
+  {
+    "id": "animals-46",
+    "category": "animals",
+    "question": "Geckos have immovable eyelids and cant blink. How do they keep their eyes clean?",
+    "answer": "They lick their own eyes."
+  },
+  {
+    "id": "general-46",
+    "category": "general",
+    "question": "Where did the Black Plague  originate?",
+    "answer": "India"
+  },
+  {
+    "id": "geography-46",
+    "category": "geography",
+    "question": "The famous department store Harrods that occupies an entire block is located on which road in London?",
+    "answer": "Brompton Road"
+  },
+  {
+    "id": "history-46",
+    "category": "history",
+    "question": "On what cartoon from the 90s did we meet the characters Tommy, Angelica, and Chuckie?",
+    "answer": "Rugrats"
+  },
+  {
+    "id": "literature-46",
+    "category": "literature",
+    "question": "In the novel Gone with the Wind, what was the name of Scarletts first house -- the house she had her childhood in and loved more than anything?",
+    "answer": "Tara"
+  },
+  {
+    "id": "music-46",
+    "category": "music",
+    "question": "What is the name of the song which was a #1 hit  on the U.S charts for The Byrds in 1965?",
+    "answer": "Turn! Turn! Turn!"
+  },
+  {
+    "id": "science-technology-46",
+    "category": "science technology",
+    "question": "Which part of the body is decomposed last, but before the bones?",
+    "answer": "Hair"
+  },
+  {
+    "id": "sports-46",
+    "category": "sports",
+    "question": "The Honky Tonk man lost the Intercontinental Title to Ultimate Warrior at the first SummerSlam in 1988, but who was Honky originally to defend his title against?",
+    "answer": "Brutus Beefcake"
+  },
+  {
+    "id": "world-46",
+    "category": "world",
+    "question": "At the end of “It’s A Wonderful Life, Harry Bailey made a toast to the richest man in town. Who was he referring to when he made this toast?",
+    "answer": "His brother George"
+  },
+  {
+    "id": "video-games-46",
+    "category": "video games",
+    "question": "What is the name of the robot in The Sims 2, that fetches take-away food?",
+    "answer": "MunchieBot"
+  },
+  {
+    "id": "animals-47",
+    "category": "animals",
+    "question": "The lizards which do not have legs are commonly known by what name?",
+    "answer": "Glass lizards"
+  },
+  {
+    "id": "general-47",
+    "category": "general",
+    "question": "Who was Aristotles teacher?",
+    "answer": "Plato"
+  },
+  {
+    "id": "geography-47",
+    "category": "geography",
+    "question": "The Badwater basin, the lowest point in North America, is located in which US valley?",
+    "answer": "Death Valley"
+  },
+  {
+    "id": "history-47",
+    "category": "history",
+    "question": "Which movie star was featured in the only movie about the Vietnam War that was made during the war?",
+    "answer": "John Wayne"
+  },
+  {
+    "id": "literature-47",
+    "category": "literature",
+    "question": "In the novel Gone with the Wind, what were the names of the two slaves Scarletts father bought, and what relationship did they have?",
+    "answer": "DIlcey and Prissy, mother and daughter"
+  },
+  {
+    "id": "music-47",
+    "category": "music",
+    "question": "What song by The Beatles was a #1 hit on the U.S. charts in 1968?",
+    "answer": "Hey Jude"
+  },
+  {
+    "id": "science-technology-47",
+    "category": "science technology",
+    "question": "A death erection is a post-mortem erection which occurs when a male individual dies vertically or face-down.  What causes this condition?",
+    "answer": "Gravity causes the genitalia to fill up with blood"
+  },
+  {
+    "id": "sports-47",
+    "category": "sports",
+    "question": "In the SmackDown! US title match from the 2003 edition of SummerSlam, who walked out the US Champion?",
+    "answer": "Eddie Guerrero"
+  },
+  {
+    "id": "world-47",
+    "category": "world",
+    "question": "The Lao Peoples Democratic Republic, a landlocked country in southeast Asia, neighbouring China, Vietnam, Cambodia, and Thailand, was previously known by the name of Lan Xang, which means what translated in English?",
+    "answer": "Land of a million elephants"
+  },
+  {
+    "id": "video-games-47",
+    "category": "video games",
+    "question": "Which is not an actual die?",
+    "answer": "d18"
+  },
+  {
+    "id": "animals-48",
+    "category": "animals",
+    "question": "No lizard species live on which continent?",
+    "answer": "Antarctica"
+  },
+  {
+    "id": "general-48",
+    "category": "general",
+    "question": "Who was Aristotles most famous student?",
+    "answer": "Alexander"
+  },
+  {
+    "id": "geography-48",
+    "category": "geography",
+    "question": "The Big Smoky Valley, that runs between the Toiyabe Range and the Toquima Range, is located in which US state?",
+    "answer": "Nevada"
+  },
+  {
+    "id": "history-48",
+    "category": "history",
+    "question": "Which Vietnam movie featured Tom Cruise, Tom Berenger and Willem Dafoe?",
+    "answer": "Born on the Fourth of July"
+  },
+  {
+    "id": "literature-48",
+    "category": "literature",
+    "question": "In the novel Don Quixote by Spanish author Miguel de Cervantes Saavedra, who is the witty squire and companion to Alonso Quixano?",
+    "answer": "Sancho Panza"
+  },
+  {
+    "id": "music-48",
+    "category": "music",
+    "question": "What Simon  Garfunkel song was a #1 hit on the U.S charts in 1966?",
+    "answer": "The Sounds of Silence"
+  },
+  {
+    "id": "science-technology-48",
+    "category": "science technology",
+    "question": "The Moon is changing its position it relation to the Earth. In what way?",
+    "answer": "Moving away"
+  },
+  {
+    "id": "sports-48",
+    "category": "sports",
+    "question": "The first steel cage match at SummerSlam was between which two competitors?",
+    "answer": "Ultimate Warrior/Rick Rude"
+  },
+  {
+    "id": "world-48",
+    "category": "world",
+    "question": "Brunei is a small country (about 5,700 km² in area,) situated on the island of Borneo, in Southeast Asia. Brunei borders only one country, which one?",
+    "answer": "East Malaysia"
+  },
+  {
+    "id": "video-games-48",
+    "category": "video games",
+    "question": "Which item costs the most according to the Players Handbook?",
+    "answer": "Full Plate Mail"
+  },
+  {
+    "id": "animals-49",
+    "category": "animals",
+    "question": "Which shark is the fastest swimmer?",
+    "answer": "mako shark"
+  },
+  {
+    "id": "general-49",
+    "category": "general",
+    "question": "What is the largest mountain in the western hemisphere?",
+    "answer": "Aconcagua"
+  },
+  {
+    "id": "geography-49",
+    "category": "geography",
+    "question": "The Grand Valley is an extended populated agricultural valley located along which US river?",
+    "answer": "Colorado River"
+  },
+  {
+    "id": "history-49",
+    "category": "history",
+    "question": "Who directed the 1986 movie Platoon?",
+    "answer": "Oliver Stone"
+  },
+  {
+    "id": "literature-49",
+    "category": "literature",
+    "question": "In what 1851 novel would you find the characters Ishmael, Captain Ahab, Queequeg and Starbuck?",
+    "answer": "Moby Dick by Herman Melville"
+  },
+  {
+    "id": "music-49",
+    "category": "music",
+    "question": "What song was a #1 hit on the U.S charts  for The Doors in 1967?",
+    "answer": "Light My Fire"
+  },
+  {
+    "id": "science-technology-49",
+    "category": "science technology",
+    "question": "Which factor ensures that many of the craters on the Moons surface remain well preserved in comparison to those on Earth?",
+    "answer": "The lack of atmosphere"
+  },
+  {
+    "id": "sports-49",
+    "category": "sports",
+    "question": "How many times has SummerSlam been in New York City, at Madison Square Garden?",
+    "answer": "At least 3"
+  },
+  {
+    "id": "world-49",
+    "category": "world",
+    "question": "Lying near the equator, the Republic of Suriname is a country with a tropical climate, swampy coastal plains, broad savannas, and densely forested areas, located on what continent?",
+    "answer": "South America"
+  },
+  {
+    "id": "video-games-49",
+    "category": "video games",
+    "question": "How far can a medium sized, unencumbered creature walk in one round?",
+    "answer": "30 feet"
+  },
+  {
+    "id": "animals-50",
+    "category": "animals",
+    "question": "What is the common name for baby sharks?",
+    "answer": "pups"
+  },
+  {
+    "id": "general-50",
+    "category": "general",
+    "question": "What is the largest city on the worlds largest island?",
+    "answer": "Godthaab"
+  },
+  {
+    "id": "geography-50",
+    "category": "geography",
+    "question": "The Shenandoah Valley in western Virginia derives its name from a Native American expression meaning what?",
+    "answer": "Beautiful Daughter of the Stars"
+  },
+  {
+    "id": "history-50",
+    "category": "history",
+    "question": "Who directed the 1989 movie Casualties of War?",
+    "answer": "Brian DePalma"
+  },
+  {
+    "id": "literature-50",
+    "category": "literature",
+    "question": "In Stephen Kings novel Bag of Bones, what is the location of the Noonans summer home?",
+    "answer": "Sarah Laughs"
+  },
+  {
+    "id": "music-50",
+    "category": "music",
+    "question": "What song by The Fifth Dimension topped the U.S charts in 1969?",
+    "answer": "Aquarius/ Let the Sun Shine in"
+  },
+  {
+    "id": "science-technology-50",
+    "category": "science technology",
+    "question": "Moons shape is not quite round. What does it resemble?",
+    "answer": "Egg"
+  },
+  {
+    "id": "sports-50",
+    "category": "sports",
+    "question": "Which team won five NBA titles in the 1980s?",
+    "answer": "Los Angeles Lakers"
+  },
+  {
+    "id": "world-50",
+    "category": "world",
+    "question": "Geographically, Azerbaijan is a country situated at the crossroads of Europe and Southwest Asia, between what two major water basins?",
+    "answer": "Caspian Sea and Black Sea"
+  },
+  {
+    "id": "video-games-50",
+    "category": "video games",
+    "question": "Which class casts arcane magic innately?",
+    "answer": "Sorcerer"
+  },
+  {
+    "id": "animals-51",
+    "category": "animals",
+    "question": "How long is a giraffes gestation period?",
+    "answer": "14- 15 months"
+  },
+  {
+    "id": "general-51",
+    "category": "general",
+    "question": "What is covered by the 19th amendment to the US constitution?",
+    "answer": "Voting rights for women"
+  },
+  {
+    "id": "geography-51",
+    "category": "geography",
+    "question": "The Menomonee Valley along the Menomonee River in Milwaukee, Wisconsin has what peculiar shape?",
+    "answer": "U-shape"
+  },
+  {
+    "id": "history-51",
+    "category": "history",
+    "question": "Who directed the 1987 film Full Metal Jacket?",
+    "answer": "Stanley Kubrick"
+  },
+  {
+    "id": "literature-51",
+    "category": "literature",
+    "question": "What is the name of Dolores Claibornes wealthy employer in the Stephen King novel Dolores Claiborne?",
+    "answer": "Vera Donovan"
+  },
+  {
+    "id": "music-51",
+    "category": "music",
+    "question": "What is the name of The Rolling Stones song which was a #1 hit  on the U. S charts in 1969?",
+    "answer": "Honky Tonk Woman"
+  },
+  {
+    "id": "science-technology-51",
+    "category": "science technology",
+    "question": "A compass cannot be used on the Moon.  What factor is responsible for this?",
+    "answer": "Lack of a magnetic field"
+  },
+  {
+    "id": "sports-51",
+    "category": "sports",
+    "question": "What NFL team did O.J. Simpson play for at the end of his career?",
+    "answer": "San Francisco 49ers"
+  },
+  {
+    "id": "world-51",
+    "category": "world",
+    "question": "Leave the driving to us! was a phrase advertising which company?",
+    "answer": "Greyhound"
+  },
+  {
+    "id": "video-games-51",
+    "category": "video games",
+    "question": "Where is the first warp whistle located in the game Super Mario 3?",
+    "answer": "world 1-3"
+  },
+  {
+    "id": "animals-52",
+    "category": "animals",
+    "question": "How many pounds of leaves can a giraffe consume daily?",
+    "answer": "140 pounds"
+  },
+  {
+    "id": "general-52",
+    "category": "general",
+    "question": "The 1.5 million square mile area, known as the Bermuda Triangle, has its equivalent in the Pacific ocean. What is it called?",
+    "answer": "Devils Sea"
+  },
+  {
+    "id": "geography-52",
+    "category": "geography",
+    "question": "Owens Valley, the arid ranching valley of the Owens River, stretches for approximately 75 miles (120 km) on the territory of which US state?",
+    "answer": "California"
+  },
+  {
+    "id": "history-52",
+    "category": "history",
+    "question": "For his role as Pvt. Pyle in Full Metal Jacket, Vincent DOnofrio, had to gain 70 pounds. This broke the previous record for weight gained by a featured actor for a role. Who had held this record?",
+    "answer": "Robert De Niro"
+  },
+  {
+    "id": "literature-52",
+    "category": "literature",
+    "question": "In the horror novel Misery, Annie Wilkes was referred to by the newspapers as what?",
+    "answer": "The Dragon Lady"
+  },
+  {
+    "id": "music-52",
+    "category": "music",
+    "question": "What is the name of the song recorded by Del Shannon which was a # 1 hit on the U.S charts in 1961?",
+    "answer": "Runaway"
+  },
+  {
+    "id": "science-technology-52",
+    "category": "science technology",
+    "question": "A large exposition at the Royal Observatory, Greenwich is devoted to horology, a science that studies what?",
+    "answer": "time"
+  },
+  {
+    "id": "sports-52",
+    "category": "sports",
+    "question": "What NBA team did Bill Walton lead to a NBA title?",
+    "answer": "Portland Trail Blazers"
+  },
+  {
+    "id": "world-52",
+    "category": "world",
+    "question": "Which product was advertised with the slogan: Youve come a long way, baby!?",
+    "answer": "Virginia Slims"
+  },
+  {
+    "id": "video-games-52",
+    "category": "video games",
+    "question": "In Mario Kart: Double Dash, what is the last thing you unlock by getting gold in the all cup tour in mirror mode?",
+    "answer": "Parade car"
+  },
+  {
+    "id": "animals-53",
+    "category": "animals",
+    "question": "What group of dogs does the beagle belong to?",
+    "answer": "hound"
+  },
+  {
+    "id": "general-53",
+    "category": "general",
+    "question": "Who was baseball announcer Joe Garagiolas best friend in childhood ?",
+    "answer": "Yogi Berra"
+  },
+  {
+    "id": "geography-53",
+    "category": "geography",
+    "question": "According to the 2000 Census, what is the approximate population of The Bronx, New York?",
+    "answer": "1.3 million"
+  },
+  {
+    "id": "history-53",
+    "category": "history",
+    "question": "Who directed the 1979 movie Apocalypse Now?",
+    "answer": "Francis Ford Coppola"
+  },
+  {
+    "id": "literature-53",
+    "category": "literature",
+    "question": "What is Stephen Kings first published novel?",
+    "answer": "Carrie"
+  },
+  {
+    "id": "music-53",
+    "category": "music",
+    "question": "What song performed by Simon  Garfunkel was a #1 hit on the U. S charts in 1968?",
+    "answer": "Mrs. Robinson"
+  },
+  {
+    "id": "science-technology-53",
+    "category": "science technology",
+    "question": "A King Cobra and a frog would be subjects of study of what science?",
+    "answer": "herpetology"
+  },
+  {
+    "id": "sports-53",
+    "category": "sports",
+    "question": "What college basketball team did Billy King, general manager of the Philadelphia 76ers, play for?",
+    "answer": "Duke"
+  },
+  {
+    "id": "world-53",
+    "category": "world",
+    "question": "Which beverage was advertised with the phrase Its the real thing?",
+    "answer": "Coca Cola"
+  },
+  {
+    "id": "video-games-53",
+    "category": "video games",
+    "question": "Who is the boss at the end of world 5 in the game Super Mario 2?",
+    "answer": "Clawgrip"
+  },
+  {
+    "id": "animals-54",
+    "category": "animals",
+    "question": "The beagle was developed mainly for tracking what animal?",
+    "answer": "rabbits"
+  },
+  {
+    "id": "general-54",
+    "category": "general",
+    "question": "Ladino is a language composed of  which two other languages ?",
+    "answer": "Hebrew and Spanish"
+  },
+  {
+    "id": "geography-54",
+    "category": "geography",
+    "question": "Who was the first European to see The Bronx, NY?",
+    "answer": "Henry Hudson"
+  },
+  {
+    "id": "history-54",
+    "category": "history",
+    "question": "Who is widely recognized as the leader of the Warsaw Ghetto Uprising during WW II?",
+    "answer": "Mordechai Anielewicz"
+  },
+  {
+    "id": "literature-54",
+    "category": "literature",
+    "question": "What novel did Stephen King and Peter Straub co-author in 1983?",
+    "answer": "The Talisman"
+  },
+  {
+    "id": "music-54",
+    "category": "music",
+    "question": "What song by Little Eva was a #1 song on the U. S charts in 1962?",
+    "answer": "The Loco-Motion"
+  },
+  {
+    "id": "science-technology-54",
+    "category": "science technology",
+    "question": "What national symbols are subject of study of vexillology?",
+    "answer": "flags"
+  },
+  {
+    "id": "sports-54",
+    "category": "sports",
+    "question": "What NBA team is known for their cowbells?",
+    "answer": "Sacramento Kings"
+  },
+  {
+    "id": "world-54",
+    "category": "world",
+    "question": "He likes it! Hey, Mikey!! was a popular phrase that advertised which product?",
+    "answer": "Life"
+  },
+  {
+    "id": "video-games-54",
+    "category": "video games",
+    "question": "In the game Super Mario 1, which level in world 7 is a water level?",
+    "answer": "7-2"
+  },
+  {
+    "id": "animals-55",
+    "category": "animals",
+    "question": "About how many years have beagles been around?",
+    "answer": "2,000"
+  },
+  {
+    "id": "general-55",
+    "category": "general",
+    "question": "King Edward VIII abdicated the English throne for the woman I love. He later became the Gouverneur of what land ?",
+    "answer": "The  Bahamas"
+  },
+  {
+    "id": "geography-55",
+    "category": "geography",
+    "question": "In 1776, 400 British and Hessian troops land in The Bronx.  A group of 400 American troops held them off while Washington got the main army away safely.  What was this battle called ?",
+    "answer": "The Battle of Pells Point"
+  },
+  {
+    "id": "history-55",
+    "category": "history",
+    "question": "Which writer witnessed the eruption of Mt. Vesuvius in 79 AD?",
+    "answer": "Pliny the Younger"
+  },
+  {
+    "id": "literature-55",
+    "category": "literature",
+    "question": "Once in a kingdom called Delain, there was a king with two sons. Delain was a very old kingdom and it had had hundreds of kings, perhaps, even thousands... is the beginning of what book?",
+    "answer": "The Eyes of the Dragon"
+  },
+  {
+    "id": "music-55",
+    "category": "music",
+    "question": "Which musician, best known as lead singer of The Four Seasons, has guest starred on the hit series The Sopranos?",
+    "answer": "Frankie Valli"
+  },
+  {
+    "id": "science-technology-55",
+    "category": "science technology",
+    "question": "What is the subject of study of thanatology, personified in Greek mythology by Thanatos?",
+    "answer": "death"
+  },
+  {
+    "id": "sports-55",
+    "category": "sports",
+    "question": "What NFL team went 1-15 during the 1989 season?",
+    "answer": "Dallas Cowboys"
+  },
+  {
+    "id": "world-55",
+    "category": "world",
+    "question": "Which product was advertised with the provocative words My wife, I think Ill keep her.?",
+    "answer": "Geritol"
+  },
+  {
+    "id": "video-games-55",
+    "category": "video games",
+    "question": "In Super Mario World, you start the game on which island?",
+    "answer": "Yoshis Island"
+  },
+  {
+    "id": "animals-56",
+    "category": "animals",
+    "question": "What is the typical lifespan of the beagle?",
+    "answer": "12 years"
+  },
+  {
+    "id": "general-56",
+    "category": "general",
+    "question": "Excluding Englands cities, which city built the first subway in Europe?",
+    "answer": "Budapest"
+  },
+  {
+    "id": "geography-56",
+    "category": "geography",
+    "question": "What are the colors on the flag of  The Bronx, NY?",
+    "answer": "Blue, White, Orange"
+  },
+  {
+    "id": "history-56",
+    "category": "history",
+    "question": "Which Roman Emperor wrote The Meditations that was actually a sort of personal diary?",
+    "answer": "Marcus Aurelius"
+  },
+  {
+    "id": "literature-56",
+    "category": "literature",
+    "question": "In the novel Pet Semetary, what is the name of the Creeds cat that is buried and returns to life?",
+    "answer": "Church"
+  },
+  {
+    "id": "music-56",
+    "category": "music",
+    "question": "The Sounds of Silence was a major hit for which duo?",
+    "answer": "Simon and Garfunkel"
+  },
+  {
+    "id": "science-technology-56",
+    "category": "science technology",
+    "question": "What term is used to designate a hurricanes calm, low-pressure center around which winds of high velocity spin?",
+    "answer": "Eye"
+  },
+  {
+    "id": "sports-56",
+    "category": "sports",
+    "question": "What team did Oklahoma beat in the 2000 Orange Bowl to win the national title?",
+    "answer": "Florida Sate"
+  },
+  {
+    "id": "world-56",
+    "category": "world",
+    "question": "Theyre GRR-eat!! was a slogan advertising which product?",
+    "answer": "Frosted Flakes"
+  },
+  {
+    "id": "video-games-56",
+    "category": "video games",
+    "question": "In the game Super Mario Sunshine, where is Bowser when you fight him at the end?",
+    "answer": "in a hot tub"
+  },
+  {
+    "id": "animals-57",
+    "category": "animals",
+    "question": "What type of coat do beagles have?",
+    "answer": "medium"
+  },
+  {
+    "id": "general-57",
+    "category": "general",
+    "question": "Al the languages of Europe, except three, are derived from Indian languages, probably Sanskrit or Tamil. Which three are the exceptions?",
+    "answer": "Hungarian, Estonian, and Finnish"
+  },
+  {
+    "id": "geography-57",
+    "category": "geography",
+    "question": "What US state borders the states of Virginia, Kentucky, Ohio, Pennsylvania and Maryland?",
+    "answer": "West Virginia"
+  },
+  {
+    "id": "history-57",
+    "category": "history",
+    "question": "In Ancient Rome, who were the Lares?",
+    "answer": "Household spirits of dead ancestors"
+  },
+  {
+    "id": "literature-57",
+    "category": "literature",
+    "question": "On what day did Percy say he would have the report ready for Mr Crouch?",
+    "answer": "Tuesday"
+  },
+  {
+    "id": "music-57",
+    "category": "music",
+    "question": "This female Cuban-born singer was the lead singer for a band out of the Miami area. She burst onto the scene in 1985 with the smash hit single Conga ( #10 in the U.S.). What is the name of this Latin Queen of Pop?",
+    "answer": "Gloria Estefan"
+  },
+  {
+    "id": "science-technology-57",
+    "category": "science technology",
+    "question": "What term refers to electric power produced by running or falling water?",
+    "answer": "Hydroelectric power"
+  },
+  {
+    "id": "sports-57",
+    "category": "sports",
+    "question": "Which two schools are given credit for playing the first college football game?",
+    "answer": "Princeton - Rutgers"
+  },
+  {
+    "id": "world-57",
+    "category": "world",
+    "question": "Its not nice to fool Mother Nature! was the advertising slogan for which product?",
+    "answer": "Chiffon"
+  },
+  {
+    "id": "video-games-57",
+    "category": "video games",
+    "question": "What does Mario use for his power shot in the game Mario Power Tennis?",
+    "answer": "a hammer"
+  },
+  {
+    "id": "animals-58",
+    "category": "animals",
+    "question": "The puggle is a mix between a beagle and what dog?",
+    "answer": "pug"
+  },
+  {
+    "id": "general-58",
+    "category": "general",
+    "question": "Alligators and crocodiles exist together in only one place in the world, where?",
+    "answer": "Florida"
+  },
+  {
+    "id": "geography-58",
+    "category": "geography",
+    "question": "Which US state is nicknamed The Pine Tree State?",
+    "answer": "Maine"
+  },
+  {
+    "id": "history-58",
+    "category": "history",
+    "question": "Which was the first Egyptian pyramid?",
+    "answer": "The Step Pyramid"
+  },
+  {
+    "id": "literature-58",
+    "category": "literature",
+    "question": "Goblet of Fire started a series of deaths in the books. Who died in Goblet of Fire?",
+    "answer": "Cedric Diggory"
+  },
+  {
+    "id": "music-58",
+    "category": "music",
+    "question": "Who was the original drummer of the popular rock group The Beatles?",
+    "answer": "Pete Best"
+  },
+  {
+    "id": "science-technology-58",
+    "category": "science technology",
+    "question": "What term do scientists use to denote the gradual warming of the planet due to absorption of infrared radiation by the atmosphere?",
+    "answer": "Greenhouse effect"
+  },
+  {
+    "id": "sports-58",
+    "category": "sports",
+    "question": "For which college did Wilt Chamberlain play?",
+    "answer": "Kansas"
+  },
+  {
+    "id": "world-58",
+    "category": "world",
+    "question": "Which is the worlds highest mountain system?",
+    "answer": "The Himalayas"
+  },
+  {
+    "id": "video-games-58",
+    "category": "video games",
+    "question": "What is the God Pokemon called in Pokemon Pearl and Diamond?",
+    "answer": "Arceus"
+  },
+  {
+    "id": "animals-59",
+    "category": "animals",
+    "question": "In what country was the goldfish first domesticated?",
+    "answer": "China"
+  },
+  {
+    "id": "general-59",
+    "category": "general",
+    "question": "What animals were the Canary Islands named after ?",
+    "answer": "Dogs"
+  },
+  {
+    "id": "geography-59",
+    "category": "geography",
+    "question": "The southern region of what US state is known as Little Egypt?",
+    "answer": "Illinois"
+  },
+  {
+    "id": "history-59",
+    "category": "history",
+    "question": "What was Cleopatras ethnic background?",
+    "answer": "Macedonian"
+  },
+  {
+    "id": "literature-59",
+    "category": "literature",
+    "question": "Where do Harry Potter and Ron leave the chocolate cakes for Crabbe and Goyle to find?",
+    "answer": "At the end of the banister"
+  },
+  {
+    "id": "music-59",
+    "category": "music",
+    "question": "What was the last # 1song by The Beatles to hit the U.S charts?",
+    "answer": "Long And Winding Road"
+  },
+  {
+    "id": "science-technology-59",
+    "category": "science technology",
+    "question": "In medical parlance, what is an A-line?",
+    "answer": "Arterial line"
+  },
+  {
+    "id": "sports-59",
+    "category": "sports",
+    "question": "For which college  did Reggie Jackson play baseball?",
+    "answer": "Arizona State"
+  },
+  {
+    "id": "world-59",
+    "category": "world",
+    "question": "Excluding continents, which island is considered to be the largest island on Earth?",
+    "answer": "Greenland"
+  },
+  {
+    "id": "video-games-59",
+    "category": "video games",
+    "question": "In what Pokemon version can Palkia be obtained?",
+    "answer": "Pearl"
+  },
+  {
+    "id": "animals-60",
+    "category": "animals",
+    "question": "How long can a goldfish live in optimal conditions?",
+    "answer": "20 years"
+  },
+  {
+    "id": "general-60",
+    "category": "general",
+    "question": "What was the first name of the character Masterson in the musical comedy Guys and Dolls?",
+    "answer": "Sky"
+  },
+  {
+    "id": "geography-60",
+    "category": "geography",
+    "question": "The name of which American state means red people in the Choctaw language?",
+    "answer": "Oklahoma"
+  },
+  {
+    "id": "history-60",
+    "category": "history",
+    "question": "Who unified Upper and Lower Egypt?",
+    "answer": "Menes"
+  },
+  {
+    "id": "literature-60",
+    "category": "literature",
+    "question": "How long does Dudleys tongue become, after eating Fred and Georges candies, in the fourth book of the Harry Potter series?",
+    "answer": "1 ft."
+  },
+  {
+    "id": "music-60",
+    "category": "music",
+    "question": "Who was the first member of The Beatles to wear his hair in the long shaggy style that came to be known as The Beatle Haircut?",
+    "answer": "Stu Sutcliffe"
+  },
+  {
+    "id": "science-technology-60",
+    "category": "science technology",
+    "question": "What do abbreviations Rx, Tx, Hx and Sx mean?",
+    "answer": "Prescription, Treatment, History and Symptom"
+  },
+  {
+    "id": "sports-60",
+    "category": "sports",
+    "question": "Which college used to have the nickname The Ramblin Wrecks?",
+    "answer": "Georgia Tech"
+  },
+  {
+    "id": "world-60",
+    "category": "world",
+    "question": "Which city, founded in 1607, is the capital of New Mexico?",
+    "answer": "Santa Fe"
+  },
+  {
+    "id": "video-games-60",
+    "category": "video games",
+    "question": "What was the first ever ghost Pokemon to appear in a Pokemon episiode?",
+    "answer": "Gengar"
+  },
+  {
+    "id": "animals-61",
+    "category": "animals",
+    "question": "In Europe goldfish were first introduced to what country?",
+    "answer": "Portugal"
+  },
+  {
+    "id": "general-61",
+    "category": "general",
+    "question": "What is the first name of the comedian, who in 1999 became host of The Daily Show?",
+    "answer": "Jon"
+  },
+  {
+    "id": "geography-61",
+    "category": "geography",
+    "question": "What US state is known as The Volunteer State?",
+    "answer": "Tennessee"
+  },
+  {
+    "id": "history-61",
+    "category": "history",
+    "question": "Where is the Nile Delta located?",
+    "answer": "Lower Egypt"
+  },
+  {
+    "id": "literature-61",
+    "category": "literature",
+    "question": "What room does Harry Potter go to for his hearing in the 5th book of the series?",
+    "answer": "Courtroom 10"
+  },
+  {
+    "id": "music-61",
+    "category": "music",
+    "question": "In 1965, The Beatles performed in New York City, at what venue?",
+    "answer": "Shea Stadium"
+  },
+  {
+    "id": "science-technology-61",
+    "category": "science technology",
+    "question": "In medical parlance, what is an AKA?",
+    "answer": "The removal of a limb"
+  },
+  {
+    "id": "sports-61",
+    "category": "sports",
+    "question": "Which college has the team nicknamed The Boiler Makers?",
+    "answer": "Purdue"
+  },
+  {
+    "id": "world-61",
+    "category": "world",
+    "question": "Which city, located on the Cumberland River, is the capital of Tennessee?",
+    "answer": "Nashville"
+  },
+  {
+    "id": "video-games-61",
+    "category": "video games",
+    "question": "What Pokemon abducted Professor Spencer Haled in the movie Pokemon 3?",
+    "answer": "Unknown"
+  },
+  {
+    "id": "animals-62",
+    "category": "animals",
+    "question": "What color goldfish were most prized by the Chinese royalty several centuries ago?",
+    "answer": "Yellow"
+  },
+  {
+    "id": "general-62",
+    "category": "general",
+    "question": "By what nickname was shipping magnate Onasis better known?",
+    "answer": "Ari"
+  },
+  {
+    "id": "geography-62",
+    "category": "geography",
+    "question": "The flag of what US state features a gold torch and nineteen stars on a blue rectangular field?",
+    "answer": "Indiana"
+  },
+  {
+    "id": "history-62",
+    "category": "history",
+    "question": "Who was the first king in history to foster a belief in one God?",
+    "answer": "Akhenaten"
+  },
+  {
+    "id": "literature-62",
+    "category": "literature",
+    "question": "In chapter 24 of book 5, what breaks Snapes attempt to use Legilimency on Harry Potter?",
+    "answer": "The vision of Cedrics dead body"
+  },
+  {
+    "id": "music-62",
+    "category": "music",
+    "question": "What was John Lennons middle name at birth?",
+    "answer": "Winston"
+  },
+  {
+    "id": "science-technology-62",
+    "category": "science technology",
+    "question": "If the doctor orders an EKG, what part of the body is going to be examined?",
+    "answer": "Heart"
+  },
+  {
+    "id": "sports-62",
+    "category": "sports",
+    "question": "Which college has the team nicknamed The Sooners?",
+    "answer": "Oklahoma"
+  },
+  {
+    "id": "world-62",
+    "category": "world",
+    "question": "Why was the Grinch colored in that particular shade of green in the Christmas special?",
+    "answer": "It was based on the color of rental cars."
+  },
+  {
+    "id": "video-games-62",
+    "category": "video games",
+    "question": "Edmund Duke leads which group of elite fighters?",
+    "answer": "Alpha Squadron"
+  },
+  {
+    "id": "animals-63",
+    "category": "animals",
+    "question": "What color are wild goldfish?",
+    "answer": "Green"
+  },
+  {
+    "id": "general-63",
+    "category": "general",
+    "question": "Which famous 19th century author had the pen-name Boz?",
+    "answer": "Charles Dickens"
+  },
+  {
+    "id": "geography-63",
+    "category": "geography",
+    "question": "What US state is known as the Peach State?",
+    "answer": "Georgia"
+  },
+  {
+    "id": "history-63",
+    "category": "history",
+    "question": "How many distinct kingdoms were there in Ancient Egypt?",
+    "answer": "three"
+  },
+  {
+    "id": "literature-63",
+    "category": "literature",
+    "question": "Who wrote the novel Gone With the Wind?",
+    "answer": "Margaret Mitchell"
+  },
+  {
+    "id": "music-63",
+    "category": "music",
+    "question": "What was the name of the first Beatles movie?",
+    "answer": "A Hard Days Night"
+  },
+  {
+    "id": "science-technology-63",
+    "category": "science technology",
+    "question": "In medical terms, what is a CVA?",
+    "answer": "A stroke"
+  },
+  {
+    "id": "sports-63",
+    "category": "sports",
+    "question": "Which college football team set the record for most consecutive wins, eventually losing to Notre Dame?",
+    "answer": "Oklahoma"
+  },
+  {
+    "id": "world-63",
+    "category": "world",
+    "question": "At the end of How the Grinch Stole Christmas, how many times did the Grinchs heart grow?",
+    "answer": "three"
+  },
+  {
+    "id": "video-games-63",
+    "category": "video games",
+    "question": "What type of unit is Zeratul?",
+    "answer": "Dark Templar"
+  },
+  {
+    "id": "animals-64",
+    "category": "animals",
+    "question": "What type of animal is the cottonmouth?",
+    "answer": "Snake"
+  },
+  {
+    "id": "general-64",
+    "category": "general",
+    "question": "What was the name of Ted Dansons character in Cheers?",
+    "answer": "Sam"
+  },
+  {
+    "id": "geography-64",
+    "category": "geography",
+    "question": "Which country is known as Österreich in their native language?",
+    "answer": "Austria"
+  },
+  {
+    "id": "history-64",
+    "category": "history",
+    "question": "On what day in July did the Space Shuttle Discovery touch down on Earth after a 13-day trip to the International Space Station?",
+    "answer": "July 17, 2006"
+  },
+  {
+    "id": "literature-64",
+    "category": "literature",
+    "question": "In 2000, Alice Randall wrote a new version of Gone With the Wind in which the story is told from the point of view of the slaves. What was the name of this novel?",
+    "answer": "The Wind Done Gone"
+  },
+  {
+    "id": "music-64",
+    "category": "music",
+    "question": "What was the name of the first  American television show, on which the popular rock group The Beatles appeared?",
+    "answer": "The Ed Sullivan Show"
+  },
+  {
+    "id": "science-technology-64",
+    "category": "science technology",
+    "question": "If you were taking a course in entomology, what would you be studying?",
+    "answer": "Insects"
+  },
+  {
+    "id": "sports-64",
+    "category": "sports",
+    "question": "Which three teams are eligible to win The Commanders Trophy ?",
+    "answer": "Army, Navy and Air Force"
+  },
+  {
+    "id": "world-64",
+    "category": "world",
+    "question": "Which veteran actress played Frances Smith in National Lampoons Christmas Vacation?",
+    "answer": "Doris Roberts"
+  },
+  {
+    "id": "video-games-64",
+    "category": "video games",
+    "question": "What are characteristics of the Archon unit?",
+    "answer": "10 hit points and 350 plasma shield"
+  },
+  {
+    "id": "animals-65",
+    "category": "animals",
+    "question": "How many young skunks can be born in one litter?",
+    "answer": "1-7"
+  },
+  {
+    "id": "general-65",
+    "category": "general",
+    "question": "What is the first name of the actress who married David Duchovny in 1997?",
+    "answer": "Tea"
+  },
+  {
+    "id": "geography-65",
+    "category": "geography",
+    "question": "Which countrys capital city is considered de facto capital of the European Union?",
+    "answer": "Belgiums"
+  },
+  {
+    "id": "history-65",
+    "category": "history",
+    "question": "On what date in August did the Israeli and Hezbolah conflict end with a ceasefire?",
+    "answer": "August 14, 2006"
+  },
+  {
+    "id": "literature-65",
+    "category": "literature",
+    "question": "In 1962, the best known music theme from the movie Gone with the Wind often called Taras Theme, was made into a hit record on the pop charts. Which group had a 1962 hit with My Own True Love?",
+    "answer": "The Duprees"
+  },
+  {
+    "id": "music-65",
+    "category": "music",
+    "question": "Who was the manager of the popular rock group The Beatles?",
+    "answer": "Brian Epstein"
+  },
+  {
+    "id": "science-technology-65",
+    "category": "science technology",
+    "question": "What part of the human body does the science periodontics study?",
+    "answer": "Gums and mouth"
+  },
+  {
+    "id": "sports-65",
+    "category": "sports",
+    "question": "Henry Aaron hit home run number 715 off of which Dodger pitcher?",
+    "answer": "Al Downing"
+  },
+  {
+    "id": "world-65",
+    "category": "world",
+    "question": "What type of creature jumped out of the tree in National Lampoons Christmas Vacation, after Clark Griswold brought it inside?",
+    "answer": "Squirrel"
+  },
+  {
+    "id": "video-games-65",
+    "category": "video games",
+    "question": "What unit says that in the game?",
+    "answer": "Dark Templar"
+  },
+  {
+    "id": "animals-66",
+    "category": "animals",
+    "question": "How much of an effective range do skunks odor glands have?",
+    "answer": "15 feet"
+  },
+  {
+    "id": "general-66",
+    "category": "general",
+    "question": "Who was the long-suffering character from the Bibles Old Testament?",
+    "answer": "Job"
+  },
+  {
+    "id": "geography-66",
+    "category": "geography",
+    "question": "Which country has the river Danube as most of its northern border?",
+    "answer": "Bulgaria"
+  },
+  {
+    "id": "history-66",
+    "category": "history",
+    "question": "On what date in September of 2006 did Steve Irwin the Crocodile Hunter die due to a stingray attack?",
+    "answer": "September 4"
+  },
+  {
+    "id": "literature-66",
+    "category": "literature",
+    "question": "Who portrayed Ashley Wilkes in the popular movie Gone with the Wind?",
+    "answer": "Leslie Howard"
+  },
+  {
+    "id": "music-66",
+    "category": "music",
+    "question": "What album by The Beatles includes the songs Come Together and Maxwells Silver Hammer?",
+    "answer": "Abbey Road"
+  },
+  {
+    "id": "science-technology-66",
+    "category": "science technology",
+    "question": "What scientists study recent or fossilized skeletal remains in order to find traces of ancient diseases?",
+    "answer": "Paleopathologists"
+  },
+  {
+    "id": "sports-66",
+    "category": "sports",
+    "question": "What is Chipper Jones actual first name?",
+    "answer": "Larry"
+  },
+  {
+    "id": "world-66",
+    "category": "world",
+    "question": "What city is the classic holiday comedy National Lampoons Christmas Vacation set in?",
+    "answer": "Chicago"
+  },
+  {
+    "id": "video-games-66",
+    "category": "video games",
+    "question": "What is Alexei Stukovs rank?",
+    "answer": "Vice Admiral"
+  },
+  {
+    "id": "animals-67",
+    "category": "animals",
+    "question": "What is the top speed that the Red Fox can reach?",
+    "answer": "45 mph"
+  },
+  {
+    "id": "general-67",
+    "category": "general",
+    "question": "Ava and Mia were two of the wives of which famous persons?",
+    "answer": "Frank Sinatra"
+  },
+  {
+    "id": "geography-67",
+    "category": "geography",
+    "question": "Which EU member is divided into a Greek and a Turkish part?",
+    "answer": "Cyprus"
+  },
+  {
+    "id": "history-67",
+    "category": "history",
+    "question": "On October 9, 2006, this Internet company announced its purchase of the popular YouTube site?",
+    "answer": "Google"
+  },
+  {
+    "id": "literature-67",
+    "category": "literature",
+    "question": "Excluding the opening music, the intermission, and exit music, how long does the movie Gone with the Wind run?",
+    "answer": "222 minutes"
+  },
+  {
+    "id": "music-67",
+    "category": "music",
+    "question": "On April 10th 1970, which member of The Beatles publicly announced the breakup of the band?",
+    "answer": "Paul McCartney"
+  },
+  {
+    "id": "science-technology-67",
+    "category": "science technology",
+    "question": "Located in the upper anterior portion of the chest cavity, the thymus is an organ belonging to which system of the human body?",
+    "answer": "Lymphatic System"
+  },
+  {
+    "id": "sports-67",
+    "category": "sports",
+    "question": "Atlanta Fulton County Stadium had what nickname?",
+    "answer": "The Launching Pad"
+  },
+  {
+    "id": "world-67",
+    "category": "world",
+    "question": "Santa Claus is a mispronunciation of the word Sinterklaas, by the English settlers of New York.  The word Sinterklaas traces its origins to which country?",
+    "answer": "Netherlands"
+  },
+  {
+    "id": "video-games-67",
+    "category": "video games",
+    "question": "During which mission do Edmund Duke and Fenix die?",
+    "answer": "True colors"
+  },
+  {
+    "id": "animals-68",
+    "category": "animals",
+    "question": "How long is the Red Foxs lifespan in the wild?",
+    "answer": "3 years"
+  },
+  {
+    "id": "general-68",
+    "category": "general",
+    "question": "What is the name of the cartoon cat that terrorizes the mouse, Jerry?",
+    "answer": "Tom"
+  },
+  {
+    "id": "geography-68",
+    "category": "geography",
+    "question": "Which countrys first president was Václav Havel, a writer and dramatist?",
+    "answer": "Czech Republic"
+  },
+  {
+    "id": "history-68",
+    "category": "history",
+    "question": "On October 19, 2006 Nissan Motor Company recalled 80,000 cars in U.S. due to what defects?",
+    "answer": "in the ignition key"
+  },
+  {
+    "id": "literature-68",
+    "category": "literature",
+    "question": "How much did David O. Selznick pay for the rights to the book Gone with the Wind?",
+    "answer": "$50,000"
+  },
+  {
+    "id": "music-68",
+    "category": "music",
+    "question": "What country music singer recorded the 45rpm single, Young Love 1956?",
+    "answer": "Sonny James"
+  },
+  {
+    "id": "science-technology-68",
+    "category": "science technology",
+    "question": "Which are the endocrine systems so-called instant messengers used to affect distant cells within specific organs?",
+    "answer": "Hormones"
+  },
+  {
+    "id": "sports-68",
+    "category": "sports",
+    "question": "Who was the winning pitcher in game six of the 1995 World Series, 1-0 victory over the Cleveland Indians?",
+    "answer": "Tom Glavine"
+  },
+  {
+    "id": "world-68",
+    "category": "world",
+    "question": "This line is from a Christmas song, written by Burl Ives. Which is the song?",
+    "answer": "Holly Jolly Christmas"
+  },
+  {
+    "id": "video-games-68",
+    "category": "video games",
+    "question": "Who leads the UED (United Earth Directorate forces)?",
+    "answer": "Gerard DuGalle"
+  },
+  {
+    "id": "animals-69",
+    "category": "animals",
+    "question": "Approximately how long is a Red Foxs gestation period?",
+    "answer": "55 days"
+  },
+  {
+    "id": "general-69",
+    "category": "general",
+    "question": "What was the name of the bartender character created and played by Jackie Gleason?",
+    "answer": "Joe"
+  },
+  {
+    "id": "geography-69",
+    "category": "geography",
+    "question": "Which Nordic country was first to enter the European Union?",
+    "answer": "Denmark"
+  },
+  {
+    "id": "history-69",
+    "category": "history",
+    "question": "Who was chosen to be the 2006 Time Magazines Person of the Year?",
+    "answer": "You"
+  },
+  {
+    "id": "literature-69",
+    "category": "literature",
+    "question": "The producer of the movie Gone with the Wind was short of money and needed a male lead. With whom did he make a deal?",
+    "answer": "With his father-in-law"
+  },
+  {
+    "id": "music-69",
+    "category": "music",
+    "question": "What country music singer performed the breakthrough hit, Walkin after Midnight in 1957?",
+    "answer": "Patsy Cline"
+  },
+  {
+    "id": "science-technology-69",
+    "category": "science technology",
+    "question": "Emphysema is a chronic disease affecting the organs of which system of the body?",
+    "answer": "Respiratory system"
+  },
+  {
+    "id": "sports-69",
+    "category": "sports",
+    "question": "Who is considered the first modern heavyweight boxing champion?",
+    "answer": "John L. Sullivan"
+  },
+  {
+    "id": "world-69",
+    "category": "world",
+    "question": "What does Frosty the Snowman, the character from an animated story produced by the Rankin-Bass company, say when he wakes up?",
+    "answer": "Happy Birthday!"
+  },
+  {
+    "id": "video-games-69",
+    "category": "video games",
+    "question": "Who is Kerrigan talking to?",
+    "answer": "Fenix"
+  },
+  {
+    "id": "animals-70",
+    "category": "animals",
+    "question": "What is an adult male rooster known as?",
+    "answer": "Rooster"
+  },
+  {
+    "id": "general-70",
+    "category": "general",
+    "question": "What is the first name of the actress who played the main character on Maude?",
+    "answer": "Bea"
+  },
+  {
+    "id": "geography-70",
+    "category": "geography",
+    "question": "Which European Union member is home to Santa Claus?",
+    "answer": "Finland"
+  },
+  {
+    "id": "history-70",
+    "category": "history",
+    "question": "Who was the last Tsar of Russia, King of Poland and Grand Duke of Finland?",
+    "answer": "Nicholas II"
+  },
+  {
+    "id": "literature-70",
+    "category": "literature",
+    "question": "Which American author is popularly known as the chronicler of the Jazz Age - the period between World War I and World War II?",
+    "answer": "F. Scott Fitzgerald"
+  },
+  {
+    "id": "music-70",
+    "category": "music",
+    "question": "What country musician sang the song, Waterloo in the 1950s?",
+    "answer": "Stonewall Jackson"
+  },
+  {
+    "id": "science-technology-70",
+    "category": "science technology",
+    "question": "Which part of a building is also a computer operating system name?",
+    "answer": "Windows"
+  },
+  {
+    "id": "sports-70",
+    "category": "sports",
+    "question": "Which boxing heavyweight champ was the subject of the movie The Great White Hope?",
+    "answer": "Jack Johnson"
+  },
+  {
+    "id": "world-70",
+    "category": "world",
+    "question": "From 1796 to 1806, Louisville, a city located on the Ogeechee River, was the capital of which state?",
+    "answer": "Georgia"
+  },
+  {
+    "id": "video-games-70",
+    "category": "video games",
+    "question": "What is the name of the Italian plumber, thats also the mascot of Nintendo?",
+    "answer": "Mario"
+  },
+  {
+    "id": "animals-71",
+    "category": "animals",
+    "question": "What is the word used for someone that is afraid of chickens?",
+    "answer": "Alektorphobic"
+  },
+  {
+    "id": "general-71",
+    "category": "general",
+    "question": "What is the main symptom of the uncommon blood disorder, known as methemoglobinemia?",
+    "answer": "Bluish complexion of the skin"
+  },
+  {
+    "id": "geography-71",
+    "category": "geography",
+    "question": "Which European Union member has the greatest number of islands?",
+    "answer": "Greece"
+  },
+  {
+    "id": "history-71",
+    "category": "history",
+    "question": "What was the title of Karl Marxs influential treatise on political economy, first published in 1867?",
+    "answer": "Capital"
+  },
+  {
+    "id": "literature-71",
+    "category": "literature",
+    "question": "Which novel by Ernest Hemingway was published in Great Britain under the title Fiesta?",
+    "answer": "The Sun Also Rises"
+  },
+  {
+    "id": "music-71",
+    "category": "music",
+    "question": "What influential country musician performed the number one single, Hey Good-Looking in the 1950s?",
+    "answer": "Hank Williams, Sr."
+  },
+  {
+    "id": "science-technology-71",
+    "category": "science technology",
+    "question": "Which animal can be connected to a computer USB port?",
+    "answer": "Mouse"
+  },
+  {
+    "id": "sports-71",
+    "category": "sports",
+    "question": "Who lost the boxing heavyweight championship to Joe Louis?",
+    "answer": "James J. Braddock"
+  },
+  {
+    "id": "world-71",
+    "category": "world",
+    "question": "Vallejo, located in the Solano County, was the capital of which state in 1852 and 1853?",
+    "answer": "California"
+  },
+  {
+    "id": "video-games-71",
+    "category": "video games",
+    "question": "What does KOTOR stand for?",
+    "answer": "Knights of the Old Republic"
+  },
+  {
+    "id": "animals-72",
+    "category": "animals",
+    "question": "How many beats per minute does a chickens heart usually beat?",
+    "answer": "280-315"
+  },
+  {
+    "id": "general-72",
+    "category": "general",
+    "question": "Which anatomical term defines the midline groove connecting the upper lip to the nose?",
+    "answer": "Philtrum"
+  },
+  {
+    "id": "geography-72",
+    "category": "geography",
+    "question": "Which country is the only member of the European Union that is partly located in Africa?",
+    "answer": "Spain"
+  },
+  {
+    "id": "history-72",
+    "category": "history",
+    "question": "Bolshevik revolutionary and Marxist theorist Leon Trotsky was assassinated in which country?",
+    "answer": "Mexico"
+  },
+  {
+    "id": "literature-72",
+    "category": "literature",
+    "question": "Which 1929 novel narrates the decline of the distinguished Southern family, the Compsons?",
+    "answer": "The Sound and the Fury by William Faulkner"
+  },
+  {
+    "id": "music-72",
+    "category": "music",
+    "question": "What American country singer, known for his distinctive voice sang White Lightning in the 1950s?",
+    "answer": "George Jones"
+  },
+  {
+    "id": "science-technology-72",
+    "category": "science technology",
+    "question": "Which bathroom item is also a communication protocol?",
+    "answer": "SOAP"
+  },
+  {
+    "id": "sports-72",
+    "category": "sports",
+    "question": "Who was the only undefeated boxing heavyweight champ, later killed in an airplane accident?",
+    "answer": "Rocky Marciano"
+  },
+  {
+    "id": "world-72",
+    "category": "world",
+    "question": "The city of Natchez, founded in 1716, was the capital of which state from 1817 to 1821?",
+    "answer": "Mississippi"
+  },
+  {
+    "id": "video-games-72",
+    "category": "video games",
+    "question": "Which Age of Empires game expansion pack allows you to play as Native Americans?",
+    "answer": "The War Chiefs"
+  },
+  {
+    "id": "animals-73",
+    "category": "animals",
+    "question": "All domestic chickens can be traced back to which bird?",
+    "answer": "The Red Jungle Fowl"
+  },
+  {
+    "id": "general-73",
+    "category": "general",
+    "question": "What is the name of the historic attack on Normandy on June 6, 1944, which was part of World War II military operations of the Allied Powers against Nazi Germany?",
+    "answer": "Operation Neptune"
+  },
+  {
+    "id": "geography-73",
+    "category": "geography",
+    "question": "Which EU member has a significant part of its territory below sea level?",
+    "answer": "The Netherlands"
+  },
+  {
+    "id": "history-73",
+    "category": "history",
+    "question": "During the Russian Revolution of 1917, which city was capital of Russia?",
+    "answer": "Saint Petersburg"
+  },
+  {
+    "id": "literature-73",
+    "category": "literature",
+    "question": "Which novel, set in the Great Depression of the 1930s, won the the Pulitzer Prize in 1940?",
+    "answer": "The Grapes of Wrath"
+  },
+  {
+    "id": "music-73",
+    "category": "music",
+    "question": "What musician recorded the song, Heartbreak Hotel in January, 1956?",
+    "answer": "Elvis Presley"
+  },
+  {
+    "id": "science-technology-73",
+    "category": "science technology",
+    "question": "Which wall is used for computer protection in the Internet or other networks?",
+    "answer": "Firewall"
+  },
+  {
+    "id": "sports-73",
+    "category": "sports",
+    "question": "From whom did Muhammad Ali get the championship the first time?",
+    "answer": "Sonny Liston"
+  },
+  {
+    "id": "world-73",
+    "category": "world",
+    "question": "From 1819 to 1826, Murfreesboro, famous for the Battle of Murfreesboro of 1862, was the capital of which state?",
+    "answer": "Tennessee"
+  },
+  {
+    "id": "video-games-73",
+    "category": "video games",
+    "question": "What is the name of Donkey Kongs tiny sidekick?",
+    "answer": "Diddy Kong"
+  },
+  {
+    "id": "animals-74",
+    "category": "animals",
+    "question": "What is the average lifespan of a lion in the wild?",
+    "answer": "10-14 years"
+  },
+  {
+    "id": "general-74",
+    "category": "general",
+    "question": "Bobby Leach, a circus stuntman from Cornwell, England, famous for surviving a barrel ride over the Niagara Falls, died in what way?",
+    "answer": "He slipped on a orange peel and died."
+  },
+  {
+    "id": "geography-74",
+    "category": "geography",
+    "question": "Which EU member was the largest country in Europe in XIV century, but now has land area of just 65 000 sq. km?",
+    "answer": "Lithuania"
+  },
+  {
+    "id": "history-74",
+    "category": "history",
+    "question": "In January of 2006, 12 miners were killed in the Sago Mine Disaster, which occurred in which U.S. state?",
+    "answer": "West Virginia"
+  },
+  {
+    "id": "literature-74",
+    "category": "literature",
+    "question": "Humbert Humbert is the protagonist and narrator of which 1955 novel?",
+    "answer": "Lolita"
+  },
+  {
+    "id": "music-74",
+    "category": "music",
+    "question": "What singer recorded Otis Blackwells song, Dont Be Cruel in 1956?",
+    "answer": "Elvis Presley"
+  },
+  {
+    "id": "science-technology-74",
+    "category": "science technology",
+    "question": "Which celestial body is also a name of a big American vendor of computers, computer components and software?",
+    "answer": "Sun"
+  },
+  {
+    "id": "sports-74",
+    "category": "sports",
+    "question": "Who did Muhammad Ali beat to get the boxing crown the second time?",
+    "answer": "George Foreman"
+  },
+  {
+    "id": "world-74",
+    "category": "world",
+    "question": "From 1819 to 1839, Vandalia, the county seat of Fayette County, was the capital of which state?",
+    "answer": "Illinois"
+  },
+  {
+    "id": "video-games-74",
+    "category": "video games",
+    "question": "Which GTA game features Tommy Vercetti?",
+    "answer": "Vice City"
+  },
+  {
+    "id": "animals-75",
+    "category": "animals",
+    "question": "What is the average maximal speed a lion can reach?",
+    "answer": "35 mph / 56 km/h"
+  },
+  {
+    "id": "general-75",
+    "category": "general",
+    "question": "Suppose Mr. Jones works with ANOVA, regression lines, the sign-test, and the Gaussian distribution. What field of mathematics does Mr. Jones work in?",
+    "answer": "Statistics"
+  },
+  {
+    "id": "geography-75",
+    "category": "geography",
+    "question": "Which mini country was among the European Union founding members?",
+    "answer": "Luxembourg"
+  },
+  {
+    "id": "history-75",
+    "category": "history",
+    "question": "On what date in January 2006 did legendary radio talk show host Howard Stern begin his much publicized satellite radio show on Sirius?",
+    "answer": "9th"
+  },
+  {
+    "id": "literature-75",
+    "category": "literature",
+    "question": "Which author was not a reperesentative figure of the Harlem Renaissance, an African American cultural movement of the 1920s and early 1930s?",
+    "answer": "Carl Sandburg"
+  },
+  {
+    "id": "music-75",
+    "category": "music",
+    "question": "What American country musician recorded It Wasnt God Who Made Honky Tonk Angels in 1952, after switching to The Supreme Record Company, Decca Records?",
+    "answer": "Kitty Wells"
+  },
+  {
+    "id": "science-technology-75",
+    "category": "science technology",
+    "question": "Which commercial building can also store data?",
+    "answer": "Warehouse"
+  },
+  {
+    "id": "sports-75",
+    "category": "sports",
+    "question": "Which boxers shared the boxing heavyweight crown in 1978 ?",
+    "answer": "Ali, Norton, Spinks, Holmes and Ali"
+  },
+  {
+    "id": "world-75",
+    "category": "world",
+    "question": "In 1862, during the American Civil War, Opelousas briefly served as capital of which state?",
+    "answer": "Louisiana"
+  },
+  {
+    "id": "video-games-75",
+    "category": "video games",
+    "question": "Which game is Luis Sera featured in?",
+    "answer": "Resident Evil 4"
+  },
+  {
+    "id": "animals-76",
+    "category": "animals",
+    "question": "Approximately what amount of meat does an adult male lion’s diet require per day?",
+    "answer": "15 lbs. (6.8 kg)"
+  },
+  {
+    "id": "general-76",
+    "category": "general",
+    "question": "A mixture of water and honey can be used for what unconventional purpose?",
+    "answer": "Antifreeze for cars"
+  },
+  {
+    "id": "geography-76",
+    "category": "geography",
+    "question": "In which European Union member the native people make up only 60% of the total population?",
+    "answer": "Latvia"
+  },
+  {
+    "id": "history-76",
+    "category": "history",
+    "question": "Which NFL team won Super Bowl XL on February 5, 2006?",
+    "answer": "Pittsburgh Steelers"
+  },
+  {
+    "id": "literature-76",
+    "category": "literature",
+    "question": "Who wrote the semi-autobiographical novel Junkie, which gives an account of the lifestyle of heroin addicts in the early 1950s?",
+    "answer": "William S. Burroughs"
+  },
+  {
+    "id": "music-76",
+    "category": "music",
+    "question": "Kevin Bacon and his brother, Michael, are well respected musicians. Their band has played with Hall  Oates and opened for The Band at Carnegie Hall. What is the name of their band?",
+    "answer": "The Bacon Brothers"
+  },
+  {
+    "id": "science-technology-76",
+    "category": "science technology",
+    "question": "The name of which animal group is also a collective name for software errors?",
+    "answer": "Bugs"
+  },
+  {
+    "id": "sports-76",
+    "category": "sports",
+    "question": "How did boxer James J. Braddock get most of his money?",
+    "answer": "From Joe Louis"
+  },
+  {
+    "id": "world-76",
+    "category": "world",
+    "question": "From 1810 to 1812, Zanesville, a city located in Muskingum County, was the capital of which state?",
+    "answer": "Ohio"
+  },
+  {
+    "id": "video-games-76",
+    "category": "video games",
+    "question": "In the Legend of Zelda: Twilight Princess, what is the name of the first sword you get?",
+    "answer": "Wooden sword"
+  },
+  {
+    "id": "animals-77",
+    "category": "animals",
+    "question": "Approximately how long is a lions gestation period?",
+    "answer": "120 days"
+  },
+  {
+    "id": "general-77",
+    "category": "general",
+    "question": "What device was invented in the early 1910s by American race-car driver, Ray Harroun?",
+    "answer": "The rear view mirror"
+  },
+  {
+    "id": "geography-77",
+    "category": "geography",
+    "question": "Which former British colony joined the European Union in 2004?",
+    "answer": "Malta"
+  },
+  {
+    "id": "history-77",
+    "category": "history",
+    "question": "In which European country were the 2006 Winter Olympics held?",
+    "answer": "Italy"
+  },
+  {
+    "id": "literature-77",
+    "category": "literature",
+    "question": "Which great movie ends with this line: Victory is Ours!?",
+    "answer": "Duck Soup"
+  },
+  {
+    "id": "music-77",
+    "category": "music",
+    "question": "Who performed the hit single Sundown, included in the self-titled 1974 album?",
+    "answer": "Gordon Lightfoot"
+  },
+  {
+    "id": "science-technology-77",
+    "category": "science technology",
+    "question": "Which hat is a distribution of the Linux operating system?",
+    "answer": "Red Hat"
+  },
+  {
+    "id": "sports-77",
+    "category": "sports",
+    "question": "What country did boxing champion Lennox Lewis represent?",
+    "answer": "England"
+  },
+  {
+    "id": "world-77",
+    "category": "world",
+    "question": "Until Jefferson City was build in 1826, Saint Charles served as capital of which state?",
+    "answer": "Missouri"
+  },
+  {
+    "id": "video-games-77",
+    "category": "video games",
+    "question": "In The Legend of Zelda: Majoras Mask, how many days do you have until the moon crashes down on Temina?",
+    "answer": "three"
+  },
+  {
+    "id": "animals-78",
+    "category": "animals",
+    "question": "What does the word penguin mean?",
+    "answer": "Fat"
+  },
+  {
+    "id": "general-78",
+    "category": "general",
+    "question": "According to Islamic beliefs, the Devil was created out of what?",
+    "answer": "Smokeless fire"
+  },
+  {
+    "id": "geography-78",
+    "category": "geography",
+    "question": "Which country is the biggest contributor to the European Union budget?",
+    "answer": "Germany"
+  },
+  {
+    "id": "history-78",
+    "category": "history",
+    "question": "Which film won the Best Picture award at the 2006 Academy Awards?",
+    "answer": "Crash"
+  },
+  {
+    "id": "literature-78",
+    "category": "literature",
+    "question": "Which great movie ends with this line: The, uh, stuff that dreams are made of. Huh?",
+    "answer": "The Maltese Falcon"
+  },
+  {
+    "id": "music-78",
+    "category": "music",
+    "question": "Who sang the 1982 song Blister in the Sun?",
+    "answer": "Violent Femmes"
+  },
+  {
+    "id": "science-technology-78",
+    "category": "science technology",
+    "question": "The name of which Native American group is also a name of an open source organization?",
+    "answer": "Apache"
+  },
+  {
+    "id": "sports-78",
+    "category": "sports",
+    "question": "What is the height of former NBA player, Michael Jordan?",
+    "answer": "6 6"
+  },
+  {
+    "id": "world-78",
+    "category": "world",
+    "question": "What country is called Polska in its native language?",
+    "answer": "Poland"
+  },
+  {
+    "id": "video-games-78",
+    "category": "video games",
+    "question": "What is the name of the owner of lon-lon ranch in the Zelda series of games?",
+    "answer": "Talon"
+  },
+  {
+    "id": "animals-79",
+    "category": "animals",
+    "question": "Where can the polar bear be found?",
+    "answer": "Arctic"
+  },
+  {
+    "id": "general-79",
+    "category": "general",
+    "question": "Not surprisingly, the Devil is a major Arcana Tarot card. The image on the card depicts a Satyr standing over two naked human-like demons, who are chained together. What is the interpretation of this Tarot card?",
+    "answer": "Self bondage"
+  },
+  {
+    "id": "geography-79",
+    "category": "geography",
+    "question": "Which country has twice rejected European Union membership in national referendums?",
+    "answer": "Norway"
+  },
+  {
+    "id": "history-79",
+    "category": "history",
+    "question": "The 2006 film See No Evil, released on May 19, stars what famous WWE wrestler?",
+    "answer": "Kane"
+  },
+  {
+    "id": "literature-79",
+    "category": "literature",
+    "question": "What animal was the main character in the horror movie Cujo?",
+    "answer": "Dog"
+  },
+  {
+    "id": "music-79",
+    "category": "music",
+    "question": "Which group recorded the melancholy ballad Ill Follow the Sun?",
+    "answer": "The Beatles"
+  },
+  {
+    "id": "science-technology-79",
+    "category": "science technology",
+    "question": "The name of which island is also a computer programming language name?",
+    "answer": "Java"
+  },
+  {
+    "id": "sports-79",
+    "category": "sports",
+    "question": "Michael Jordan majored in geography at what university?",
+    "answer": "University of North Carolina"
+  },
+  {
+    "id": "world-79",
+    "category": "world",
+    "question": "What country in West-central Europe is called Deutschland in its native language?",
+    "answer": "Germany"
+  },
+  {
+    "id": "video-games-79",
+    "category": "video games",
+    "question": "In the Zelda series of games, what is the name of the tribe Gannondorf comes from?",
+    "answer": "Gerudo"
+  },
+  {
+    "id": "animals-80",
+    "category": "animals",
+    "question": "What color is a polar bears skin?",
+    "answer": "Black"
+  },
+  {
+    "id": "general-80",
+    "category": "general",
+    "question": "What animal is responsible for the most human deaths in the world?",
+    "answer": "Mosquito"
+  },
+  {
+    "id": "geography-80",
+    "category": "geography",
+    "question": "Which European Union member was the first country to reject communist rule and thus sparkle the liberation of so called Eastern Block?",
+    "answer": "Poland"
+  },
+  {
+    "id": "history-80",
+    "category": "history",
+    "question": "On May 28, 2006 Barry Bonds hit his 715th career homerun against which National League team?",
+    "answer": "Colorado Rockies"
+  },
+  {
+    "id": "literature-80",
+    "category": "literature",
+    "question": "What actress plays Annie Wilkes in the movie Misery?",
+    "answer": "Kathy Bates"
+  },
+  {
+    "id": "music-80",
+    "category": "music",
+    "question": "Who recorded the song Sunshine on My Shoulders released in 1973?",
+    "answer": "John Denver"
+  },
+  {
+    "id": "science-technology-80",
+    "category": "science technology",
+    "question": "How many bones (on average) does the human body contain?",
+    "answer": "206"
+  },
+  {
+    "id": "sports-80",
+    "category": "sports",
+    "question": "On January 19, 2000, Jordan returned to the NBA not as a player, but as part owner and President of Basketball Operations of which team?",
+    "answer": "The Washington Wizards"
+  },
+  {
+    "id": "world-80",
+    "category": "world",
+    "question": "What former Yugoslavian republic is called Crna Gora in its native language?",
+    "answer": "Montenegro"
+  },
+  {
+    "id": "video-games-80",
+    "category": "video games",
+    "question": "Link, one of the main characters in the Zelda series of games, is a member of what race?",
+    "answer": "Hylians"
+  },
+  {
+    "id": "animals-81",
+    "category": "animals",
+    "question": "Approximately how many wild polar bears are estimated to live across the Arctic?",
+    "answer": "20,000"
+  },
+  {
+    "id": "general-81",
+    "category": "general",
+    "question": "What book is said to be the most shoplifted?",
+    "answer": "The Bible"
+  },
+  {
+    "id": "geography-81",
+    "category": "geography",
+    "question": "Where is the European Unions westernmost point not counting overseas territories?",
+    "answer": "In Portugals Azores islands"
+  },
+  {
+    "id": "history-81",
+    "category": "history",
+    "question": "The North and South (between Maryland and Pennsylvania) were separated by what famous line?",
+    "answer": "The Mason-Dixon Line"
+  },
+  {
+    "id": "literature-81",
+    "category": "literature",
+    "question": "Which novel by Charles Dickens is generally regarded as the first Victorian novel?",
+    "answer": "The Pickwick Papers"
+  },
+  {
+    "id": "music-81",
+    "category": "music",
+    "question": "House of the Rising Sun became the signature song of which band formed in the early 1960s?",
+    "answer": "The Animals"
+  },
+  {
+    "id": "science-technology-81",
+    "category": "science technology",
+    "question": "Diarthrosis joints permit a variety of movement and can be divided into six classes. The femur and hip connection would be considered which joint class?",
+    "answer": "Ball-and-socket joint (enarthrosis, spheroidal joint)"
+  },
+  {
+    "id": "sports-81",
+    "category": "sports",
+    "question": "What former catcher managed the New York Mets in 1973?",
+    "answer": "Yogi Berra"
+  },
+  {
+    "id": "world-81",
+    "category": "world",
+    "question": "What country is called Suomi in its native language?",
+    "answer": "Finland"
+  },
+  {
+    "id": "video-games-81",
+    "category": "video games",
+    "question": "What is Links fathers name according to the Zelda series of games?",
+    "answer": "It has never been revealed."
+  },
+  {
+    "id": "animals-82",
+    "category": "animals",
+    "question": "According to Guinness Book of World Records, the heaviest wild bear was caught in 1960 and weighed 1,960 lbs (890 kg). What was its length?",
+    "answer": "Over 11 feet (3,40 m) tall"
+  },
+  {
+    "id": "general-82",
+    "category": "general",
+    "question": "What company is generally regarded as the largest toy distributor in the world?",
+    "answer": "McDonalds"
+  },
+  {
+    "id": "geography-82",
+    "category": "geography",
+    "question": "Which EU member state was known to the ancient Greeks and Romans as Dacia?",
+    "answer": "Romania"
+  },
+  {
+    "id": "history-82",
+    "category": "history",
+    "question": "Which northern state was last to make slavery illegal?",
+    "answer": "New Jersey"
+  },
+  {
+    "id": "literature-82",
+    "category": "literature",
+    "question": "Which novel by Thomas Hardy had the subtitle A Pure Woman, which shocked Victorian readers?",
+    "answer": "Tess of the dUrbervilles"
+  },
+  {
+    "id": "music-82",
+    "category": "music",
+    "question": "Who sang the song Seasons in the Sun, which rose to number one in the USA in 1974?",
+    "answer": "Terry Jacks"
+  },
+  {
+    "id": "science-technology-82",
+    "category": "science technology",
+    "question": "Octo is a prefix meaning eight.  An Octopus has eight legs. An octagon has exactly 8 sides.  An Octogenarian is at least 8 decades old.  What is the eighth month?",
+    "answer": "August"
+  },
+  {
+    "id": "sports-82",
+    "category": "sports",
+    "question": "What Dominican Republic born baseball player, played shortstop for the New York Mets in 1979?",
+    "answer": "Frank Taveras"
+  },
+  {
+    "id": "world-82",
+    "category": "world",
+    "question": "What country is called Sverige in its native language?",
+    "answer": "Sweden"
+  },
+  {
+    "id": "video-games-82",
+    "category": "video games",
+    "question": "In which Zelda game does Link turn into a bunny when he goes into the dark world without a pearl?",
+    "answer": "Link to the Past"
+  },
+  {
+    "id": "animals-83",
+    "category": "animals",
+    "question": "The Labrador Retriever is considered a medium-sized dog. How much does it weigh when fully grown?",
+    "answer": "55 - 80 pounds"
+  },
+  {
+    "id": "general-83",
+    "category": "general",
+    "question": "What percent of movies released in theaters in 1985 were R-rated?",
+    "answer": "81%"
+  },
+  {
+    "id": "geography-83",
+    "category": "geography",
+    "question": "Which country associated with banking is not a member of the European Union?",
+    "answer": "Switzerland"
+  },
+  {
+    "id": "history-83",
+    "category": "history",
+    "question": "Who was President of the USA when the Korean War began?",
+    "answer": "Harry Truman"
+  },
+  {
+    "id": "literature-83",
+    "category": "literature",
+    "question": "Which list contains the names of the Bennet sisters, depicted by Jane Austin in Pride and Prejudice?",
+    "answer": "Elisabeth, Jane, Lydia, Kitty, Mary"
+  },
+  {
+    "id": "music-83",
+    "category": "music",
+    "question": "Which grunge band recorded the 1994 song Black Hole Sun?",
+    "answer": "Soundgarden"
+  },
+  {
+    "id": "science-technology-83",
+    "category": "science technology",
+    "question": "How fast is a mile a minute?",
+    "answer": "60 miles an hour"
+  },
+  {
+    "id": "sports-83",
+    "category": "sports",
+    "question": "What former Major League Baseball shortstop, who at the time played for the New York Mets, got into a fight with Pete Rose during the 1973 playoffs?",
+    "answer": "Bud Harrelson"
+  },
+  {
+    "id": "world-83",
+    "category": "world",
+    "question": "This country is called Österreich in its native language, which is literally translated as the eastern state?",
+    "answer": "Austria"
+  },
+  {
+    "id": "video-games-83",
+    "category": "video games",
+    "question": "Which computer game is this soundtrack from?",
+    "answer": "Double Dragon"
+  },
+  {
+    "id": "animals-84",
+    "category": "animals",
+    "question": "What is the estimated average lifespan of a crocodile?",
+    "answer": "70+ years"
+  },
+  {
+    "id": "general-84",
+    "category": "general",
+    "question": "What is the maximum distance between Mars and the Sun?",
+    "answer": "249,000,000"
+  },
+  {
+    "id": "geography-84",
+    "category": "geography",
+    "question": "In which country is the European Union’s biggest lake located?",
+    "answer": "In Sweden"
+  },
+  {
+    "id": "history-84",
+    "category": "history",
+    "question": "Approximately how long was The Spanish-American War?",
+    "answer": "3-4 months"
+  },
+  {
+    "id": "literature-84",
+    "category": "literature",
+    "question": "What are the two cities named in the title of Charles Dickens historical novel A Tale of Two Cities?",
+    "answer": "Paris and London"
+  },
+  {
+    "id": "music-84",
+    "category": "music",
+    "question": "Which group became famous in 1999 for the song Steal My Sunshine?",
+    "answer": "Len"
+  },
+  {
+    "id": "science-technology-84",
+    "category": "science technology",
+    "question": "This earthquake occurred on August 17, 1999, and had a magnitude of 7.4. The reported number of casualties was approximately 17,000. Where did this disaster take place?",
+    "answer": "Turkey"
+  },
+  {
+    "id": "sports-84",
+    "category": "sports",
+    "question": "Who became owner of  Major League Baseball, New york Mets in 1961?",
+    "answer": "Joan Payson"
+  },
+  {
+    "id": "world-84",
+    "category": "world",
+    "question": "What country is called Magyarorszag in its native language?",
+    "answer": "Hungary"
+  },
+  {
+    "id": "video-games-84",
+    "category": "video games",
+    "question": "What island do you start on in the online role-playing game RuneScape?",
+    "answer": "Tutorial Island"
+  },
+  {
+    "id": "animals-85",
+    "category": "animals",
+    "question": "A crocodile bite strength is up to how many pounds psi (per square inch)?",
+    "answer": "3000 psi"
+  },
+  {
+    "id": "general-85",
+    "category": "general",
+    "question": "Which royal abode has had visitations from the ghosts of Thomas Becket, Anne Boleyn, King Henry VIII and Lady Jane Grey amongst many others (including a bear)?",
+    "answer": "The Tower of London"
+  },
+  {
+    "id": "geography-85",
+    "category": "geography",
+    "question": "Which Muslim country was recognized as a candidate for accession in the EU on December 12th, 1999 at the Helsinki summit of the European Council?",
+    "answer": "Turkey"
+  },
+  {
+    "id": "history-85",
+    "category": "history",
+    "question": "Which war, fought in the 20th century, is sometimes referred to as The Forgotten War?",
+    "answer": "Korean War"
+  },
+  {
+    "id": "literature-85",
+    "category": "literature",
+    "question": "In the novel Jurassic Park,  the zoo-like amusement park is on an island, situated off the shore of what country?",
+    "answer": "Costa Rica"
+  },
+  {
+    "id": "music-85",
+    "category": "music",
+    "question": "Who wrote and performed the popular song Dont Let the Sun Go Down on Me?",
+    "answer": "Elton John"
+  },
+  {
+    "id": "science-technology-85",
+    "category": "science technology",
+    "question": "The chances of having twins in the 21st century are ...?",
+    "answer": "3 in 100"
+  },
+  {
+    "id": "sports-85",
+    "category": "sports",
+    "question": "Which multiple MVP winner was called the Georgia Peach?",
+    "answer": "Ty Cobb"
+  },
+  {
+    "id": "world-85",
+    "category": "world",
+    "question": "What country is called Eire in its native language?",
+    "answer": "Ireland"
+  },
+  {
+    "id": "video-games-85",
+    "category": "video games",
+    "question": "What icon is used to start a low detail RuneScape game?",
+    "answer": "A warrior"
+  },
+  {
+    "id": "animals-86",
+    "category": "animals",
+    "question": "What is the average incubation period of crocodile eggs?",
+    "answer": "80 days"
+  },
+  {
+    "id": "general-86",
+    "category": "general",
+    "question": "Once occupied by the Romans and then later the Vikings, which Yorkshire city is said to be the most haunted in Europe if not the world?",
+    "answer": "York"
+  },
+  {
+    "id": "geography-86",
+    "category": "geography",
+    "question": "All but three European Union official languages are from the Indo-European family. They are Finnish, Estonian and which other language?",
+    "answer": "Hungarian"
+  },
+  {
+    "id": "history-86",
+    "category": "history",
+    "question": "Which battle, fought in Europe during WWII, started on December 16, 1944?",
+    "answer": "Battle of the Bulge"
+  },
+  {
+    "id": "literature-86",
+    "category": "literature",
+    "question": "Ian Malcolm, a character from the book Jurassic Park, is an expert in which field?",
+    "answer": "Chaos Theory"
+  },
+  {
+    "id": "music-86",
+    "category": "music",
+    "question": "Australian pop duo Savage Garden owe their name to what work of art?",
+    "answer": "A novel"
+  },
+  {
+    "id": "science-technology-86",
+    "category": "science technology",
+    "question": "If a doctor prescibes a medicine and the prescription reads, Instill 2 - 3 gtts in OD bid.  What does OD mean?",
+    "answer": "Right eye"
+  },
+  {
+    "id": "sports-86",
+    "category": "sports",
+    "question": "Which player for the New York Mets was called Choo-Choo?",
+    "answer": "Clarence Coleman"
+  },
+  {
+    "id": "world-86",
+    "category": "world",
+    "question": "What Balkan country is called Shqiperia in its native language?",
+    "answer": "Albania"
+  },
+  {
+    "id": "video-games-86",
+    "category": "video games",
+    "question": "What is the name of the sword used to defeat the demon in the demon slayer quest of the online role-playing game RuneScape?",
+    "answer": "Silverlight"
+  },
+  {
+    "id": "animals-87",
+    "category": "animals",
+    "question": "Beavers are the second largest rodents in the world after which animal?",
+    "answer": "Capybara"
+  },
+  {
+    "id": "general-87",
+    "category": "general",
+    "question": "Which famous hoax of the early twentieth century fooled many including Sir Arthur Conan Doyle?",
+    "answer": "The Cottingley Fairies."
+  },
+  {
+    "id": "geography-87",
+    "category": "geography",
+    "question": "Which member of the European Union completely surrounds two countries that are outside of the club?",
+    "answer": "Italy"
+  },
+  {
+    "id": "history-87",
+    "category": "history",
+    "question": "What event sparked the beginning of the United States War on Terror?",
+    "answer": "The terrorist attacks of September 11"
+  },
+  {
+    "id": "literature-87",
+    "category": "literature",
+    "question": "What was the occupation of Donald Gennaro, the character in the book Jurassic Park who originally tried to get Jurassic Park shut down?",
+    "answer": "Lawyer"
+  },
+  {
+    "id": "music-87",
+    "category": "music",
+    "question": "American electronic musician Moby owes his name to his great-great-granduncle whose profession was what?",
+    "answer": "Writer"
+  },
+  {
+    "id": "science-technology-87",
+    "category": "science technology",
+    "question": "What color is Arterial Blood?",
+    "answer": "Bright Red"
+  },
+  {
+    "id": "sports-87",
+    "category": "sports",
+    "question": "Which New York Yankee pitcher was known as Louisiana Lightning?",
+    "answer": "Ron Guidry"
+  },
+  {
+    "id": "world-87",
+    "category": "world",
+    "question": "This country on the Balkan Peninsula is called Ellada in its native language?",
+    "answer": "Greece"
+  },
+  {
+    "id": "video-games-87",
+    "category": "video games",
+    "question": "In the online role-playing game RuneScape, what kind of fruit is grown in Karajama?",
+    "answer": "Bananas"
+  },
+  {
+    "id": "animals-88",
+    "category": "animals",
+    "question": "The North American Beaver is Canadas National symbol that adorns which Canadian coin?",
+    "answer": "Nickle"
+  },
+  {
+    "id": "general-88",
+    "category": "general",
+    "question": "This seemingly lifelike substance is allegedly extruded from the bodies of mediums. It can be vaporous or solid and is said to smell of ozone. What is it?",
+    "answer": "Ectoplasm"
+  },
+  {
+    "id": "geography-88",
+    "category": "geography",
+    "question": "Which EU country or US state is not entirely situated on (an) island(s)?",
+    "answer": "Rhode Island"
+  },
+  {
+    "id": "history-88",
+    "category": "history",
+    "question": "Operation Torch was planned to bring Morocco and Algiers under the Allies’ domination. Who was the general in charge of the operation?",
+    "answer": "Dwight Eisenhower"
+  },
+  {
+    "id": "literature-88",
+    "category": "literature",
+    "question": "The dinosaurs, featured in Michael Crichtons novel Jurassic Park, were supposedly not able to breed inside the park for what reason?",
+    "answer": "They were all female"
+  },
+  {
+    "id": "music-88",
+    "category": "music",
+    "question": "American hip hop performer James Todd Smith III is better known by his stage name, LL Cool J, which stands for what?",
+    "answer": "Ladies Love Cool James"
+  },
+  {
+    "id": "science-technology-88",
+    "category": "science technology",
+    "question": "What lobe in the brain is responsible for retaining verbal memory?",
+    "answer": "Left Temporal Lobe"
+  },
+  {
+    "id": "sports-88",
+    "category": "sports",
+    "question": "The parade of the nations is part of the opening ceremony of the Olympic Games. Since the1928 Summer Olympics, which nation traditionally leads the parade?",
+    "answer": "Greece"
+  },
+  {
+    "id": "world-88",
+    "category": "world",
+    "question": "What country is called Hrvatska in its native language?",
+    "answer": "Croatia"
+  },
+  {
+    "id": "video-games-88",
+    "category": "video games",
+    "question": "What is the highest weapon type available to nonmembers in the online role-playing game RuneScape?",
+    "answer": "Rune"
+  },
+  {
+    "id": "animals-89",
+    "category": "animals",
+    "question": "What is the gestation period of a beaver?",
+    "answer": "4 months"
+  },
+  {
+    "id": "general-89",
+    "category": "general",
+    "question": "Which two famous ghosts supposedly haunt the Hollywood Roosevelt Hotel?",
+    "answer": "Marilyn Monroe and Montgomery Clift."
+  },
+  {
+    "id": "geography-89",
+    "category": "geography",
+    "question": "Which country or state was the first to be attacked in WWII?",
+    "answer": "Poland"
+  },
+  {
+    "id": "history-89",
+    "category": "history",
+    "question": "The attack on Pearl Harbour was carried out on December 7, 1941, causing the United States to enter the war on the side of the Allies. Who was president of the USA at that time?",
+    "answer": "Franklin D. Roosevelt"
+  },
+  {
+    "id": "literature-89",
+    "category": "literature",
+    "question": "In the movie Gone With the Wind Scarlett had three husbands. Who was the first?",
+    "answer": "Charles Hamilton"
+  },
+  {
+    "id": "music-89",
+    "category": "music",
+    "question": "Foo Fighters derived their name from a term used by pilots from the Allied forces during World War II to describe what?",
+    "answer": "Unidentified Flying Objects"
+  },
+  {
+    "id": "science-technology-89",
+    "category": "science technology",
+    "question": "Which part of th eye captures light rays and converts the rays into electrical impulses?",
+    "answer": "Retina"
+  },
+  {
+    "id": "sports-89",
+    "category": "sports",
+    "question": "The International Olympic Committee, created in June of 1894 to revive the Olympic Games, is the supreme authority of the Olympic Movement.  It is based in which city?",
+    "answer": "Lausanne"
+  },
+  {
+    "id": "world-89",
+    "category": "world",
+    "question": "What country is called Slovensko in its native language?",
+    "answer": "Slovakia"
+  },
+  {
+    "id": "video-games-89",
+    "category": "video games",
+    "question": "What is the name of the fantasy realm in which the RuneScape game is set?",
+    "answer": "Gielinor"
+  },
+  {
+    "id": "animals-90",
+    "category": "animals",
+    "question": "Why does your cat interrupt you and want petting when youre on the phone?",
+    "answer": "your cat thinks you are talking to him/ her"
+  },
+  {
+    "id": "general-90",
+    "category": "general",
+    "question": "What make of pistol did actor and Southern sympathizer John Wilkes Booth use to kill President Lincoln?",
+    "answer": "Derringer"
+  },
+  {
+    "id": "geography-90",
+    "category": "geography",
+    "question": "Where was the colonial settlement New Amsterdam located?",
+    "answer": "The state of New York"
+  },
+  {
+    "id": "history-90",
+    "category": "history",
+    "question": "The Yalta Conference ended in February 1945 . Do you know when it started?",
+    "answer": "February 1945"
+  },
+  {
+    "id": "literature-90",
+    "category": "literature",
+    "question": "In the film Gone with the Wind, Scarletts first husband died in the early days of the Civil War. What was the cause of his death?",
+    "answer": "Measles and pneumonia"
+  },
+  {
+    "id": "music-90",
+    "category": "music",
+    "question": "What group had a #1 hit in 1987 with the song Alone?",
+    "answer": "Heart"
+  },
+  {
+    "id": "science-technology-90",
+    "category": "science technology",
+    "question": "What do we call this sequence of numbers:  1, 1, 2, 3, 5, 8, 13, 21, 34, 55 ...?",
+    "answer": "Fibonacci"
+  },
+  {
+    "id": "sports-90",
+    "category": "sports",
+    "question": "Who was the wrestler that knocked Lilian Garcia off the ring apron during the 5th edition of RAW?",
+    "answer": "Charlie Haas"
+  },
+  {
+    "id": "world-90",
+    "category": "world",
+    "question": "Look, Ma, no cavities! was the advertising slogan of which product?",
+    "answer": "Crest"
+  },
+  {
+    "id": "video-games-90",
+    "category": "video games",
+    "question": "What does Traiborn call you in the online role-playing game RuneScape?",
+    "answer": "Thingummywut"
+  },
+  {
+    "id": "animals-91",
+    "category": "animals",
+    "question": "Why do cats seem to be attracted to the one person who doesnt like cats?",
+    "answer": "Kitty sees that person as unintimidating"
+  },
+  {
+    "id": "general-91",
+    "category": "general",
+    "question": "In astronomy, what is a syzygy?",
+    "answer": "An alignment of 3 celestial bodies"
+  },
+  {
+    "id": "geography-91",
+    "category": "geography",
+    "question": "Which river, flowing entirely through a single country or state, is the longest?",
+    "answer": "Vistula (Poland)"
+  },
+  {
+    "id": "history-91",
+    "category": "history",
+    "question": "What star of Willow”  who passed away in 2000, founded the organization Little People of America in 1957?",
+    "answer": "Billy Barty"
+  },
+  {
+    "id": "literature-91",
+    "category": "literature",
+    "question": "In the film Gone with the Wind, when Rhett and Scarlett came back from their honeymoon they brought a gift for Mammy. What was it?",
+    "answer": "Red silk petticoat"
+  },
+  {
+    "id": "music-91",
+    "category": "music",
+    "question": "What band out of the state of New Jersey was Livin on a Prayer in 1987?",
+    "answer": "Bon Jovi"
+  },
+  {
+    "id": "science-technology-91",
+    "category": "science technology",
+    "question": "What was the name of the man who invented logarithms?",
+    "answer": "John Napier"
+  },
+  {
+    "id": "sports-91",
+    "category": "sports",
+    "question": "Which member of the McMahon family tried to drug Triple H backstage in one of the editions of  Raw?",
+    "answer": "Shane McMahon"
+  },
+  {
+    "id": "world-91",
+    "category": "world",
+    "question": "We try harder was the motto of which company?",
+    "answer": "Avis"
+  },
+  {
+    "id": "video-games-91",
+    "category": "video games",
+    "question": "The action in the survival horror game Resident Evil 4 takes place in what country?",
+    "answer": "Spain"
+  },
+  {
+    "id": "animals-92",
+    "category": "animals",
+    "question": "Why do cats suddenly race through the house?",
+    "answer": "They have an overflow of pent-up energy."
+  },
+  {
+    "id": "general-92",
+    "category": "general",
+    "question": "What is the longest river in Asia  Minor?",
+    "answer": "Euphrates"
+  },
+  {
+    "id": "geography-92",
+    "category": "geography",
+    "question": "What is the location of the worlds largest particle physics laboratory, established in 1954?",
+    "answer": "In neither of them"
+  },
+  {
+    "id": "history-92",
+    "category": "history",
+    "question": "His first film role was The Kentuckian. His Broadway appearance in Neil Simons Odd Couple launched his career, but many remember him as one of the Grumpy Old Men. Who was this great actor?",
+    "answer": "Walter Mattheau"
+  },
+  {
+    "id": "literature-92",
+    "category": "literature",
+    "question": "The Oscar for Best Actress in a Supporting Role went to which cast member of Gone With the Wind?",
+    "answer": "Hattie McDaniel"
+  },
+  {
+    "id": "music-92",
+    "category": "music",
+    "question": "What #1 song from 1987 was featured in the smash hit movie  Dirty Dancing ?",
+    "answer": "( Ive Had) the Time of My Life"
+  },
+  {
+    "id": "science-technology-92",
+    "category": "science technology",
+    "question": "Sir Isaac Newton developed his calculus and physics at what college?",
+    "answer": "None"
+  },
+  {
+    "id": "sports-92",
+    "category": "sports",
+    "question": "Amy  Dumas, an American professional wrestler, goes by what ring name?",
+    "answer": "Lita"
+  },
+  {
+    "id": "world-92",
+    "category": "world",
+    "question": "The slogan Is it true blondes have more fun was used by which company?",
+    "answer": "Clairol"
+  },
+  {
+    "id": "video-games-92",
+    "category": "video games",
+    "question": "What is the merchants real name in the video game Resident Evil 4?",
+    "answer": "It is not mentioned"
+  },
+  {
+    "id": "animals-93",
+    "category": "animals",
+    "question": "Why does a cat rub against your leg?",
+    "answer": "To mark you by depositing his/ her scent"
+  },
+  {
+    "id": "general-93",
+    "category": "general",
+    "question": "Which was the first jazz single to sell one million copies?",
+    "answer": "Chattanooga Choo-Choo"
+  },
+  {
+    "id": "geography-93",
+    "category": "geography",
+    "question": "Birmingham is the most populous city of which country or US state?",
+    "answer": "Alabama"
+  },
+  {
+    "id": "history-93",
+    "category": "history",
+    "question": "Who was the first person to be U.S. President of 50 states?",
+    "answer": "Eisenhower"
+  },
+  {
+    "id": "literature-93",
+    "category": "literature",
+    "question": "Where did Gone with the Wind character Rhett get the inspiration for his and Scarletts daughters name from?",
+    "answer": "The confederate flag"
+  },
+  {
+    "id": "music-93",
+    "category": "music",
+    "question": "What group had a massive #1 hit in 1987 with the title track from the La Bamba soundtrack?",
+    "answer": "Los Lobos"
+  },
+  {
+    "id": "science-technology-93",
+    "category": "science technology",
+    "question": "Who was the teacher of Plato?",
+    "answer": "Socrates"
+  },
+  {
+    "id": "sports-93",
+    "category": "sports",
+    "question": "Who was the second wrestler to become Mr. Money in the Bank?",
+    "answer": "RVD"
+  },
+  {
+    "id": "world-93",
+    "category": "world",
+    "question": "Have it your way! was the advertising slogan of which company?",
+    "answer": "Burger King"
+  },
+  {
+    "id": "video-games-93",
+    "category": "video games",
+    "question": "Not including the rocket launcher, what is the second most powerful weapon in Resident Evil 4, according to its damage per shot?",
+    "answer": "Broken butterfly"
+  },
+  {
+    "id": "animals-94",
+    "category": "animals",
+    "question": "Why does a cat bury his/ her waste?",
+    "answer": "To protect their trail from predators"
+  },
+  {
+    "id": "general-94",
+    "category": "general",
+    "question": "Which famous actor was Arthur Millers son-in-law?",
+    "answer": "Daniel  Day-Lewis"
+  },
+  {
+    "id": "geography-94",
+    "category": "geography",
+    "question": "What two colors are featured on the flag and coat of arms of Malta, a country consisting of seven Mediterranean islands?",
+    "answer": "White and red"
+  },
+  {
+    "id": "history-94",
+    "category": "history",
+    "question": "Who commanded the three B-52 Stratofortresses which made the first globe-circling nonstop flight in 1957?",
+    "answer": "Major General Archie J. Old"
+  },
+  {
+    "id": "literature-94",
+    "category": "literature",
+    "question": "What was NOT true of Scarletts second husband in Gone with the Wind?",
+    "answer": "He divorced Scarlett to marry her sister, Sue-Ellen."
+  },
+  {
+    "id": "music-94",
+    "category": "music",
+    "question": "What group had a #1 hit in 1987 with Lost in Emotion?",
+    "answer": "Lisa Lisa and Cult Jam"
+  },
+  {
+    "id": "science-technology-94",
+    "category": "science technology",
+    "question": "Who wrote the first textbook on Geometry?",
+    "answer": "Euclid"
+  },
+  {
+    "id": "sports-94",
+    "category": "sports",
+    "question": "In 1958, Ted Williams signed an extension with the Boston Red Sox to make him the highest paid player in Major League Baseball at the time. How much was it for?",
+    "answer": "$135,000"
+  },
+  {
+    "id": "world-94",
+    "category": "world",
+    "question": "Which company used the advertising slogan Reach out and touch someone?",
+    "answer": "ATT"
+  },
+  {
+    "id": "video-games-94",
+    "category": "video games",
+    "question": "The words Doom to all who threaten the homeworld belong to which unit?",
+    "answer": "Zealot"
+  },
+  {
+    "id": "animals-95",
+    "category": "animals",
+    "question": "Why do cats always want in when they are out, and out when thery are in?",
+    "answer": "To re-mark their scent"
+  },
+  {
+    "id": "general-95",
+    "category": "general",
+    "question": "Three of the four players have been recognized as Most Valuable Player of the Chicago White Sox, which bore the nickname The Chicago Black Sox for a while. Who is the odd one?",
+    "answer": "Ozzie Guillén"
+  },
+  {
+    "id": "geography-95",
+    "category": "geography",
+    "question": "Which French Mediterranean island is the birthplace of Napoléon Bonaparte?",
+    "answer": "Corsica"
+  },
+  {
+    "id": "history-95",
+    "category": "history",
+    "question": "Which Ohio-born singer was famous with the hits Music! Music! Music!, Molasses, Molasses, and Youll Never Get Away?",
+    "answer": "Teresa Brewer"
+  },
+  {
+    "id": "literature-95",
+    "category": "literature",
+    "question": "What was the name of the Atlanta street where fictional character Scarlett OHara lived with Aunt Pittypat?",
+    "answer": "Peachtree"
+  },
+  {
+    "id": "music-95",
+    "category": "music",
+    "question": "Who had a #1 single in 1987 with the song Faith?",
+    "answer": "George Michael"
+  },
+  {
+    "id": "science-technology-95",
+    "category": "science technology",
+    "question": "What sign flew over the school of Aristotle?",
+    "answer": "Let no one unfamiliar with geometry enter"
+  },
+  {
+    "id": "sports-95",
+    "category": "sports",
+    "question": "Which team did Babe Ruth start his career with?",
+    "answer": "Red Sox"
+  },
+  {
+    "id": "world-95",
+    "category": "world",
+    "question": "Which brand was advertised with this slogan: Id rather fight than switch.?",
+    "answer": "Tareyton"
+  },
+  {
+    "id": "video-games-95",
+    "category": "video games",
+    "question": "What were the words of Sarah Kerrigan to Jim Raynor when they first met?",
+    "answer": "You pig!"
+  },
+  {
+    "id": "animals-96",
+    "category": "animals",
+    "question": "Why do cats go crazy over catnip?",
+    "answer": "Because it smells like a cat in heat"
+  },
+  {
+    "id": "general-96",
+    "category": "general",
+    "question": "In which city and state was the first motion picture created?",
+    "answer": "West Orange, NJ"
+  },
+  {
+    "id": "geography-96",
+    "category": "geography",
+    "question": "On April 11, 2002, Al-Qaeda carried out a terrorist attack near a synagogue on which Tunisian island?",
+    "answer": "Djerba"
+  },
+  {
+    "id": "history-96",
+    "category": "history",
+    "question": "He was one of the founders of the YIPPIES and helped announce the candidacy of Pigasus the Pig in Chicago during the 1968 Democratic National Convention. Who was the author of Steal This Book?",
+    "answer": "Abbie Hoffman"
+  },
+  {
+    "id": "literature-96",
+    "category": "literature",
+    "question": "What actress portrayed the character in Gone with the Wind who claimed she knew everythin bout birthin babies when, in reality, she knew nothin?",
+    "answer": "Butterfly McQueen"
+  },
+  {
+    "id": "music-96",
+    "category": "music",
+    "question": "This singer had a #1 hit in 1987 with the song Shake You Down. What is the name of this one hit wonder?",
+    "answer": "Gregory Abbott"
+  },
+  {
+    "id": "science-technology-96",
+    "category": "science technology",
+    "question": "What is the other name for the Achilles tendon, which acts as a connection between the calf and the heel in humans?",
+    "answer": "Calcaneal tendon"
+  },
+  {
+    "id": "sports-96",
+    "category": "sports",
+    "question": "Ken Griffey Jr. has played with the Reds but which other team did he start his career with?",
+    "answer": "Mariners"
+  },
+  {
+    "id": "world-96",
+    "category": "world",
+    "question": "The popular phrase Sorry, Charlie is associated with which product?",
+    "answer": "Starkist"
+  },
+  {
+    "id": "video-games-96",
+    "category": "video games",
+    "question": "How many hit points does the Arclite Siege Tank have?",
+    "answer": "150"
+  },
+  {
+    "id": "animals-97",
+    "category": "animals",
+    "question": "How many known species of earthworm exist worldwide?",
+    "answer": "5,500"
+  },
+  {
+    "id": "general-97",
+    "category": "general",
+    "question": "Which U.S. president had the first bowling alley put in the White House?",
+    "answer": "Truman"
+  },
+  {
+    "id": "geography-97",
+    "category": "geography",
+    "question": "What motto do North Carolina license plates carry?",
+    "answer": "First In Flight"
+  },
+  {
+    "id": "history-97",
+    "category": "history",
+    "question": "Name the first great Greek tragic playwright who is now acknowledged as the Father of Drama?",
+    "answer": "Aeschylus"
+  },
+  {
+    "id": "literature-97",
+    "category": "literature",
+    "question": "How many actresses auditioned for the coveted role of Scarlett OHara?",
+    "answer": "1400"
+  },
+  {
+    "id": "music-97",
+    "category": "music",
+    "question": "Which group was sued by the Barbie production company, Mattel, in the 90s for supposedly tarnishing the Barbie image?",
+    "answer": "Aqua"
+  },
+  {
+    "id": "science-technology-97",
+    "category": "science technology",
+    "question": "When the arm is bent in the elbow joint humans use the biceps branchii musle and the triceps is used when it is extended. What is the name of the muscle that abducts the arm in the shoulder?",
+    "answer": "Deltoid muscle"
+  },
+  {
+    "id": "sports-97",
+    "category": "sports",
+    "question": "Ernie Banks, known as Mr. Cub, started his career with which team?",
+    "answer": "Cubs"
+  },
+  {
+    "id": "world-97",
+    "category": "world",
+    "question": "On the Island of Misfit Toys there are many unusual toys in Rudolph the Red-Nosed Reindeer. On that island, what does the water gun shoot that makes it a misfit?",
+    "answer": "Jelly"
+  },
+  {
+    "id": "video-games-97",
+    "category": "video games",
+    "question": "What is the official version for the death of Alexei Stukov?",
+    "answer": "He dies during the final assault on planet Char"
+  },
+  {
+    "id": "animals-98",
+    "category": "animals",
+    "question": "How many species of earthworm are native to Australia?",
+    "answer": "650"
+  },
+  {
+    "id": "general-98",
+    "category": "general",
+    "question": "Which was the first nation to become Christian?",
+    "answer": "Armenia"
+  },
+  {
+    "id": "geography-98",
+    "category": "geography",
+    "question": "North Carolina has been well represented on the American Idol TV series Which contestant from the state became Americas Idol in 2004?",
+    "answer": "Fantasia Barrino"
+  },
+  {
+    "id": "history-98",
+    "category": "history",
+    "question": "Which Greek historian is known as the Father of History?",
+    "answer": "Herodotus"
+  },
+  {
+    "id": "literature-98",
+    "category": "literature",
+    "question": "Which allegorical novel by William Golding features a group of boys stranded on a desert island?",
+    "answer": "Lord of the Flies"
+  },
+  {
+    "id": "music-98",
+    "category": "music",
+    "question": "Which singer has made numerous duets w/ Bob Marley by using Marleys previously recorded material?",
+    "answer": "Lauryn Hill"
+  },
+  {
+    "id": "science-technology-98",
+    "category": "science technology",
+    "question": "What is the function of the thalamus, a part of the human brain with an egg-like shape?",
+    "answer": "It deals with the various types of sensory information."
+  },
+  {
+    "id": "sports-98",
+    "category": "sports",
+    "question": "Jeff Bagwell was drafted by the Red Sox but started his career with which team?",
+    "answer": "Astros"
+  },
+  {
+    "id": "world-98",
+    "category": "world",
+    "question": "On the Island of Misfit Toys in Rudolph the Red-Nosed Reindeer, what makes the train a misfit?",
+    "answer": "It has square wheels."
+  },
+  {
+    "id": "video-games-98",
+    "category": "video games",
+    "question": "This sound clip is from what classic Nintendo game?",
+    "answer": "Super Mario Bros"
+  },
+  {
+    "id": "animals-99",
+    "category": "animals",
+    "question": "How many million of earthworms were exported from Canada and sold worldwide in 1980?",
+    "answer": "370 million"
+  },
+  {
+    "id": "general-99",
+    "category": "general",
+    "question": "In the USA, what is the longest month?",
+    "answer": "October"
+  },
+  {
+    "id": "geography-99",
+    "category": "geography",
+    "question": "Riga is the capital of which Baltic country?",
+    "answer": "Latvia"
+  },
+  {
+    "id": "history-99",
+    "category": "history",
+    "question": "Which Athenian politician and general led the disastrous attack on Spartan bases in Sicily?",
+    "answer": "Alcibiades"
+  },
+  {
+    "id": "literature-99",
+    "category": "literature",
+    "question": "Which playwright received the 1938 Academy Award for Writing Adapted Screenplay?",
+    "answer": "George Bernard Shaw"
+  },
+  {
+    "id": "music-99",
+    "category": "music",
+    "question": "What group had a #1 song in 1967 with Windy?",
+    "answer": "The Association"
+  },
+  {
+    "id": "science-technology-99",
+    "category": "science technology",
+    "question": "The extrapyramidal system in human brain, which consists of related neurons is not responsible for what?",
+    "answer": "The aural memory"
+  },
+  {
+    "id": "sports-99",
+    "category": "sports",
+    "question": "While Sammy Sosa gained most of his fame with the Cubs, which team did he debut for?",
+    "answer": "Rangers"
+  },
+  {
+    "id": "world-99",
+    "category": "world",
+    "question": "What did Hermie the elf do to subdue the snowmonster in Rudolph the Red-Nosed Reindeer?",
+    "answer": "Removed its teeth."
+  },
+  {
+    "id": "video-games-99",
+    "category": "video games",
+    "question": "This sound clip is from what NES game featuring a creature that could eat anything?",
+    "answer": "Kirbys Adventure"
+  },
+  {
+    "id": "animals-100",
+    "category": "animals",
+    "question": "To which animal class do octopuses belong?",
+    "answer": "Cephalopod"
+  },
+  {
+    "id": "general-100",
+    "category": "general",
+    "question": "Which form of cancer is the number one cause of cancer deaths in both men and women in the United States?",
+    "answer": "Lung Cancer"
+  },
+  {
+    "id": "geography-100",
+    "category": "geography",
+    "question": "What country gained independence from the British Mandate for Palestine in 1948?",
+    "answer": "Israel"
+  },
+  {
+    "id": "history-100",
+    "category": "history",
+    "question": "Who was the father of Alexander the Great?",
+    "answer": "Philip II"
+  },
+  {
+    "id": "literature-100",
+    "category": "literature",
+    "question": "What name was applied to the group of British playwrights and novelists from the 1950s, which included John Osborne, John Braine, and Alan Sillitoe?",
+    "answer": "The Angry Young Men"
+  },
+  {
+    "id": "music-100",
+    "category": "music",
+    "question": "Steve and Muff Winwood were in a band during the mid 60s and had a #7 hit in 1967 with Gimme Some Lovin . What is the name of this band?",
+    "answer": "Spencer Davis Group"
+  },
+  {
+    "id": "science-technology-100",
+    "category": "science technology",
+    "question": "What are the main components of the stomach juice, which is secreted by gastric glands?",
+    "answer": "Hydrochloric acid, enzymes and mucus"
+  },
+  {
+    "id": "sports-100",
+    "category": "sports",
+    "question": "Frank Robinson had a long and successful playing career. Which team did Frank debut with on April 17, 1956?",
+    "answer": "Reds"
+  },
+  {
+    "id": "world-100",
+    "category": "world",
+    "question": "At the end of Rudolph the Red-Nosed Reindeer, Yukon Cornelius and the snowmonster arrive at Christmastown. What job is the snowmonster given?",
+    "answer": "Puting the stars on top of trees"
+  },
+  {
+    "id": "video-games-100",
+    "category": "video games",
+    "question": "This is the theme to what Xbox video game?",
+    "answer": "Halo"
+  }
+]

@@ -1,230 +1,291 @@
-/**
- * LLM Chat App Frontend
- *
- * Handles the chat UI interactions and communication with the backend API.
- */
-
-// DOM elements
-const chatMessages = document.getElementById("chat-messages");
-const userInput = document.getElementById("user-input");
-const sendButton = document.getElementById("send-button");
-const typingIndicator = document.getElementById("typing-indicator");
-
-// Chat state
-let chatHistory = [
-	{
-		role: "assistant",
-		content:
-			"Hello! I'm an LLM chat app powered by Cloudflare Workers AI. How can I help you today?",
-	},
-];
-let isProcessing = false;
-
-// Auto-resize textarea as user types
-userInput.addEventListener("input", function () {
-	this.style.height = "auto";
-	this.style.height = this.scrollHeight + "px";
-});
-
-// Send message on Enter (without Shift)
-userInput.addEventListener("keydown", function (e) {
-	if (e.key === "Enter" && !e.shiftKey) {
-		e.preventDefault();
-		sendMessage();
-	}
-});
-
-// Send button click handler
-sendButton.addEventListener("click", sendMessage);
-
-/**
- * Sends a message to the chat API and processes the response
- */
-async function sendMessage() {
-	const message = userInput.value.trim();
-
-	// Don't send empty messages
-	if (message === "" || isProcessing) return;
-
-	// Disable input while processing
-	isProcessing = true;
-	userInput.disabled = true;
-	sendButton.disabled = true;
-
-	// Add user message to chat
-	addMessageToChat("user", message);
-
-	// Clear input
-	userInput.value = "";
-	userInput.style.height = "auto";
-
-	// Show typing indicator
-	typingIndicator.classList.add("visible");
-
-	// Add message to history
-	chatHistory.push({ role: "user", content: message });
-
-	try {
-		// Create new assistant response element
-		const assistantMessageEl = document.createElement("div");
-		assistantMessageEl.className = "message assistant-message";
-		assistantMessageEl.innerHTML = "<p></p>";
-		chatMessages.appendChild(assistantMessageEl);
-		const assistantTextEl = assistantMessageEl.querySelector("p");
-
-		// Scroll to bottom
-		chatMessages.scrollTop = chatMessages.scrollHeight;
-
-		// Send request to API
-		const response = await fetch("/api/chat", {
-			method: "POST",
-			headers: {
-				"Content-Type": "application/json",
-			},
-			body: JSON.stringify({
-				messages: chatHistory,
-			}),
-		});
-
-		// Handle errors
-		if (!response.ok) {
-			throw new Error("Failed to get response");
-		}
-		if (!response.body) {
-			throw new Error("Response body is null");
-		}
-
-		// Process streaming response
-		const reader = response.body.getReader();
-		const decoder = new TextDecoder();
-		let responseText = "";
-		let buffer = "";
-		const flushAssistantText = () => {
-			assistantTextEl.textContent = responseText;
-			chatMessages.scrollTop = chatMessages.scrollHeight;
-		};
-
-		let sawDone = false;
-		while (true) {
-			const { done, value } = await reader.read();
-
-			if (done) {
-				// Process any remaining complete events in buffer
-				const parsed = consumeSseEvents(buffer + "\n\n");
-				for (const data of parsed.events) {
-					if (data === "[DONE]") {
-						break;
-					}
-					try {
-						const jsonData = JSON.parse(data);
-						// Handle both Workers AI format (response) and OpenAI format (choices[0].delta.content)
-						let content = "";
-						if (
-							typeof jsonData.response === "string" &&
-							jsonData.response.length > 0
-						) {
-							content = jsonData.response;
-						} else if (jsonData.choices?.[0]?.delta?.content) {
-							content = jsonData.choices[0].delta.content;
-						}
-						if (content) {
-							responseText += content;
-							flushAssistantText();
-						}
-					} catch (e) {
-						console.error("Error parsing SSE data as JSON:", e, data);
-					}
-				}
-				break;
-			}
-
-			// Decode chunk
-			buffer += decoder.decode(value, { stream: true });
-			const parsed = consumeSseEvents(buffer);
-			buffer = parsed.buffer;
-			for (const data of parsed.events) {
-				if (data === "[DONE]") {
-					sawDone = true;
-					buffer = "";
-					break;
-				}
-				try {
-					const jsonData = JSON.parse(data);
-					// Handle both Workers AI format (response) and OpenAI format (choices[0].delta.content)
-					let content = "";
-					if (
-						typeof jsonData.response === "string" &&
-						jsonData.response.length > 0
-					) {
-						content = jsonData.response;
-					} else if (jsonData.choices?.[0]?.delta?.content) {
-						content = jsonData.choices[0].delta.content;
-					}
-					if (content) {
-						responseText += content;
-						flushAssistantText();
-					}
-				} catch (e) {
-					console.error("Error parsing SSE data as JSON:", e, data);
-				}
-			}
-			if (sawDone) {
-				break;
-			}
-		}
-
-		// Add completed response to chat history
-		if (responseText.length > 0) {
-			chatHistory.push({ role: "assistant", content: responseText });
-		}
-	} catch (error) {
-		console.error("Error:", error);
-		addMessageToChat(
-			"assistant",
-			"Sorry, there was an error processing your request.",
-		);
-	} finally {
-		// Hide typing indicator
-		typingIndicator.classList.remove("visible");
-
-		// Re-enable input
-		isProcessing = false;
-		userInput.disabled = false;
-		sendButton.disabled = false;
-		userInput.focus();
-	}
+const $ = (id) => document.getElementById(id);
+let ws,
+  state,
+  offset = 0,
+  retry,
+  joined = false,
+  board = "game",
+  previousRound = "",
+  lastChat = "";
+let token = localStorage.getItem("branci-player");
+if (!token) {
+  token = crypto.randomUUID();
+  localStorage.setItem("branci-player", token);
 }
-
-/**
- * Helper function to add message to chat
- */
-function addMessageToChat(role, content) {
-	const messageEl = document.createElement("div");
-	messageEl.className = `message ${role}-message`;
-	messageEl.innerHTML = `<p>${content}</p>`;
-	chatMessages.appendChild(messageEl);
-
-	// Scroll to bottom
-	chatMessages.scrollTop = chatMessages.scrollHeight;
+const params = new URLSearchParams(location.search);
+$("nickname").value = localStorage.getItem("branci-name") || "";
+$("room-code").value = (params.get("room") || "DEMO").toUpperCase();
+function toast(text) {
+  $("toast").textContent = text;
+  $("toast").hidden = false;
+  clearTimeout(toast.timer);
+  toast.timer = setTimeout(() => ($("toast").hidden = true), 4000);
 }
-
-function consumeSseEvents(buffer) {
-	let normalized = buffer.replace(/\r/g, "");
-	const events = [];
-	let eventEndIndex;
-	while ((eventEndIndex = normalized.indexOf("\n\n")) !== -1) {
-		const rawEvent = normalized.slice(0, eventEndIndex);
-		normalized = normalized.slice(eventEndIndex + 2);
-
-		const lines = rawEvent.split("\n");
-		const dataLines = [];
-		for (const line of lines) {
-			if (line.startsWith("data:")) {
-				dataLines.push(line.slice("data:".length).trimStart());
-			}
-		}
-		if (dataLines.length === 0) continue;
-		events.push(dataLines.join("\n"));
-	}
-	return { events, buffer: normalized };
+function send(data) {
+  if (ws?.readyState !== WebSocket.OPEN) {
+    toast("Reconnecting. Please try again in a moment.");
+    return false;
+  }
+  ws.send(JSON.stringify(data));
+  return true;
 }
+function connect() {
+  clearTimeout(retry);
+  $("connection").textContent = "Connecting…";
+  $("connection").classList.remove("online");
+  ws = new WebSocket(
+    `${location.protocol === "https:" ? "wss:" : "ws:"}//${location.host}/api/room?room=${encodeURIComponent($("room-code").value)}`,
+  );
+  ws.onopen = () => send({ type: "join", token, name: $("nickname").value });
+  ws.onmessage = (e) => {
+    const data = JSON.parse(e.data);
+    if (data.type === "error") {
+      toast(data.message);
+      return;
+    }
+    if (data.type === "feedback") {
+      if (data.round !== state?.round) return;
+      $("feedback").textContent = data.accepted
+        ? "Correct! Your points will appear after the buzzer."
+        : "Not quite. Try another guess.";
+      $("feedback").classList.toggle("success", data.accepted);
+      if (data.accepted) {
+        $("answer-input").disabled = true;
+        $("answer-button").disabled = true;
+      } else $("answer-input").focus();
+      return;
+    }
+    if (data.type === "state") {
+      joined = true;
+      state = data;
+      offset = data.serverNow - Date.now();
+      $("connection").textContent = "Connected";
+      $("connection").classList.add("online");
+      $("join-panel").hidden = true;
+      $("game").hidden = false;
+      $("chat-panel").hidden = false;
+      $("copy").disabled = false;
+      render();
+    }
+  };
+  ws.onclose = () => {
+    $("connection").textContent = "Reconnecting…";
+    $("connection").classList.remove("online");
+    $("answer-input").disabled = true;
+    $("answer-button").disabled = true;
+    $("start").disabled = true;
+    retry = setTimeout(connect, 2000);
+  };
+  ws.onerror = () => ws.close();
+}
+$("join-form").onsubmit = (e) => {
+  e.preventDefault();
+  $("room-code").value = $("room-code").value.trim().toUpperCase();
+  localStorage.setItem("branci-name", $("nickname").value.trim());
+  history.replaceState(
+    null,
+    "",
+    `?room=${encodeURIComponent($("room-code").value)}${params.has("demo") ? "&demo=1" : ""}`,
+  );
+  connect();
+};
+$("copy").onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(location.href);
+    toast("Room link copied. Invite a friend!");
+  } catch {
+    toast(location.href);
+  }
+};
+$("start").onclick = () =>
+  send({
+    type: "start",
+    count: $("length").value === "demo" ? 3 : Number($("length").value),
+    demo: $("length").value === "demo",
+  });
+$("answer-form").onsubmit = (e) => {
+  e.preventDefault();
+  if (!state || state.phase !== "question") return;
+  if (
+    send({
+      type: "guess",
+      round: state.round,
+      text: $("answer-input").value.trim(),
+    })
+  )
+    $("answer-input").value = "";
+};
+$("chat-form").onsubmit = (e) => {
+  e.preventDefault();
+  if (send({ type: "chat", text: $("chat-input").value.trim() }))
+    $("chat-input").value = "";
+};
+$("game-tab").onclick = () => {
+  board = "game";
+  renderBoard();
+};
+$("alltime-tab").onclick = () => {
+  board = "alltime";
+  renderBoard();
+};
+function node(tag, text, className) {
+  const el = document.createElement(tag);
+  el.textContent = text;
+  if (className) el.className = className;
+  return el;
+}
+function renderBoard() {
+  if (!state) return;
+  $("game-tab").classList.toggle("selected", board === "game");
+  $("alltime-tab").classList.toggle("selected", board === "alltime");
+  $("player-count").textContent =
+    `${state.players.filter((p) => p.online).length} online`;
+  $("players").replaceChildren();
+  const players = [...state.players].sort(
+    (a, b) =>
+      (board === "game"
+        ? b.score - a.score
+        : (b.totalScore || 0) - (a.totalScore || 0)) ||
+      a.name.localeCompare(b.name),
+  );
+  players.forEach((p, i) => {
+    const row = node("div", "", "player" + (p.id === state.me.id ? " me" : ""));
+    row.append(
+      node("span", String(i + 1).padStart(2, "0"), "rank"),
+      node("span", p.name.slice(0, 2).toUpperCase(), "avatar"),
+    );
+    const name = node(
+      "div",
+      p.name + (p.id === state.me.id ? " (you)" : ""),
+      "player-name",
+    );
+    name.append(
+      node(
+        "small",
+        board === "alltime"
+          ? `${p.correctAnswers || 0} correct · ${p.online ? "online" : "offline"}`
+          : p.online
+            ? "In the room"
+            : "Offline",
+      ),
+    );
+    row.append(
+      name,
+      node(
+        "span",
+        String(board === "game" ? p.score : p.totalScore || 0),
+        "score",
+      ),
+    );
+    $("players").append(row);
+  });
+  $("board-note").textContent =
+    board === "game"
+      ? "Scores revealed after each question."
+      : "All-time points saved for this room.";
+}
+function render() {
+  const r = state,
+    active = r.phase === "question" || r.phase === "results",
+    answering = r.phase === "question";
+  $("room-label").textContent = `ROOM / ${$("room-code").value}`;
+  $("round-label").textContent =
+    r.phase === "lobby" ? "Lobby" : `Question ${r.round} / ${r.total}`;
+  $("waiting").hidden = active;
+  $("active-round").hidden = !active;
+  $("settings").hidden = !r.isHost;
+  $("host-note").hidden = r.isHost;
+  $("start").disabled = false;
+  if (r.phase === "finished") {
+    const best = Math.max(...r.players.map((p) => p.score)),
+      winners = r.players.filter((p) => p.score === best);
+    $("waiting-title").textContent =
+      best > 0
+        ? `${winners.map((p) => p.name).join(" & ")} ${winners.length > 1 ? "win" : "wins"}!`
+        : "That’s a wrap.";
+    $("waiting-description").textContent =
+      `${r.total} questions down. Your score: ${r.players.find((p) => p.id === r.me.id)?.score || 0}. All-time points are saved.`;
+    $("start").textContent = "Play again →";
+  }
+  const key = `${r.round}-${r.phase}`;
+  if (key !== previousRound) {
+    $("feedback").textContent = "";
+    $("feedback").classList.remove("success");
+    $("answer-input").value = "";
+    if (answering) setTimeout(() => $("answer-input").focus(), 0);
+    previousRound = key;
+  }
+  if (active) {
+    $("category").textContent = r.question.category.toUpperCase();
+    $("question").textContent = r.question.text;
+    $("hint").textContent = answering
+      ? r.hint
+        ? `HINT · ${r.hint}`
+        : "Letter hint appears after 5 seconds."
+      : "";
+    $("answer-form").hidden = !answering;
+    $("reveal").hidden = answering;
+    $("answer-input").disabled = !answering || r.me.accepted;
+    $("answer-button").disabled = !answering || r.me.accepted;
+    if (answering && r.me.accepted) {
+      $("feedback").textContent =
+        "Correct! Your points will appear after the buzzer.";
+      $("feedback").classList.add("success");
+    }
+    if (!answering) {
+      $("correct-answer").textContent = r.answer;
+      $("round-results").replaceChildren();
+      const correct = r.players.filter((p) => p.correct),
+        fastest = Math.min(...correct.map((p) => p.elapsed));
+      r.players.forEach((p) => {
+        const row = node("div", "", "result" + (p.correct ? " good" : ""));
+        row.append(
+          node(
+            "span",
+            `${p.correct ? "✓" : "—"} ${p.name}${p.correct && p.elapsed === fastest ? " · fastest" : ""}`,
+          ),
+          node("span", `+${p.points} pts`),
+        );
+        $("round-results").append(row);
+      });
+    }
+  }
+  $("chat-input").disabled = answering;
+  $("chat-button").disabled = answering;
+  $("chat-input").placeholder = answering
+    ? "Chat opens after the answer reveal…"
+    : "Say hello to the room…";
+  const chatKey = JSON.stringify(r.chat);
+  if (chatKey !== lastChat || !$("messages").children.length) {
+    $("messages").replaceChildren();
+    if (!r.chat.length)
+      $("messages").append(
+        node("p", "Say hello. Your guesses always stay private.", "empty"),
+      );
+    r.chat.forEach((m) => {
+      const el = node("div", "", "message");
+      el.append(node("b", m.name), document.createTextNode(m.text));
+      $("messages").append(el);
+    });
+    $("messages").scrollTop = $("messages").scrollHeight;
+    lastChat = chatKey;
+  }
+  renderBoard();
+  tick();
+}
+function tick() {
+  if (!state?.deadline) return;
+  const ms = Math.max(0, state.deadline - (Date.now() + offset)),
+    seconds = Math.ceil(ms / 1000);
+  $("timer").textContent = `${seconds}s`;
+  $("progress").style.width = `${ms / 100}%`;
+  $("next").textContent =
+    state.phase === "results"
+      ? `${state.round === state.total ? "Final standings" : "Next question"} in ${seconds}s`
+      : "Your answer is visible only to you.";
+  if (ms === 0 && state.phase === "question") {
+    $("answer-input").disabled = true;
+    $("answer-button").disabled = true;
+  }
+}
+setInterval(tick, 100);
