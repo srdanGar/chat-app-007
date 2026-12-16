@@ -3,7 +3,6 @@ let ws,
   state,
   offset = 0,
   retry,
-  joined = false,
   board = "game",
   previousRound = "",
   lastChat = "";
@@ -14,7 +13,8 @@ if (!token) {
 }
 const params = new URLSearchParams(location.search);
 $("nickname").value = localStorage.getItem("branci-name") || "";
-$("room-code").value = (params.get("room") || "DEMO").toUpperCase();
+$("room-code").value =
+  params.get("room")?.toUpperCase() === "DEMO" ? "DEMO" : "QUIZROOM";
 function toast(text) {
   $("toast").textContent = text;
   $("toast").hidden = false;
@@ -56,7 +56,6 @@ function connect() {
       return;
     }
     if (data.type === "state") {
-      joined = true;
       state = data;
       offset = data.serverNow - Date.now();
       $("connection").textContent = "Connected";
@@ -85,7 +84,7 @@ $("join-form").onsubmit = (e) => {
   history.replaceState(
     null,
     "",
-    `?room=${encodeURIComponent($("room-code").value)}${params.has("demo") ? "&demo=1" : ""}`,
+    `?room=${encodeURIComponent($("room-code").value)}`,
   );
   connect();
 };
@@ -100,8 +99,7 @@ $("copy").onclick = async () => {
 $("start").onclick = () =>
   send({
     type: "start",
-    count: $("length").value === "demo" ? 3 : Number($("length").value),
-    demo: $("length").value === "demo",
+    count: Number($("length").value),
   });
 $("answer-form").onsubmit = (e) => {
   e.preventDefault();
@@ -188,13 +186,16 @@ function render() {
   const r = state,
     active = r.phase === "question" || r.phase === "results",
     answering = r.phase === "question";
-  $("room-label").textContent = `ROOM / ${$("room-code").value}`;
+  const demo = r.room === "DEMO";
+  $("room-label").textContent = `ROOM / ${demo ? "Demo" : "QuizRoom"}`;
+  $("other-room").href = `?room=${demo ? "QUIZROOM" : "DEMO"}`;
+  $("other-room").textContent = `Switch to ${demo ? "QuizRoom" : "Demo"}`;
+  $("length-label").hidden = demo;
   $("round-label").textContent =
     r.phase === "lobby" ? "Lobby" : `Question ${r.round} / ${r.total}`;
   $("waiting").hidden = active;
   $("active-round").hidden = !active;
-  $("settings").hidden = !r.isHost;
-  $("host-note").hidden = r.isHost;
+  $("settings").hidden = false;
   $("start").disabled = false;
   if (r.phase === "finished") {
     const best = Math.max(...r.players.map((p) => p.score)),
@@ -218,11 +219,25 @@ function render() {
   if (active) {
     $("category").textContent = r.question.category.toUpperCase();
     $("question").textContent = r.question.text;
-    $("hint").textContent = answering
+    $("hint-label").textContent = answering
       ? r.hint
-        ? `HINT · ${r.hint}`
-        : "Letter hint appears after 5 seconds."
+        ? r.hintStage === 2
+          ? "FINAL HINT · ONLY A FEW LETTERS MISSING"
+          : "FIRST HINT"
+        : "First hint in 5 seconds · final hint at 15 seconds"
       : "";
+    $("hint").replaceChildren();
+    if (answering && r.hint) {
+      r.hint.split("   ").forEach((word) => {
+        const group = node("span", "", "hint-word");
+        word
+          .split(" ")
+          .forEach((letter) =>
+            group.append(node("span", letter, "hint-letter")),
+          );
+        $("hint").append(group);
+      });
+    }
     $("answer-form").hidden = !answering;
     $("reveal").hidden = answering;
     $("answer-input").disabled = !answering || r.me.accepted;
@@ -278,7 +293,8 @@ function tick() {
   const ms = Math.max(0, state.deadline - (Date.now() + offset)),
     seconds = Math.ceil(ms / 1000);
   $("timer").textContent = `${seconds}s`;
-  $("progress").style.width = `${ms / 100}%`;
+  $("progress").style.width =
+    `${(ms / (state.phase === "question" ? state.answerDuration : state.resultsDuration)) * 100}%`;
   $("next").textContent =
     state.phase === "results"
       ? `${state.round === state.total ? "Final standings" : "Next question"} in ${seconds}s`

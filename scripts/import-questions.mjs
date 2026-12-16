@@ -36,10 +36,15 @@ for (const category of categories) {
       !question.endsWith("?") ||
       question.length < 25 ||
       !answer ||
-      answer.length > 55 ||
+      answer.length > 24 ||
+      answer.split(/\s+/).length > 3 ||
       question.length > 220 ||
-      answer.length < 3 ||
-      /which of|following|these|pictured|shown|this (?:photo|picture)|all of|none of|above|true or false|when was|what year|current|today|as of|finish the|complete the|lyrics|this song|this word/i.test(
+      answer.length < 2 ||
+      (answer.match(/[a-z0-9]/gi) ?? []).length < 2 ||
+      answer
+        .split(/\s+/)
+        .every((word) => (word.match(/[a-z0-9]/gi) ?? []).length < 2) ||
+      /which of|following|these|pictured|shown|this (?:photo|picture)|all of|none of|above|true or false|when was|what year|current|today|nowadays|as of|finish the|complete the|lyrics|this song|this word/i.test(
         question + " " + answer,
       ) ||
       /^(true|false|yes|no)$/i.test(answer) ||
@@ -54,18 +59,32 @@ for (const category of categories) {
       answer,
     });
   }
+  // Prefer one- and two-word answers while retaining all ten categories.
+  items.sort(
+    (a, b) =>
+      Math.min(a.answer.split(/\s+/).length, 2) -
+        Math.min(b.answer.split(/\s+/).length, 2) ||
+      a.answer.length - b.answer.length,
+  );
   groups.push(items);
   console.log(category, items.length);
 }
 const result = [];
+const quotas = { 1: 700, 2: 250, 3: 50 };
+const counts = { 1: 0, 2: 0, 3: 0 };
 for (let i = 0; result.length < 1000; i++) {
   let added = false;
   for (const group of groups)
     if (group[i] && result.length < 1000) {
-      result.push(group[i]);
+      const words = group[i].answer.split(/\s+/).length;
+      if (counts[words] < quotas[words]) {
+        result.push(group[i]);
+        counts[words]++;
+      }
       added = true;
     }
-  if (!added) throw new Error("Insufficient questions");
+  if (!added)
+    throw new Error("Insufficient questions for the short-answer quotas");
 }
 await writeFile(
   "src/data/questions.json",

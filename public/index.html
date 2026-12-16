@@ -38,12 +38,10 @@
                   autocomplete="nickname"
                   placeholder="What should we call you?" /></label
               ><label
-                >Room code<input
-                  id="room-code"
-                  maxlength="32"
-                  pattern="[A-Za-z0-9-]{3,32}"
-                  required
-                  placeholder="e.g. FRIDAY" /></label
+                >Room<select id="room-code">
+                  <option value="QUIZROOM">QuizRoom</option>
+                  <option value="DEMO">Demo · 3 sample questions</option>
+                </select></label
               ><button class="primary" type="submit">
                 Join room <span>→</span>
               </button>
@@ -51,7 +49,11 @@
           </div>
           <div id="game" class="card game-card" hidden>
             <div class="game-top">
-              <span class="tag" id="room-label"></span
+              <span
+                ><span class="tag" id="room-label"></span>
+                <a id="other-room" class="muted" href="?room=DEMO"
+                  >Switch to Demo</a
+                ></span
               ><span id="round-label" class="muted"></span>
             </div>
             <div id="waiting">
@@ -62,27 +64,27 @@
                 Invite a friend or play a round on your own.
               </p>
               <div id="settings">
-                <label class="select-label"
+                <label class="select-label" id="length-label"
                   >Quiz length<select id="length">
-                    <option value="demo">3 questions · quick demo</option>
                     <option value="10">10 questions</option>
                     <option value="20">20 questions</option>
                     <option value="50">50 questions</option>
                   </select></label
                 ><button class="primary" id="start">Start quiz →</button>
               </div>
-              <p id="host-note" class="muted" hidden>
-                Waiting for the host to start the quiz.
-              </p>
+              <p class="muted">Anyone in the room can start the next quiz.</p>
             </div>
             <div id="active-round" hidden>
               <div class="question-meta">
                 <span class="eyebrow" id="category"></span
-                ><span class="timer" id="timer">10s</span>
+                ><span class="timer" id="timer">20s</span>
               </div>
               <div class="progress"><div id="progress"></div></div>
               <h2 id="question"></h2>
-              <div id="hint" class="hint"></div>
+              <div class="hint-panel" aria-live="polite">
+                <div id="hint-label" class="hint-label"></div>
+                <div id="hint" class="hint"></div>
+              </div>
               <form id="answer-form">
                 <label for="answer-input" class="eyebrow"
                   >YOUR PRIVATE ANSWER</label
@@ -111,7 +113,7 @@
               <p id="next" class="muted"></p>
             </div>
             <div class="game-footer">
-              <span>◉ Private guesses</span><span>◷ 10s per question</span
+              <span>◉ Private guesses</span><span>◷ 20s per question</span
               ><span>✦ Up to 100 points</span>
             </div>
           </div>
@@ -119,7 +121,7 @@
             <div>
               <b>01</b>
               <h3>Think fast</h3>
-              <p>You have 10 seconds. A letter hint appears halfway through.</p>
+              <p>20 seconds to answer. Hints appear at 5 and 15 seconds.</p>
             </div>
             <div>
               <b>02</b>

@@ -1,5 +1,10 @@
 import bank from "./data/questions.json";
 import {
+  ANSWER_MS,
+  RESULTS_MS,
+  FIRST_HINT_MS,
+  SECOND_HINT_MS,
+  roomCode,
   demoQuestions,
   hintFor,
   matchesAnswer,
@@ -21,7 +26,6 @@ interface Player {
 }
 interface Room {
   players: Record<string, Player>;
-  host?: string;
   phase: "lobby" | "question" | "results" | "finished";
   deck: Question[];
   round: number;
@@ -55,6 +59,9 @@ export class QuizRoom {
       return new Response("Room full", { status: 429 });
     const pair = new WebSocketPair();
     this.ctx.acceptWebSocket(pair[1]);
+    pair[1].serializeAttachment({
+      room: roomCode(new URL(request.url).searchParams.get("room")),
+    });
     return new Response(null, { status: 101, webSocket: pair[0] });
   }
   private send(ws: WebSocket, data: unknown) {
@@ -70,18 +77,10 @@ export class QuizRoom {
         .filter(Boolean),
     );
   }
-  private chooseHost() {
-    const online = this.connected();
-    if (!this.room.host || !online.has(this.room.host))
-      this.room.host = Object.keys(this.room.players).find((t) =>
-        online.has(t),
-      );
-  }
   private async save() {
     await this.ctx.storage.put("room", this.room);
   }
   private broadcast() {
-    this.chooseHost();
     const now = Date.now(),
       r = this.room,
       q = r.deck[r.round],
@@ -98,23 +97,31 @@ export class QuizRoom {
         total: r.deck.length,
         deadline:
           r.phase === "question"
-            ? r.started + 10000
+            ? r.started + ANSWER_MS
             : r.phase === "results"
-              ? r.started + 20000
+              ? r.started + ANSWER_MS + RESULTS_MS
               : null,
-        hintAt: r.started + 5000,
+        answerDuration: ANSWER_MS,
+        resultsDuration: RESULTS_MS,
+        room: ws.deserializeAttachment()?.room,
+        hintStage:
+          now >= r.started + SECOND_HINT_MS
+            ? 2
+            : now >= r.started + FIRST_HINT_MS
+              ? 1
+              : 0,
+        hintAt: r.started + FIRST_HINT_MS,
         question:
           q && r.phase !== "lobby"
             ? { category: q.category, text: q.question }
             : null,
         hint:
-          r.phase === "question" && now >= r.started + 5000
-            ? hintFor(q.answer)
+          r.phase === "question" && now >= r.started + FIRST_HINT_MS
+            ? hintFor(q.answer, now >= r.started + SECOND_HINT_MS ? 2 : 1)
             : null,
         answer:
           r.phase === "results" || r.phase === "finished" ? q?.answer : null,
         me: { id: me.id, name: me.name, accepted: me.correctAt !== undefined },
-        isHost: r.host === token,
         bankSize: bank.length,
         players: Object.entries(r.players)
           .map(([key, p]) => ({
@@ -141,7 +148,7 @@ export class QuizRoom {
   private async advance() {
     const r = this.room,
       now = Date.now();
-    if (r.phase === "question" && now >= r.started + 10000) {
+    if (r.phase === "question" && now >= r.started + ANSWER_MS) {
       r.phase = "results";
       for (const p of Object.values(r.players)) {
         p.points =
@@ -152,7 +159,7 @@ export class QuizRoom {
           p.correctAnswers = (p.correctAnswers ?? 0) + 1;
       }
     }
-    if (r.phase === "results" && now >= r.started + 20000) {
+    if (r.phase === "results" && now >= r.started + ANSWER_MS + RESULTS_MS) {
       if (r.round + 1 === r.deck.length) r.phase = "finished";
       else {
         r.round++;
@@ -166,10 +173,15 @@ export class QuizRoom {
     }
     if (r.phase === "question")
       await this.ctx.storage.setAlarm(
-        r.started + (now < r.started + 5000 ? 5000 : 10000),
+        r.started +
+          (now < r.started + FIRST_HINT_MS
+            ? FIRST_HINT_MS
+            : now < r.started + SECOND_HINT_MS
+              ? SECOND_HINT_MS
+              : ANSWER_MS),
       );
     else if (r.phase === "results")
-      await this.ctx.storage.setAlarm(r.started + 20000);
+      await this.ctx.storage.setAlarm(r.started + ANSWER_MS + RESULTS_MS);
     await this.save();
   }
   async alarm() {
@@ -197,7 +209,7 @@ export class QuizRoom {
             !this.room.players[token] &&
             Object.keys(this.room.players).length >= 100
           )
-            throw new Error("Room full. Create another room.");
+            throw new Error("This room has reached its player limit.");
           const name =
             typeof msg.name === "string" ? msg.name.trim().slice(0, 24) : "";
           if (!name) throw new Error("Enter a nickname.");
@@ -209,27 +221,24 @@ export class QuizRoom {
             correctAnswers: 0,
           };
           this.room.players[token].name = name;
-          ws.serializeAttachment({ token });
-          this.chooseHost();
+          ws.serializeAttachment({ ...ws.deserializeAttachment(), token });
         }
         const me = this.room.players[token];
         if (!me) throw new Error("Join the room first.");
         const r = this.room;
         if (msg.type === "start") {
-          this.chooseHost();
-          if (r.host !== token)
-            throw new Error("Only the host can start the quiz.");
           if (r.phase === "question" || r.phase === "results")
             throw new Error("A quiz is already in progress.");
-          const count = Number(msg.count);
-          if (![3, 10, 20, 50].includes(count))
+          const demo = ws.deserializeAttachment()?.room === "DEMO";
+          const count = demo ? 3 : Number(msg.count);
+          if (!demo && ![10, 20, 50].includes(count))
             throw new Error("Choose a valid quiz length.");
           const shuffled = [...bank] as Question[];
           for (let i = shuffled.length - 1; i > 0; i--) {
             const j = crypto.getRandomValues(new Uint32Array(1))[0] % (i + 1);
             [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
           }
-          r.deck = msg.demo === true ? demoQuestions : shuffled.slice(0, count);
+          r.deck = demo ? demoQuestions : shuffled.slice(0, count);
           r.round = 0;
           r.started = Date.now();
           r.phase = "question";
@@ -238,12 +247,12 @@ export class QuizRoom {
             delete p.correctAt;
             delete p.points;
           }
-          await this.ctx.storage.setAlarm(r.started + 5000);
+          await this.ctx.storage.setAlarm(r.started + FIRST_HINT_MS);
         } else if (msg.type === "guess") {
           if (
             r.phase !== "question" ||
             msg.round !== r.round + 1 ||
-            Date.now() >= r.started + 10000
+            Date.now() >= r.started + ANSWER_MS
           )
             throw new Error("This answering window has closed.");
           if (typeof msg.text !== "string" || msg.text.length > 200)
@@ -282,7 +291,6 @@ export class QuizRoom {
       try {
         ws.close();
       } catch {}
-      this.chooseHost();
       await this.save();
       this.broadcast();
     });
@@ -295,9 +303,8 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
     if (url.pathname === "/api/room") {
-      const room = url.searchParams.get("room")?.toUpperCase() ?? "LOBBY";
-      if (!/^[A-Z0-9-]{3,32}$/.test(room))
-        return new Response("Invalid room code", { status: 400 });
+      const room = roomCode(url.searchParams.get("room"));
+      if (!room) return new Response("Invalid room code", { status: 400 });
       return env.QUIZ.get(env.QUIZ.idFromName(room)).fetch(request);
     }
     return env.ASSETS.fetch(request);

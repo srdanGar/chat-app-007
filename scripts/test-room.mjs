@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 const base = process.env.QUIZ_URL || "http://127.0.0.1:8787";
-const room = "TEST-" + randomUUID().slice(0, 8).toUpperCase();
+const room = "DEMO";
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
 function client(name, token = randomUUID(), code = room) {
   const ws = new WebSocket(
@@ -30,21 +30,25 @@ async function until(fn, label, timeout = 14000) {
 }
 const a = client("Alice"),
   b = client("Bob"),
-  other = client("Other", randomUUID(), room + "-OTHER");
+  other = client("Other", randomUUID(), "QUIZROOM");
 try {
   await until(() => a.state && b.state && other.state, "joins");
-  a.send({ type: "start", count: 3, demo: true });
+  assert.equal((await fetch(base + "/api/room?room=FRIDAY")).status, 400);
+  a.send({ type: "start", count: 50, demo: false });
   await until(
     () => a.state.phase === "question" && b.state.phase === "question",
     "start",
   );
   assert.equal(other.state.phase, "lobby");
+  assert.equal(a.state.total, 3);
+  assert.equal(a.state.answerDuration, 20000);
+  assert(a.state.deadline - a.state.serverNow > 19000);
   assert.equal(a.state.answer, null);
   assert.equal(a.state.hint, null);
   b.send({ type: "start", count: 3, demo: true });
   await until(
     () => b.events.some((e) => e.type === "error"),
-    "nonhost rejected",
+    "active game restart rejected",
   );
   a.send({ type: "guess", round: 1, text: "Prais" });
   await until(() => a.state.me.accepted, "private acceptance");
@@ -64,8 +68,15 @@ try {
   await until(() => b.state.hint, "hint");
   assert.equal(b.state.phase, "question");
   assert.equal(b.state.answer, null);
+  assert.equal(b.state.hintStage, 1);
+  const firstHint = b.state.hint;
+  await until(() => b.state.hintStage === 2, "final hint at 15s");
+  assert.equal(b.state.phase, "question");
+  assert.equal(b.state.answer, null);
+  assert.notEqual(b.state.hint, firstHint);
+  assert((b.state.hint.match(/_/g) ?? []).length <= 3);
   console.log(
-    "PASS room isolation, host permissions, typo matching, private guesses, hint at 5s",
+    "PASS two fixed rooms, active-game protection, private guesses, hints at 5s and 15s",
   );
   await until(() => a.state.phase === "results", "reveal");
   assert.equal(a.state.answer, "Paris");
@@ -100,9 +111,9 @@ try {
   await until(
     () => b.state.phase === "question" && b.state.round === 3,
     "third round",
-    24000,
+    34000,
   );
-  await until(() => b.state.phase === "finished", "finish", 24000);
+  await until(() => b.state.phase === "finished", "finish", 34000);
   assert.equal(
     b.state.players.find((p) => p.name === "Alice").totalScore,
     total,
@@ -119,7 +130,7 @@ try {
   );
   rejoined.ws.close();
   console.log(
-    "PASS timed reveal, no duplicate awards, reconnect, auto rounds, final standings and lifetime score persistence across games",
+    "PASS 20s answering / 10s results, no duplicate awards, reconnect, auto rounds, anyone can start a new set and saved lifetime scores",
   );
 } finally {
   a.ws.close();

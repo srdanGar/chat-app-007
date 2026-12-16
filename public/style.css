@@ -424,13 +424,39 @@ select {
   min-height: 75px;
   margin: 28px 0;
 }
+.hint-panel {
+  min-height: 120px;
+  padding: 14px 0 24px;
+}
+.hint-label {
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
 .hint {
-  min-height: 43px;
-  padding: 12px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 36px;
   color: var(--lime);
-  font-size: 12px;
-  line-height: 1.7;
-  overflow-wrap: anywhere;
+}
+.hint-word {
+  display: inline-flex;
+  gap: clamp(6px, 1.5vw, 12px);
+}
+.hint-letter {
+  font:
+    600 clamp(22px, 3.8vw, 32px)/1.4 ui-monospace,
+    monospace;
+  text-align: center;
+  min-width: 0.65em;
+}
+#room-code {
+  margin-top: 8px;
+}
+#other-room {
+  margin-left: 12px;
+  font-size: 10px;
 }
 .input-row {
   display: flex;

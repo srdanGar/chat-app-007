@@ -6,6 +6,15 @@ export interface Question {
   aliases?: string[];
 }
 
+export const ANSWER_MS = 20_000;
+export const RESULTS_MS = 10_000;
+export const FIRST_HINT_MS = 5_000;
+export const SECOND_HINT_MS = 15_000;
+export function roomCode(value: string | null): "DEMO" | "QUIZROOM" | null {
+  const code = (value ?? "QUIZROOM").toUpperCase();
+  return code === "DEMO" || code === "QUIZROOM" ? code : null;
+}
+
 export const demoQuestions: Question[] = [
   {
     id: "demo-1",
@@ -73,14 +82,42 @@ export function matchesAnswer(guess: string, question: Question): boolean {
 }
 
 export const pointsFor = (elapsedMs: number) =>
-  Math.max(50, Math.min(100, Math.round(100 - elapsedMs / 200)));
-export function hintFor(answer: string): string {
-  return answer
-    .split(/\s+/)
-    .map((word) =>
-      [...word]
-        .map((c, i) => (i === 0 || !/[\p{L}\p{N}]/u.test(c) ? c : "_"))
-        .join(" "),
-    )
+  Math.max(50, Math.min(100, Math.round(100 - (50 * elapsedMs) / ANSWER_MS)));
+export function hintFor(answer: string, stage: 1 | 2 = 1): string {
+  const words = answer.trim().split(/\s+/);
+  const chars = [...words.join(" ")];
+  const candidates = chars.flatMap((c, i) =>
+    /[\p{L}\p{N}]/u.test(c) && i > 0 && chars[i - 1] !== " " ? [i] : [],
+  );
+  const missing = Math.min(
+    3,
+    Math.max(1, Math.ceil(candidates.length / 5)),
+    candidates.length,
+  );
+  const hidden = new Set(
+    Array.from(
+      { length: missing },
+      (_, i) =>
+        candidates[Math.floor(((i + 0.5) * candidates.length) / missing)],
+    ),
+  );
+  let position = 0;
+  return words
+    .map((word) => {
+      const hint = [...word]
+        .map((c, i) => {
+          const index = position++;
+          return stage === 2
+            ? hidden.has(index)
+              ? "_"
+              : c
+            : i === 0 || !/[\p{L}\p{N}]/u.test(c)
+              ? c
+              : "_";
+        })
+        .join(" ");
+      position++;
+      return hint;
+    })
     .join("   ");
 }
