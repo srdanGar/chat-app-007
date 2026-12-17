@@ -48,28 +48,32 @@ describe("quiz rules", () => {
     expect(roomCode(null)).toBe("QUIZROOM");
     expect(roomCode("FRIDAY")).toBe(null);
   });
-  it("ships 1,000 unique questions with short answers", () => {
-    expect(bank).toHaveLength(1000);
-    expect(new Set(bank.map(({ category }) => category))).toEqual(
-      new Set([
-        "animals",
-        "general",
-        "geography",
-        "history",
-        "science technology",
-        "world",
-      ]),
-    );
-    expect(bank.filter(({ category }) => category === "general")).toHaveLength(
-      350,
-    );
+  it("ships 1,200 unique short-answer questions with dedicated regional categories", () => {
+    expect(bank).toHaveLength(1200);
+    const categoryCounts = new Map<string, number>();
+    for (const { category } of bank) {
+      categoryCounts.set(category, (categoryCounts.get(category) ?? 0) + 1);
+    }
+    expect(Object.fromEntries(categoryCounts)).toEqual({
+      animals: 130,
+      croatia: 40,
+      europe: 60,
+      general: 300,
+      geography: 130,
+      history: 110,
+      "science technology": 150,
+      serbia: 40,
+      world: 240,
+    });
     for (const q of bank) {
       expect(hintFor(q.answer)).toContain("_");
       const missing = (hintFor(q.answer, 2).match(/_/g) ?? []).length;
       expect(missing).toBeGreaterThan(0);
       expect(missing).toBeLessThanOrEqual(3);
     }
-    expect(new Set(bank.map((q) => q.question.toLowerCase())).size).toBe(1000);
+    expect(new Set(bank.map((q) => q.question.toLowerCase())).size).toBe(
+      bank.length,
+    );
     expect(bank.every((q) => q.answer && q.question && q.category)).toBe(true);
     expect(
       bank.every(
@@ -79,5 +83,11 @@ describe("quiz rules", () => {
     expect(
       bank.filter((q) => q.answer.split(/\s+/).length === 1).length,
     ).toBeGreaterThan(500);
+  });
+  it("accepts local spellings and common transliterations in regional answers", () => {
+    const gorge = bank.find((q) => q.id === "curated-serbia-19");
+    const cathedral = bank.find((q) => q.id === "curated-croatia-11");
+    expect(gorge && matchesAnswer("Djerdap", gorge)).toBe(true);
+    expect(cathedral && matchesAnswer("Sibenik", cathedral)).toBe(true);
   });
 });

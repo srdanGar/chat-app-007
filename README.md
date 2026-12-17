@@ -9,7 +9,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:8787/?room=DEMO, enter a nickname, join, then click **Start quiz**. The Demo room has three questions (Paris, Mars, Blue whale). Open the same room in an incognito window to test a second player. QuizRoom games randomly select 10, 20 or 50 questions from the 1,000-question bank.
+Open http://localhost:8787/?room=DEMO, enter a nickname, join, then click **Start quiz**. The Demo room has three questions (Paris, Mars, Blue whale). Open the same room in an incognito window to test a second player. QuizRoom games randomly select 10, 20 or 50 questions from the 1,200-question bank.
 
 ## Rules
 
@@ -42,8 +42,8 @@ The live integration test checks two players, separate rooms, private guesses, t
 
 ## Questions
 
-Question data is adapted from [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA) by uberspot and contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Selection, filtering and JSON conversion are documented in [src/data/ATTRIBUTION.md](src/data/ATTRIBUTION.md); the data remains under that license. The three demo questions were written for this app. Source questions are community-contributed and have not been independently fact-checked.
+The main bank combines [OpenTriviaQA](https://github.com/uberspot/OpenTriviaQA) questions with 190 questions written for this quiz. Sources, filtering and licensing are documented in [src/data/ATTRIBUTION.md](src/data/ATTRIBUTION.md). Imported answers have not been independently fact-checked.
 
-All answers contain at most three words and 24 characters. The importer prioritizes short answers and fills the bank back to 1,000 questions.
+All answers contain at most three words and 24 characters. The bank includes dedicated Croatia, Serbia, and Europe categories alongside global trivia. The importer filters U.S.-focused trivia and prefers concise, approachable questions.
 
 Regenerate the bank with `npm run questions:import` (network required).

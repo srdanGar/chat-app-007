@@ -1,4 +1,6 @@
 const $ = (id) => document.getElementById(id);
+const narrowScreen = window.matchMedia("(max-width: 700px)");
+const answerInput = $("answer-input");
 let ws,
   state,
   offset = 0,
@@ -52,7 +54,7 @@ function connect() {
       if (data.accepted) {
         $("answer-input").disabled = true;
         $("answer-button").disabled = true;
-      } else $("answer-input").focus();
+      } else answerInput.focus({ preventScroll: true });
       return;
     }
     if (data.type === "state") {
@@ -113,6 +115,36 @@ $("answer-form").onsubmit = (e) => {
   )
     $("answer-input").value = "";
 };
+
+function keepAnswerInView() {
+  if (!narrowScreen.matches || document.activeElement !== answerInput) return;
+
+  const viewport = window.visualViewport;
+  const viewportTop = viewport?.offsetTop ?? 0;
+  const viewportHeight = viewport?.height ?? window.innerHeight;
+  const viewportBottom = viewportTop + viewportHeight;
+  const questionTop = $("question").getBoundingClientRect().top;
+  const timerTop = document
+    .querySelector(".question-meta")
+    .getBoundingClientRect().top;
+  const answerBottom = $("answer-form").getBoundingClientRect().bottom;
+  const visibleTop =
+    answerBottom - timerTop + 16 <= viewportHeight ? timerTop : questionTop;
+  const scrollForQuestion = visibleTop - viewportTop - 8;
+  const scrollForAnswer = answerBottom - viewportBottom + 8;
+
+  // Keep the question above the answer field when both fit above the keyboard.
+  if (scrollForAnswer > scrollForQuestion) return;
+  const adjustment = Math.min(Math.max(0, scrollForAnswer), scrollForQuestion);
+  if (Math.abs(adjustment) > 1) window.scrollBy(0, adjustment);
+}
+
+answerInput.addEventListener("focus", () =>
+  requestAnimationFrame(keepAnswerInView),
+);
+(window.visualViewport ?? window).addEventListener("resize", () =>
+  requestAnimationFrame(keepAnswerInView),
+);
 $("chat-form").onsubmit = (e) => {
   e.preventDefault();
   if (send({ type: "chat", text: $("chat-input").value.trim() }))
@@ -136,16 +168,20 @@ function renderBoard() {
   if (!state) return;
   $("game-tab").classList.toggle("selected", board === "game");
   $("alltime-tab").classList.toggle("selected", board === "alltime");
-  $("player-count").textContent =
-    `${state.players.filter((p) => p.online).length} online`;
+  const players = state.players
+    .filter((p) => p.online)
+    .sort(
+      (a, b) =>
+        (board === "game"
+          ? b.score - a.score
+          : (b.totalScore || 0) - (a.totalScore || 0)) ||
+        a.name.localeCompare(b.name),
+    );
+  $("player-count").textContent = `${players.length} online`;
   $("players").replaceChildren();
-  const players = [...state.players].sort(
-    (a, b) =>
-      (board === "game"
-        ? b.score - a.score
-        : (b.totalScore || 0) - (a.totalScore || 0)) ||
-      a.name.localeCompare(b.name),
-  );
+  if (!players.length) {
+    $("players").append(node("p", "No players online.", "empty"));
+  }
   players.forEach((p, i) => {
     const row = node("div", "", "player" + (p.id === state.me.id ? " me" : ""));
     row.append(
@@ -161,10 +197,8 @@ function renderBoard() {
       node(
         "small",
         board === "alltime"
-          ? `${p.correctAnswers || 0} correct · ${p.online ? "online" : "offline"}`
-          : p.online
-            ? "In the room"
-            : "Offline",
+          ? `${p.correctAnswers || 0} correct`
+          : "In the room",
       ),
     );
     row.append(
@@ -179,13 +213,14 @@ function renderBoard() {
   });
   $("board-note").textContent =
     board === "game"
-      ? "Scores revealed after each question."
-      : "All-time points saved for this room.";
+      ? "Round scores for players online."
+      : "Saved totals for players online.";
 }
 function render() {
   const r = state,
     active = r.phase === "question" || r.phase === "results",
     answering = r.phase === "question";
+  document.body.classList.toggle("round-active", active);
   const demo = r.room === "DEMO";
   $("room-label").textContent = `ROOM / ${demo ? "Demo" : "QuizRoom"}`;
   $("other-room").href = `?room=${demo ? "QUIZROOM" : "DEMO"}`;
@@ -213,7 +248,12 @@ function render() {
     $("feedback").textContent = "";
     $("feedback").classList.remove("success");
     $("answer-input").value = "";
-    if (answering) setTimeout(() => $("answer-input").focus(), 0);
+    if (answering) {
+      requestAnimationFrame(() => {
+        if (narrowScreen.matches) $("game").scrollIntoView({ block: "start" });
+        else answerInput.focus({ preventScroll: true });
+      });
+    }
     previousRound = key;
   }
   if (active) {
@@ -252,17 +292,19 @@ function render() {
       $("round-results").replaceChildren();
       const correct = r.players.filter((p) => p.correct),
         fastest = Math.min(...correct.map((p) => p.elapsed));
-      r.players.forEach((p) => {
-        const row = node("div", "", "result" + (p.correct ? " good" : ""));
-        row.append(
-          node(
-            "span",
-            `${p.correct ? "✓" : "—"} ${p.name}${p.correct && p.elapsed === fastest ? " · fastest" : ""}`,
-          ),
-          node("span", `+${p.points} pts`),
-        );
-        $("round-results").append(row);
-      });
+      r.players
+        .filter((p) => p.online)
+        .forEach((p) => {
+          const row = node("div", "", "result" + (p.correct ? " good" : ""));
+          row.append(
+            node(
+              "span",
+              `${p.correct ? "✓" : "—"} ${p.name}${p.correct && p.elapsed === fastest ? " · fastest" : ""}`,
+            ),
+            node("span", `+${p.points} pts`),
+          );
+          $("round-results").append(row);
+        });
     }
   }
   $("chat-input").disabled = answering;
@@ -287,6 +329,7 @@ function render() {
   }
   renderBoard();
   tick();
+  if (answering) requestAnimationFrame(keepAnswerInView);
 }
 function tick() {
   if (!state?.deadline) return;

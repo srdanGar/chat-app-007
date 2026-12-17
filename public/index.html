@@ -2,7 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, interactive-widget=resizes-content"
+    />
     <meta name="theme-color" content="#101611" />
     <title>Branci • Quiz room</title>
     <link rel="stylesheet" href="/style.css" />
@@ -92,9 +95,10 @@
                 <div class="input-row">
                   <input
                     id="answer-input"
-                    placeholder="Trust your first instinct…"
+                    placeholder="Type a guess"
                     maxlength="200"
                     autocomplete="off"
+                    enterkeyhint="send"
                     required
                   /><button class="primary" id="answer-button">Submit ↗</button>
                 </div>
@@ -167,14 +171,15 @@
               </p>
             </div>
             <p class="board-note" id="board-note">
-              Scores revealed after each question.
+              Scores for players in the room.
             </p>
           </section>
           <section class="aside-note">
             <span>✧</span>
             <h3>A thousand reasons<br />to say “I knew that.”</h3>
             <p>
-              1,000 short-answer questions across 6 categories.
+              1,200 short-answer questions, including Croatia, Serbia, and
+              Europe.
             </p>
             <p class="small">
               All-time scores are saved per room. Return with the same browser
