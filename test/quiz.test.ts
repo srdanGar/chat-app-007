@@ -50,6 +50,19 @@ describe("quiz rules", () => {
   });
   it("ships 1,000 unique questions with short answers", () => {
     expect(bank).toHaveLength(1000);
+    expect(new Set(bank.map(({ category }) => category))).toEqual(
+      new Set([
+        "animals",
+        "general",
+        "geography",
+        "history",
+        "science technology",
+        "world",
+      ]),
+    );
+    expect(bank.filter(({ category }) => category === "general")).toHaveLength(
+      350,
+    );
     for (const q of bank) {
       expect(hintFor(q.answer)).toContain("_");
       const missing = (hintFor(q.answer, 2).match(/_/g) ?? []).length;

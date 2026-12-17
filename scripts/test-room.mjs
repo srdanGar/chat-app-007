@@ -69,14 +69,17 @@ try {
   assert.equal(b.state.phase, "question");
   assert.equal(b.state.answer, null);
   assert.equal(b.state.hintStage, 1);
+  assert(b.state.deadline - b.state.serverNow <= 15_000);
   const firstHint = b.state.hint;
-  await until(() => b.state.hintStage === 2, "final hint at 15s");
+  await until(() => b.state.hintStage === 2, "final hint at 13s");
+  const finalHintTimeLeft = b.state.deadline - b.state.serverNow;
+  assert(finalHintTimeLeft > 6_000 && finalHintTimeLeft <= 7_000);
   assert.equal(b.state.phase, "question");
   assert.equal(b.state.answer, null);
   assert.notEqual(b.state.hint, firstHint);
   assert((b.state.hint.match(/_/g) ?? []).length <= 3);
   console.log(
-    "PASS two fixed rooms, active-game protection, private guesses, hints at 5s and 15s",
+    "PASS two fixed rooms, active-game protection, private guesses, hints at 5s and 13s",
   );
   await until(() => a.state.phase === "results", "reveal");
   assert.equal(a.state.answer, "Paris");

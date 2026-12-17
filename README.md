@@ -13,7 +13,7 @@ Open http://localhost:8787/?room=DEMO, enter a nickname, join, then click **Star
 
 ## Rules
 
-- Each question has a server-timed 20-second answering window: 0–5 seconds without a hint, 5–15 seconds with the first-letter hint, and 15–20 seconds with a final hint leaving at most three letters missing.
+- Each question has a server-timed 20-second answering window: 0–5 seconds without a hint, 5–13 seconds with the first-letter hint, and 13–20 seconds with a final hint leaving at most three letters missing.
 - Guesses are private. Players can retry until correct; accepted answers lock the input. Matching ignores capitalization, accents, punctuation, articles and extra spaces, with conservative typo/transposition tolerance. Numbers and short answers must match exactly.
 - Correct answers earn `round(100 - 2.5 * elapsedSeconds)` points, bounded to 50–100. The first accepted answer determines the score.
 - At the buzzer, the answer, correct players, fastest response and round points are revealed. Scores update together, then results remain for ten seconds before the next question.

@@ -4,13 +4,33 @@ const categories = [
   "general",
   "geography",
   "history",
-  "literature",
-  "music",
   "science-technology",
-  "sports",
   "world",
-  "video-games",
 ];
+
+// Some items in the source are filed under broader, unrelated categories.
+const excludedTopics = [
+  /\b(?:games?|gaming|gamers?|arcade|consoles?|playstation|xbox|nintendo|sega|atari|pokemon|pokémon|pac[ -]?man|tetris|minecraft|fortnite|super mario|zelda|sonic the hedgehog|dungeons (?:and|&) dragons|chess|checkers|scrabble|monopoly|backgammon|bingo|poker|blackjack|solitaire|mahjong|dominoes|roulettes?|casinos?|lottery|crosswords?|sudoku|gambling|jeopardy)\b/i,
+  /\b(?:olympics?|olympiads?|olympian|super bowl|world cup|fifa|uefa|nba|nfl|nhl|mlb|touchdowns?|quarterbacks?|home runs?|(?:base|foot|basket|volley|soft)ball|soccer|hockey|rugby|cricket matches?|tennis|golf|wimbledon|premier league|grand slam|hat tricks?|playoffs)\b/i,
+  /\b(?:literature|literary|novels?|novelists?|novellas?|fiction|fictional books?|books?|authors?|poems?|poets?|poetry|sonnets?|short stor(?:y|ies)|fairy tales?|storybooks?|playwrights?|fables?|comic strips?|comic books?|manga|shakespeare|sherlock holmes|harry potter|the hobbit|lord of the rings|snoopy|dr\.? seuss|austen|charles dickens|mark twain|hemingway|stephen king|tolkien|cervantes)\b/i,
+  /\b(?:music(?:al|ians?|ally)?|songs?|songwriters?|singers?|singing|sang|sung|vocals?|vocalists?|albums?|singles chart|record labels?|grammys?|lyrics|orchestras?|symphon(?:y|ies)|composers?|concert(?:s|os?)?|opera(?:s|tic)?|choirs?|melod(?:y|ies)|hymns?|anthems?|rock bands?|pop bands?|jazz|hip[ -]?hop|music bands?|guitar(?:s|ists?)?|pianos?|pianists?|violins?|violinists?|beethoven|mozart|the beatles|elvis(?: presley)?)\b/i,
+  /\b(?:dice|card decks?|decks? of cards|\d+[- ]card decks?|playing cards|billiards|snooker|sports?|athletes?|tournaments?|woodwinds?|flutes?|clarinets?|trumpets?|saxophones?|harmonicas?|hit singles?|top [01]?\d hits|bestsellers?|story of atlantis|round table|king arthur|the art of war|accord(?:ing|s) to the bible|the bibles?|old testament|new testament|lorax)\b/i,
+  // Screen trivia can reintroduce adaptations, game characters, or music acts.
+  /\b(?:movies?|cinema|sitcoms?|films?|television|tv (?:shows?|series)|cartoons?|looney tunes|disney|screenplays?|actors?|actress(?:es)?|animated series|super[ -]?hero(?:es)?|fictional|shakespearean|star trek|the terminator|batman|james bond|marvel comics|dc comics|rita mae brown)\b/i,
+];
+
+const nicheDetails =
+  /\b(?:first name|middle name|maiden name|nickname|model (?:number|of)|serial numbers?|catalog(?:ue)? numbers?|release dates?|episodes?|the survey|according to a (?:survey|poll|study)|world statistics|special editions|how many times|maximum amount of memory|state (?:tree|bird|flower|motto)|fear of|odd one out)\b/i;
+
+function questionPriority({ question, answer }) {
+  // Favor concise prompts over exact figures or date-specific trivia.
+  const numericAnswer = /^\W*\d/.test(answer) ? 70 : 0;
+  const datedDetail = /\b(?:in|during|on) (?:18|19|20)\d{2}\b/i.test(question)
+    ? 30
+    : 0;
+  return question.length + answer.length + numericAnswer + datedDetail;
+}
+
 const clean = (s) =>
   s
     .replace(/&quot;/g, '"')
@@ -48,6 +68,9 @@ for (const category of categories) {
         question + " " + answer,
       ) ||
       /^(true|false|yes|no)$/i.test(answer) ||
+      excludedTopics.some((topic) => topic.test(`${question} ${answer}`)) ||
+      nicheDetails.test(question) ||
+      /^which\b[^?]*\b(?:is|are|was|were|has|have|did) not\b/i.test(question) ||
       seen.has(question.toLowerCase())
     )
       continue;
@@ -59,33 +82,15 @@ for (const category of categories) {
       answer,
     });
   }
-  // Prefer one- and two-word answers while retaining all ten categories.
-  items.sort(
-    (a, b) =>
-      Math.min(a.answer.split(/\s+/).length, 2) -
-        Math.min(b.answer.split(/\s+/).length, 2) ||
-      a.answer.length - b.answer.length,
-  );
-  groups.push(items);
+  items.sort((a, b) => questionPriority(a) - questionPriority(b));
+  // Give general knowledge 350 questions and each other category 130.
+  const count = category === "general" ? 350 : 130;
+  if (items.length < count)
+    throw new Error(`${category}: insufficient questions`);
+  groups.push(items.slice(0, count));
   console.log(category, items.length);
 }
-const result = [];
-const quotas = { 1: 700, 2: 250, 3: 50 };
-const counts = { 1: 0, 2: 0, 3: 0 };
-for (let i = 0; result.length < 1000; i++) {
-  let added = false;
-  for (const group of groups)
-    if (group[i] && result.length < 1000) {
-      const words = group[i].answer.split(/\s+/).length;
-      if (counts[words] < quotas[words]) {
-        result.push(group[i]);
-        counts[words]++;
-      }
-      added = true;
-    }
-  if (!added)
-    throw new Error("Insufficient questions for the short-answer quotas");
-}
+const result = groups.flat();
 await writeFile(
   "src/data/questions.json",
   JSON.stringify(result, null, 2) + "\n",

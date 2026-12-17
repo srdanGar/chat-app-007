@@ -9,7 +9,7 @@ export interface Question {
 export const ANSWER_MS = 20_000;
 export const RESULTS_MS = 10_000;
 export const FIRST_HINT_MS = 5_000;
-export const SECOND_HINT_MS = 15_000;
+export const SECOND_HINT_MS = 13_000;
 export function roomCode(value: string | null): "DEMO" | "QUIZROOM" | null {
   const code = (value ?? "QUIZROOM").toUpperCase();
   return code === "DEMO" || code === "QUIZROOM" ? code : null;

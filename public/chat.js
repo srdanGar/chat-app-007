@@ -224,7 +224,7 @@ function render() {
         ? r.hintStage === 2
           ? "FINAL HINT · ONLY A FEW LETTERS MISSING"
           : "FIRST HINT"
-        : "First hint in 5 seconds · final hint at 15 seconds"
+        : "First hint at 5 seconds · final hint at 13 seconds"
       : "";
     $("hint").replaceChildren();
     if (answering && r.hint) {
