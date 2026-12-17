@@ -168,19 +168,17 @@ function renderBoard() {
   if (!state) return;
   $("game-tab").classList.toggle("selected", board === "game");
   $("alltime-tab").classList.toggle("selected", board === "alltime");
-  const players = state.players
-    .filter((p) => p.online)
-    .sort(
-      (a, b) =>
-        (board === "game"
-          ? b.score - a.score
-          : (b.totalScore || 0) - (a.totalScore || 0)) ||
-        a.name.localeCompare(b.name),
-    );
-  $("player-count").textContent = `${players.length} online`;
+  const players = [...state.players].sort(
+    (a, b) =>
+      (board === "game"
+        ? b.score - a.score
+        : (b.totalScore || 0) - (a.totalScore || 0)) ||
+      a.name.localeCompare(b.name),
+  );
+  $("player-count").textContent = `${players.filter((p) => p.online).length} online`;
   $("players").replaceChildren();
   if (!players.length) {
-    $("players").append(node("p", "No players online.", "empty"));
+    $("players").append(node("p", "No saved players yet.", "empty"));
   }
   players.forEach((p, i) => {
     const row = node("div", "", "player" + (p.id === state.me.id ? " me" : ""));
@@ -193,12 +191,13 @@ function renderBoard() {
       p.name + (p.id === state.me.id ? " (you)" : ""),
       "player-name",
     );
+    const presence = p.online ? "Online" : "Offline";
     name.append(
       node(
         "small",
         board === "alltime"
-          ? `${p.correctAnswers || 0} correct`
-          : "In the room",
+          ? `${p.correctAnswers || 0} correct · ${presence}`
+          : presence,
       ),
     );
     row.append(
@@ -213,8 +212,8 @@ function renderBoard() {
   });
   $("board-note").textContent =
     board === "game"
-      ? "Round scores for players online."
-      : "Saved totals for players online.";
+      ? "Scores for the current set."
+      : "Saved totals for everyone who has joined this room.";
 }
 function render() {
   const r = state,
